@@ -2,7 +2,10 @@
  {
   "variantes": [
    "¿el agua potable está contaminada?",
-   "¿es seguro tomar agua en Santiago?"
+   "¿es seguro tomar agua en Santiago?",
+   "¿tengo que comprar agua embotellada?",
+   "¿tengo que juntar agua?",
+   "¿qué agua uso para cocinar y lavarme los dientes?"
   ],
   "fuentes": [
    {
@@ -17,13 +20,15 @@
   "estado": "verificado",
   "verificado": "2026-12-23",
   "id": "01-agua-de-la-llave",
-  "respuesta": "Sí. Al 23 de diciembre, el Gobierno informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nLa contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.\n\nEl 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.\n\n**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
+  "respuesta": "Sí. Al 23 de diciembre, el Gobierno informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nLa contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.\n\nEl 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.\n\nNo es necesario juntar agua ni comprar agua embotellada, según el Gobierno.\n\n**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
    "¿por qué el río estaba verde?",
    "¿qué es lo de Los Bronces?",
-   "¿qué pasó con la mina?"
+   "¿qué pasó con la mina?",
+   "¿qué tan grave es?",
+   "explícame el caso en simple, un resumen"
   ],
   "fuentes": [
    {
@@ -44,7 +49,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "02-que-paso",
-  "respuesta": "Los Bronces es una mina de cobre de la empresa Anglo American, en la cordillera, sobre Lo Barnechea. El 25 de noviembre, tras una falla eléctrica, la mina descargó soluciones ácidas con metales al estero San Francisco, que baja hasta el río Mapocho. Hubo nuevas descargas después. El 19 de diciembre el río se vio verde y la empresa reconoció que no podía contener las descargas.\n\nHoy la mina está paralizada y el Estado mide el agua todos los días. El metal que más preocupa es el manganeso.\n\n**Qué puedes hacer:** sigue las cifras oficiales del día en gob.cl/reportemapocho."
+  "respuesta": "Los Bronces es una mina de cobre de la empresa Anglo American, en la cordillera, sobre Lo Barnechea. El 25 de noviembre, tras una falla eléctrica, la mina descargó soluciones ácidas con metales en la cuenca del Mapocho, a través del río San Francisco. Hubo nuevas descargas después. El 19 de diciembre el río se vio verde y la empresa reconoció que no podía contener las descargas.\n\nAl 23 de diciembre la mina está paralizada y el Estado mide el agua todos los días. El metal que más preocupa es el manganeso.\n\n**Qué puedes hacer:** sigue las cifras oficiales del día en gob.cl/reportemapocho."
  },
  {
   "variantes": [
@@ -64,7 +69,7 @@
   "estado": "verificado",
   "verificado": "2026-12-23",
   "id": "03-manganeso",
-  "respuesta": "El manganeso es un metal que está en la naturaleza, pero en exceso hace daño. El 23 de diciembre a las 7 de la mañana, el río tenía 0,95 miligramos por litro en la bocatoma. Eso es 20 % menos que el día anterior, pero todavía está sobre el límite de 0,6.\n\nEsa medición es del agua del río, no del agua de la llave, que sí cumple la norma.\n\n**Qué puedes hacer:** no uses agua del río ni de los canales para beber, cocinar ni bañarte. Ante cualquier síntoma, llama a Salud Responde, 600 360 7777."
+  "respuesta": "El manganeso es un metal que está en la naturaleza, pero en exceso hace daño. El 23 de diciembre a las 9 de la mañana, el río tenía 0,90 miligramos por litro en la bocatoma San Enrique. Va bajando, pero todavía está sobre el límite de 0,6.\n\nEsa medición es del agua del río, no del agua de la llave, que sí cumple la norma.\n\n**Qué puedes hacer:** no uses agua del río ni de los canales para beber, cocinar ni bañarte. Ante cualquier síntoma, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
@@ -89,7 +94,10 @@
  {
   "variantes": [
    "¿puedo comer verduras de la zona?",
-   "¿soy agricultor, qué hago?"
+   "¿es seguro comprar en la feria?",
+   "¿basta con lavar las verduras?",
+   "¿qué pasa con el riego?",
+   "¿los alimentos están contaminados?"
   ],
   "fuentes": [
    {
@@ -103,19 +111,33 @@
     "url": "https://www.emol.com/noticias/Nacional/2026/12/16/1220115/manganeso-detectado-mapocho-efectos-salud.html",
     "fecha": "2026-12-16",
     "oficial": false
+   },
+   {
+    "nombre": "TVN, qué dicen el Minsal y la Seremi sobre frutas y verduras",
+    "url": "https://www.tvn.cl/noticias/se-pueden-comer-frutas-y-verduras-tras-la-contaminacion-del-mapocho",
+    "fecha": "2026-12-21",
+    "oficial": false
+   },
+   {
+    "nombre": "Adprensa, INTA y Seremi de Salud evalúan hortalizas y suelo",
+    "url": "https://adprensa.cl/inta-de-la-u-de-chile-y-seremi-de-salud-inician-evaluacion-de-hortalizas-y-suelo-ante-contaminacion-del-rio-mapocho-con-residuos-mineros/",
+    "fecha": "2026-12-21",
+    "oficial": false
    }
   ],
-  "pregunta": "¿Qué pasa con el riego y las verduras?",
+  "pregunta": "¿Puedo comer frutas y verduras?",
   "tema": "riego-y-alimentos",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "05-riego-y-alimentos",
-  "respuesta": "Por precaución, la Dirección General de Aguas (DGA) cerró las 19 bocatomas de canales de riego que sacan agua del río (dato oficial del 23 de diciembre). La prensa informa que un estudio del Gobierno de Santiago midió en el agua manganeso hasta casi 94 veces sobre el límite para riego. No hay todavía un informe oficial sobre los alimentos ya regados.\n\n**Qué puedes hacer:** si eres agricultor, informa tu situación a la Seremi de Agricultura (+56 9 5011 5254) para quedar en la ficha FAS. Si tienes dudas sobre alimentos, llama a Salud Responde, 600 360 7777."
+  "respuesta": "Según el Gobierno, sí: las que hoy se venden en ferias, mercados y supermercados son seguras. Explica que las 19 bocatomas de riego se cerraron antes de que llegara la descarga del 19 de diciembre, así que los cultivos no se regaron con esa agua.\n\nPara confirmarlo, el INTA de la Universidad de Chile y la Seremi de Salud toman muestras de hortalizas y suelo desde el 21 de diciembre. Analizan también si las plantas absorbieron metales. Todavía no encontramos resultados publicados.\n\n**Qué puedes hacer:** lava las frutas y verduras con agua de la llave, nunca con agua del río o de canales. Si tienes dudas, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
    "vivo en Las Condes, Vitacura o Lo Barnechea, ¿me afecta?",
-   "¿hay racionamiento?"
+   "¿hay racionamiento?",
+   "¿de dónde viene ahora el agua de la llave?",
+   "¿va a haber cortes en el verano?"
   ],
   "fuentes": [
    {
@@ -129,6 +151,12 @@
     "url": "https://www.meganoticias.cl/nacional/538029-seis-plantas-aguas-andinas-paralizaron-produccion-contaminacion-mapocho-05-12-2026.html",
     "fecha": "2026-12-05",
     "oficial": false
+   },
+   {
+    "nombre": "El Desconcierto, ministro advierte posible restricción de agua",
+    "url": "https://eldesconcierto.cl/medio-ambiente/gobierno-kast-avisa-que-santiago-podria-tener-racionamiento-agua-contaminacion-del-mapocho-n5465123",
+    "fecha": "2026-12-22",
+    "oficial": false
    }
   ],
   "pregunta": "¿Me van a cortar el agua?",
@@ -136,7 +164,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "06-corte-de-agua",
-  "respuesta": "Por ahora no. El 23 de diciembre el Gobierno informó suministro normal en las 3 comunas que siguen el caso. Según la prensa, Aguas Cordillera detuvo seis plantas que toman agua del Mapocho y abastecen a sectores de Las Condes, Lo Barnechea y Vitacura. Para no cortar el servicio, trae agua del río Maipo.\n\n**Qué puedes hacer:** si te falta agua, llama a tu empresa sanitaria y revisa el reporte del día en gob.cl/reportemapocho."
+  "respuesta": "Por ahora no. El 23 de diciembre el Gobierno informó suministro normal en las 3 comunas que siguen el caso. Según la prensa, Aguas Cordillera detuvo seis plantas que toman agua del Mapocho y abastecen a sectores de Las Condes, Lo Barnechea y Vitacura. El agua de reemplazo viene en un 60 % del río Maipo y en un 40 % de fuentes subterráneas.\n\nEl ministro de Minería advirtió que, si hay mucho calor este verano, se podría restringir el agua en alguna comuna, y que se avisaría antes.\n\n**Qué puedes hacer:** si te falta agua, llama a tu empresa sanitaria y revisa el reporte del día en gob.cl/reportemapocho."
  },
  {
   "variantes": [
@@ -170,7 +198,8 @@
    "¿hay alguien imputado?",
    "¿le van a cobrar una multa a la minera?",
    "¿cuánto es la multa?",
-   "¿alguien va a ir preso?"
+   "¿alguien va a ir preso?",
+   "¿el Estado demandó a la empresa?"
   ],
   "fuentes": [
    {
@@ -196,6 +225,18 @@
     "url": "https://www.latercera.com/nacional/noticia/cde-irrumpe-en-la-crisis-ambiental-las-gestiones-del-consejo-para-perseguir-judicialmente-los-derrames-desde-los-bronces/",
     "fecha": "2026-12-21",
     "oficial": false
+   },
+   {
+    "nombre": "Diario y Radio Universidad de Chile, CDE se querella y demanda daño ambiental",
+    "url": "https://radio.uchile.cl/2026/12/22/cde-se-querella-demanda-dano-ambiental-y-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   },
+   {
+    "nombre": "Diario Constitucional, CDE demanda a Anglo American por daño ambiental",
+    "url": "https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por",
+    "fecha": "2026-12-23",
+    "oficial": false
    }
   ],
   "pregunta": "¿Quién es responsable y qué le puede pasar a la empresa?",
@@ -203,13 +244,14 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "08-responsabilidades",
-  "respuesta": "La responsable de la faena es Anglo American Sur. Hay tres caminos abiertos:\n\n- **Sanción administrativa:** el 17 de diciembre la SMA le formuló tres cargos (uno gravísimo, uno grave y uno leve). La multa máxima es de 16.000 UTA, unos 13,8 millones de dólares, y también puede haber clausura o revocación del permiso. Como es reincidente, la empresa no puede cerrar el caso con un programa de cumplimiento.\n- **Causa penal:** la SMA presentó tres denuncias a la Fiscalía. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado.\n- **Reparación del daño:** el 21 de diciembre el Consejo de Defensa del Estado (CDE) pidió al Tribunal Ambiental medidas urgentes por 30 días. Todavía no presenta una demanda: evalúa acciones civiles y penales para que la empresa repare la cuenca.\n- **Querellas:** la fundación Modatima presentó una querella por daño ambiental grave y por afectar el agua potable.\n\n**Qué puedes hacer:** estas causas duran meses. Aquí iremos sumando cada resolución oficial."
+  "respuesta": "La responsable de la faena es Anglo American Sur. Hay varios caminos abiertos:\n\n- **Sanción administrativa:** el 17 de diciembre la SMA le formuló tres cargos (uno gravísimo, uno grave y uno leve). La multa máxima es de 16.000 UTA, unos 13,8 millones de dólares, y también puede haber clausura o revocación del permiso. Como es reincidente, la empresa no puede cerrar el caso con un programa de cumplimiento.\n- **Causa penal:** la SMA presentó tres denuncias a la Fiscalía y el Consejo de Defensa del Estado (CDE) se querelló contra dos ejecutivos de la empresa. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado.\n- **Reparación del daño:** el CDE demandó a la empresa ante el Segundo Tribunal Ambiental para que repare los ríos, los sedimentos y los suelos, y compense lo que no se pueda recuperar. También pidió medidas urgentes por 30 días.\n- **Querellas:** la fundación Modatima presentó una querella por daño ambiental grave y por afectar el agua potable.\n\n**Qué puedes hacer:** estas causas duran meses. Aquí iremos sumando cada resolución oficial."
  },
  {
   "variantes": [
    "¿fue un accidente?",
    "¿la empresa pudo evitarlo?",
-   "¿la empresa sabía que podía pasar?"
+   "¿la empresa sabía que podía pasar?",
+   "¿fue por el deshielo?"
   ],
   "fuentes": [
    {
@@ -241,6 +283,12 @@
     "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/",
     "fecha": "2026-12-22",
     "oficial": false
+   },
+   {
+    "nombre": "Diario Constitucional, CDE demanda a Anglo American por daño ambiental",
+    "url": "https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por",
+    "fecha": "2026-12-23",
+    "oficial": false
    }
   ],
   "pregunta": "¿Fue culpa de las lluvias o del fenómeno de El Niño?",
@@ -248,7 +296,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "09-nino-o-negligencia",
-  "respuesta": "La primera descarga, el 25 de noviembre, partió con una falla eléctrica en las bombas de una planta de la mina, según informaron la empresa y la Superintendencia del Medio Ambiente (SMA). La empresa lo atribuye a un deshielo récord. Este año sí hubo eventos de clima extremo sin precedentes en los registros, pero las descargas siguientes no se explican por esa falla: ocurrieron cuando la empresa ya estaba advertida y no logró anticiparse.\n\nSegún una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. Entre los cargos de la SMA, dos sensores de monitoreo en línea del río San Francisco llevaban 150 y 294 días sin transmitir datos. La SMA también afirma que le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.\n\n**Qué puedes hacer:** cuando hables del tema, distingue lo que dice la empresa de lo que constatan las autoridades."
+  "respuesta": "La primera descarga, el 25 de noviembre, partió con una falla eléctrica en las bombas de una planta de la mina, según informaron la empresa y la Superintendencia del Medio Ambiente (SMA). La empresa lo atribuye a un deshielo récord. Pero, según la demanda del Consejo de Defensa del Estado, en noviembre ella misma informó que había la mayor acumulación de nieve en 40 años, y su permiso ya consideraba el riesgo de deshielos extraordinarios. Este año sí hubo eventos de clima extremo sin precedentes en los registros, pero las descargas siguientes no se explican por la falla eléctrica: ocurrieron cuando la empresa ya estaba advertida y no logró anticiparse.\n\nSegún una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. Entre los cargos de la SMA, dos sensores de monitoreo en línea del río San Francisco llevaban 150 y 294 días sin transmitir datos. La SMA también afirma que le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.\n\n**Qué puedes hacer:** cuando hables del tema, distingue lo que dice la empresa de lo que constatan las autoridades."
  },
  {
   "variantes": [
@@ -322,5 +370,393 @@
   "verificado": "2026-12-23",
   "id": "12-reforma-sma",
   "respuesta": "En el Senado se discute un proyecto que cambia las reglas de la Superintendencia del Medio Ambiente (boletín 16.553-12). En septiembre, la comisión de Medio Ambiente aprobó una indicación del Gobierno: aunque haya daño ambiental, la empresa podría cerrar su caso sin multa si cumple un «programa de cumplimiento». El proyecto original de 2024 decía lo contrario.\n\nSegún la prensa, hoy Anglo American no puede usar esa salida porque es reincidente. Aun así, se advierte que si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.\n\n**Qué puedes hacer:** sigue la votación en senado.cl. Reparar el daño y sancionar a la empresa no se excluyen: tienen que ir juntos."
+ },
+ {
+  "variantes": [
+   "¿pueden tomar agua de la llave las guaguas?",
+   "estoy embarazada, ¿puedo tomar agua?",
+   "¿y los niños y los adultos mayores?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "T13, advierten que hervir el agua no elimina el manganeso",
+    "url": "https://www.t13.cl/noticia/nacional/manganeso-rio-mapocho-advierten-hervir-agua-no-hace-potable-16-12-2026",
+    "fecha": "2026-12-16",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Qué agua uso para la mamadera o si estoy embarazada?",
+  "tema": "agua-potable",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "13-mamaderas-y-embarazo",
+  "respuesta": "El Gobierno dice que el agua de la llave es segura y recomendada para todas las personas, también para embarazadas, y que no hace falta comprar agua embotellada.\n\nSegún la prensa, especialistas de la Clínica Alemana aconsejan, por precaución, usar agua embotellada para las mamaderas y para embarazadas si hay dudas sobre el suministro. Es un consejo preventivo: no significa que el agua de la llave esté contaminada.\n\n**Qué puedes hacer:** nunca prepares mamaderas con agua del río o de canales. Si tienes dudas, consulta en tu Cesfam o llama a Salud Responde, 600 360 7777."
+ },
+ {
+  "variantes": [
+   "¿hervir el agua saca el manganeso?",
+   "¿me compro un filtro?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "T13, advierten que hervir el agua no elimina el manganeso",
+    "url": "https://www.t13.cl/noticia/nacional/manganeso-rio-mapocho-advierten-hervir-agua-no-hace-potable-16-12-2026",
+    "fecha": "2026-12-16",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Sirve hervir o filtrar el agua?",
+  "tema": "agua-potable",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "14-hervir-o-filtrar",
+  "respuesta": "Para los metales, no. Según especialistas citados por la prensa, hervir mata bacterias, pero el manganeso sigue en el agua. Los filtros domésticos simples tampoco son una solución.\n\nCon el agua de la llave no hace falta: según el Gobierno, cumple la norma y no tiene metales del derrame.\n\n**Qué puedes hacer:** no uses agua del río ni de canales, aunque la hiervas o la filtres. Si tienes dudas, llama a Salud Responde, 600 360 7777."
+ },
+ {
+  "variantes": [
+   "no tengo agua potable, uso noria",
+   "¿quiénes están más expuestos?",
+   "¿mi pozo está contaminado?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "BioBioChile, Gobierno declara alerta sanitaria",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/gobierno-declara-alerta-sanitaria-tras-nuevos-derrames-de-material-peligroso-al-mapocho.shtml",
+    "fecha": "2026-12-19",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Qué pasa si saco agua de una noria, un pozo o una vertiente?",
+  "tema": "agua-potable",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "15-norias-y-pozos",
+  "respuesta": "Los análisis oficiales que dicen que el agua es segura son del agua potable de la red. No permiten saber cómo está el agua de una noria, un pozo o una vertiente en particular.\n\nSegún la prensa, la alerta sanitaria del 19 de diciembre facilita que los municipios contraten con urgencia camiones aljibe para sectores que dependen de norias, como la zona de la ruta G-21, en Lo Barnechea.\n\n**Qué puedes hacer:** pide a tu municipio que analice tu agua y pregunta por la entrega de agua potable. Si tienes síntomas, llama a Salud Responde, 600 360 7777."
+ },
+ {
+  "variantes": [
+   "¿el manganeso hace mal?",
+   "¿qué efectos tiene el manganeso en los niños?",
+   "¿es tóxico el manganeso?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "T13, advierten que hervir el agua no elimina el manganeso",
+    "url": "https://www.t13.cl/noticia/nacional/manganeso-rio-mapocho-advierten-hervir-agua-no-hace-potable-16-12-2026",
+    "fecha": "2026-12-16",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Qué le puede hacer a la salud el agua del río?",
+  "tema": "salud",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "16-agua-del-rio-y-salud",
+  "respuesta": "El manganeso en exceso puede afectar el sistema nervioso. Según una neuróloga infantil de la Clínica Alemana, citada por la prensa, los más sensibles son los fetos y los lactantes. También aclara que no está del todo establecido qué nivel ni cuánto tiempo de exposición se necesitan para que aparezcan efectos.\n\nEl Gobierno busca casos en los servicios de salud y, al 23 de diciembre, no se han reportado.\n\n**Qué puedes hacer:** no bebas, no cocines ni te bañes con agua del río o de los canales. Si tuviste contacto y te sientes mal, llama a Salud Responde, 600 360 7777."
+ },
+ {
+  "variantes": [
+   "¿cuántas veces sobre la norma estaba el manganeso?",
+   "¿de dónde sale lo de las 94 veces?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Interferencia, el daño ambiental que dejó Los Bronces en el Mapocho",
+    "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-tres-episodios-de-contaminacion-con",
+    "fecha": "2026-12-20",
+    "oficial": false
+   },
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   }
+  ],
+  "pregunta": "¿Es verdad que el manganeso estaba 94 veces sobre la norma?",
+  "tema": "salud",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "17-94-veces-la-norma",
+  "respuesta": "Sí, pero en el agua del río y comparado con la norma para riego. Es una medición del 4 de diciembre en El Arrayán, de un estudio encargado por el Gobierno de Santiago: 18,772 miligramos por litro, cuando el máximo para riego es 0,2.\n\nNo es el agua de la llave. El mismo estudio aclara que esos resultados, por sí solos, no permiten concluir que haya alimentos contaminados.\n\n**Qué puedes hacer:** cuando compartas la cifra, di siempre que es del río y de la norma de riego."
+ },
+ {
+  "variantes": [
+   "¿siguen los derrames?",
+   "¿la mina sigue botando ácido al río?",
+   "¿terminó la emergencia?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Diario y Radio Universidad de Chile, SMA desmiente versión de Anglo American",
+    "url": "https://radio.uchile.cl/2026/12/22/sma-desmiente-version-de-anglo-american-descargas-en-los-bronces-continuaron-pese-a-reporte-de-la-minera/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   },
+   {
+    "nombre": "Diario Financiero, Anglo American rebate dichos de la SMA",
+    "url": "https://www.df.cl/empresas/medio-ambiente/anglo-american-rebate-dichos-de-la-sma-asegura-que-descargas-se-detuvieron",
+    "fecha": "2026-12-22",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Ya se detuvo la descarga?",
+  "tema": "contexto",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "18-se-detuvo-la-descarga",
+  "respuesta": "Todavía no está confirmado. El reporte oficial del 23 de diciembre dice que no hay descarga visible, pero aclara que es la versión de la empresa y que falta que la Superintendencia del Medio Ambiente (SMA) la verifique.\n\nAntes hubo versiones distintas. La empresa sostiene que la descarga terminó el domingo 20 de diciembre en la noche. La SMA dice que el lunes 21 en la mañana fiscalizó y todavía salían 10 litros por segundo.\n\n**Qué puedes hacer:** revisa el estado del día en gob.cl/reportemapocho."
+ },
+ {
+  "variantes": [
+   "¿cuándo avisó Anglo American?",
+   "¿la empresa ocultó el derrame?",
+   "¿cuánto se demoró en avisar la minera?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Chilevisión, Anglo American habría tardado más de 10 horas en notificar",
+    "url": "https://www.chilevision.cl/noticias/nacional/anglo-american-habria-tardado-mas-de-10-horas-en-notificar-a-aguas-andinas-sobre-el-primer-derrame-de-los-bronces/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   },
+   {
+    "nombre": "Diario Constitucional, CDE demanda a Anglo American por daño ambiental",
+    "url": "https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por",
+    "fecha": "2026-12-23",
+    "oficial": false
+   },
+   {
+    "nombre": "Diario y Radio Universidad de Chile, CDE se querella y demanda daño ambiental",
+    "url": "https://radio.uchile.cl/2026/12/22/cde-se-querella-demanda-dano-ambiental-y-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Avisó a tiempo la empresa?",
+  "tema": "responsabilidades",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "19-aviso-de-la-empresa",
+  "respuesta": "Según el Consejo de Defensa del Estado (CDE), no. El primer rebalse fue a las 3:40 de la madrugada del 25 de noviembre, y la empresa de agua potable recibió el aviso más de diez horas después, cuando ya había notado el cambio en el agua.\n\nEl CDE también acusa a la empresa de no informar la rotura de un ducto que causó la descarga iniciada el 27 de noviembre. Son acusaciones que tendrán que resolver los tribunales.\n\n**Qué puedes hacer:** al contarlo, di que es lo que sostiene el CDE."
+ },
+ {
+  "variantes": [
+   "¿por qué no alertaron antes a la población?",
+   "¿la autoridad no hizo nada?",
+   "¿por qué se demoró la alerta sanitaria?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Diario y Radio Universidad de Chile, SMA desmiente versión de Anglo American",
+    "url": "https://radio.uchile.cl/2026/12/22/sma-desmiente-version-de-anglo-american-descargas-en-los-bronces-continuaron-pese-a-reporte-de-la-minera/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   },
+   {
+    "nombre": "BioBioChile, Gobierno declara alerta sanitaria",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/gobierno-declara-alerta-sanitaria-tras-nuevos-derrames-de-material-peligroso-al-mapocho.shtml",
+    "fecha": "2026-12-19",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Cuándo reaccionó la autoridad?",
+  "tema": "que-se-esta-haciendo",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "20-respuesta-de-la-autoridad",
+  "respuesta": "Estos son los hechos principales, según la prensa:\n\n- **25 de noviembre:** primer derrame.\n- **Diciembre:** la Superintendencia del Medio Ambiente (SMA) dictó dos grupos de medidas urgentes.\n- **17 de diciembre:** la SMA formuló cargos a la empresa.\n- **19 de diciembre:** el Gobierno decretó la alerta sanitaria, más de tres semanas después del primer derrame. Ese día también se ordenó paralizar la mina por 10 días.\n\nEl Gobierno explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.\n\n**Qué puedes hacer:** puedes pedir esa información a los organismos públicos por la Ley de Transparencia."
+ },
+ {
+  "variantes": [
+   "¿cuántos años quedarán los metales en el fondo del río?",
+   "¿por qué importa el barro si el agua se aclara?",
+   "¿los sedimentos están contaminados?",
+   "¿puede llegar la contaminación a los suelos?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Interferencia, el daño ambiental que dejó Los Bronces en el Mapocho",
+    "url": "https://interferencia.cl/articulos/el-dano-ambiental-que-dejo-los-bronces-en-el-mapocho-tres-episodios-de-contaminacion-con",
+    "fecha": "2026-12-20",
+    "oficial": false
+   },
+   {
+    "nombre": "Diario Constitucional, CDE demanda a Anglo American por daño ambiental",
+    "url": "https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por",
+    "fecha": "2026-12-23",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Cuánto tiempo pueden quedar los metales en el río?",
+  "tema": "rio",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "21-metales-en-el-fondo",
+  "respuesta": "Todavía no se sabe. No hay estudios publicados del barro del fondo del río (los sedimentos). Una investigadora citada por la prensa advierte que los efectos podrían durar años o incluso décadas, porque los metales no se degradan.\n\nPor eso, que el agua se vea limpia no basta para decir que el río se recuperó. Según la demanda del Consejo de Defensa del Estado, los metales del fondo pueden volver al agua con una crecida o un deshielo, y la contaminación también alcanza a los suelos.\n\n**Qué puedes hacer:** no te acerques al agua ni al barro de la orilla, aunque el río se vea claro."
+ },
+ {
+  "variantes": [
+   "¿qué pasa con los peces?",
+   "¿se murieron animales?",
+   "¿qué pasó con los patos y los cisnes?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "El Mostrador, club investiga mortandad de animales en laguna",
+    "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/club-de-golf-los-leones-investiga-mortandad-de-animales-en-laguna-abastecida-por-el-mapocho/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Murieron los peces del Mapocho?",
+  "tema": "rio",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "22-peces-y-fauna",
+  "respuesta": "No tenemos un informe oficial sobre los peces del río.\n\nLo que sí informó la prensa es la muerte de cisnes, patos silvestres y peces en la laguna del Club de Golf Los Leones, en Las Condes, que se llenaba con agua del Mapocho. La causa no está determinada: los análisis del agua se esperan para fines de diciembre.\n\n**Qué puedes hacer:** si ves animales muertos o enfermos cerca del río, no los toques y avisa a la autoridad."
+ },
+ {
+  "variantes": [
+   "¿cuánto costará recuperar el río?",
+   "¿el río se va a recuperar?",
+   "¿quién va a limpiar el Mapocho?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Diario Constitucional, CDE demanda a Anglo American por daño ambiental",
+    "url": "https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por",
+    "fecha": "2026-12-23",
+    "oficial": false
+   },
+   {
+    "nombre": "Diario y Radio Universidad de Chile, CDE se querella y demanda daño ambiental",
+    "url": "https://radio.uchile.cl/2026/12/22/cde-se-querella-demanda-dano-ambiental-y-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Se puede reparar el río y quién paga?",
+  "tema": "rio",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "23-reparar-el-rio",
+  "respuesta": "Una parte sí. El Consejo de Defensa del Estado (CDE) demandó a Anglo American para que repare y pague. Entre otras cosas, pide:\n\n- sacar de forma segura los sedimentos contaminados;\n- recuperar la calidad del agua, los suelos y los hábitats del río;\n- limpiar los sistemas de riego;\n- compensar lo que no se pueda recuperar.\n\nTendrá que resolverlo el Segundo Tribunal Ambiental. No encontramos una estimación pública de cuánto costará.\n\n**Qué puedes hacer:** sigue la causa en tribunalambiental.cl."
+ },
+ {
+  "variantes": [
+   "¿qué pasa con los agricultores?",
+   "¿puedo regar mi campo?",
+   "¿hay ayuda para los regantes?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Radio La Señal, Gobierno decretó emergencia agrícola",
+    "url": "https://radiolasenal.cl/gobierno-decreto-emergencia-agricola-en-la-region-metropolitana-por-contaminacion-del-rio-mapocho/",
+    "fecha": "2026-12-20",
+    "oficial": false
+   }
+  ],
+  "pregunta": "Soy agricultor, ¿qué hago?",
+  "tema": "riego-y-alimentos",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "24-agricultores",
+  "respuesta": "No riegues ni laves productos con agua del río o de los canales afectados. Las 19 bocatomas están cerradas de forma preventiva (dato oficial del 23 de diciembre).\n\nSegún la prensa, el Gobierno decretó emergencia agrícola en toda la Región Metropolitana. Con eso, la Seremi de Agricultura puede identificar los predios afectados, constatar daños y coordinar apoyos.\n\n**Qué puedes hacer:**\n\n- registra tus fechas de riego y cosecha;\n- informa tu situación a la Seremi de Agricultura, +56 9 5011 5254, para la ficha FAS;\n- verifica la calidad del agua antes de regar."
+ },
+ {
+  "variantes": [
+   "¿qué le puedo pedir a la municipalidad?",
+   "¿el alcalde puede entregar agua?",
+   "¿la muni puede ayudar?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ley 18.695, Orgánica Constitucional de Municipalidades",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=251693",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Ley 21.364, Sistema Nacional de Prevención y Respuesta ante Desastres",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1163423",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "BioBioChile, Gobierno declara alerta sanitaria",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/19/gobierno-declara-alerta-sanitaria-tras-nuevos-derrames-de-material-peligroso-al-mapocho.shtml",
+    "fecha": "2026-12-19",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Qué puede hacer el municipio?",
+  "tema": "municipio",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "25-municipio",
+  "respuesta": "La ley permite a los municipios actuar en salud pública, medio ambiente, asistencia social y gestión de desastres (Ley 18.695, artículo 4). Además, según la prensa, la alerta sanitaria les facilita contratar servicios con urgencia, como camiones aljibe.\n\n**Qué puedes pedirle:**\n\n- que ubique a las familias que usan norias, pozos o vertientes, analice esa agua y les lleve agua potable;\n- que tome muestras en jardines infantiles, Cesfam y hogares de personas mayores, y publique los resultados;\n- que tenga un plan de reparto por si hay cortes;\n- que ponga avisos para no acercarse al río;\n- que reúna al comité comunal de gestión del riesgo, que preside el alcalde o la alcaldesa (Ley 21.364, artículo 8).\n\nPedir estas medidas no significa que el agua de la llave esté contaminada."
+ },
+ {
+  "variantes": [
+   "¿qué atribuciones tiene el concejo?",
+   "¿cómo pide información un concejal?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Ley 18.695, Orgánica Constitucional de Municipalidades",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=251693",
+    "fecha": "2026-12-23",
+    "oficial": true
+   }
+  ],
+  "pregunta": "¿Qué puedo hacer como concejal o concejala?",
+  "tema": "municipio",
+  "estado": "verificado",
+  "verificado": "2026-12-23",
+  "id": "26-concejales",
+  "respuesta": "La Ley 18.695, en su artículo 79, da estas herramientas:\n\n- **Pedir información:** cualquier concejal o concejala puede hacerlo, por escrito al concejo. El alcalde o la alcaldesa debe responder en un máximo de 15 días.\n- **Proponer medidas:** el concejo puede recomendar al alcalde medidas concretas para la comuna.\n- **Citar a directores municipales:** se necesita el acuerdo de al menos un tercio del concejo.\n\n**Qué puedes hacer:** pregunta por escrito qué análisis de agua ha hecho el municipio, quiénes dependen de norias y qué plan hay si se corta el agua."
  }
 ]

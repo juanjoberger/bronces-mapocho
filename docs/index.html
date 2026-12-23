@@ -163,27 +163,38 @@ const TEMAS = [
   { icono: "💧", nombre: "El agua de mi casa", temas: ["agua-potable"] },
   { icono: "🩺", nombre: "Salud, río y canales", temas: ["salud"] },
   { icono: "🌱", nombre: "Riego y alimentos", temas: ["riego-y-alimentos"] },
+  { icono: "🏞️", nombre: "El daño al río", temas: ["rio"] },
+  { icono: "🏛️", nombre: "Qué puede hacer el municipio", temas: ["municipio"] },
   { icono: "⚖️", nombre: "Responsables y soluciones", temas: ["que-se-esta-haciendo", "responsabilidades", "vias-de-solucion"] },
   { icono: "📰", nombre: "Qué pasó y dónde informarme", temas: ["contexto"] },
 ];
 const SALUD = /sintom|intoxic|dolor|duel|vomit|diarre|mareo|enferm|embaraz|guagua|bebe|hospital|urgenc|picaz|ronch|alergi/;
 const normalizar = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ");
-const VACIAS = new Set("el la los las un una unos unas de del al a y o que en es se me mi mis por para con como cual cuales cuanto cuanta hay esta estan este esto eso lo le les su sus si no ya tengo puedo hago va van ser fue mas muy quien pasa paso sabe saber dice wea weon hoy ahora algo alguien hace hacer haciendo".split(" "));
+const VACIAS = new Set("el la los las un una unos unas de del al a y o que en es se me mi mis por para con como cual cuales cuanto cuanta hay esta estan este esto eso lo le les su sus si no ya tengo puedo hago va van ser fue mas muy quien pasa paso sabe saber dice wea weon hoy ahora algo alguien hace hacer haciendo tiene tienen cuando donde".split(" "));
 // Grupos de palabras que significan lo mismo para la búsqueda. La primera es la que se guarda.
 const SINONIMOS = [
-  ["llave", "grifo", "canilla", "caneria", "canerias", "potable", "casa", "depa", "departamento", "hervida", "hervirla", "bidon", "bidones", "embotellada", "filtro", "filtrar", "ducharme", "ducha", "tina", "cocinar", "aguas", "andinas", "sanitaria", "cordillera"],
-  ["tomar", "beber", "consumir", "hervir", "hierve", "tomarla"],
-  ["guagua", "bebe", "bebes", "hijo", "hija", "hijos", "cabros", "chicos", "abuelo", "abuela", "viejos", "embarazada", "mascota", "mascotas", "perro", "perros", "gato"],
+  ["llave", "grifo", "canilla", "caneria", "canerias", "potable", "casa", "depa", "departamento", "bidon", "bidones", "embotellada", "ducharme", "ducha", "tina", "cocinar", "aguas", "andinas", "sanitaria", "cordillera"],
+  ["tomar", "beber", "consumir", "tomarla"],
+  ["guagua", "mamadera", "mamaderas", "lactante", "lactantes", "embarazadas", "embarazo", "bebe", "bebes", "hijo", "hija", "hijos", "cabros", "chicos", "abuelo", "abuela", "viejos", "embarazada", "mascota", "mascotas", "perro", "perros", "gato"],
   ["verdura", "verduras", "lechuga", "tomate", "tomates", "hortaliza", "fruta", "feria", "alimento", "alimentos", "comida", "cultivo", "cosecha", "comer", "verduleria", "vega", "lechugas", "papas", "cebolla", "cebollas", "porotos", "choclo", "huerta", "huerto", "frutas", "lavarlas", "lavar"],
-  ["riego", "regar", "agricultor", "agricultores", "campo", "parcela", "chacra", "regante", "regantes", "acequia", "bocatoma", "bocatomas", "talagante", "penaflor", "melipilla", "pudahuel", "animales", "ganado", "noria"],
+  ["riego", "regar", "agricultor", "agricultores", "campo", "parcela", "chacra", "regante", "regantes", "acequia", "bocatoma", "bocatomas", "talagante", "penaflor", "melipilla", "pudahuel", "ganado"],
   ["banar", "banarme", "banarse", "piscina", "nadar", "pescar", "pesca", "jardin", "pasto", "patio", "tocar", "toque", "mojarse", "mojarme", "chapotear", "orilla", "costanera"],
-  ["corte", "cortar", "cortaron", "cortan", "racionamiento", "faltar", "falta", "suministro", "barnechea", "condes", "vitacura", "arrayan", "juntar", "acopiar", "presion"],
+  ["corte", "cortar", "cortaron", "cortan", "racionamiento", "faltar", "falta", "suministro", "barnechea", "condes", "vitacura", "arrayan", "juntar", "acopiar"],
   ["fiscaliza", "controla", "controlar", "supervisa", "superintendencia", "sma", "autoridad", "paralizar", "paralizaron", "paralizacion", "operando", "funcionando", "sigue", "parada", "parar", "detenida", "gobierno", "ministro", "ministra", "estado", "seremi", "dga", "tribunal", "hacen"],
   ["multa", "sancion", "castigo", "preso", "carcel", "imputado", "gerente", "ceo", "fiscalia", "querella", "cerrar", "clausura", "responsable", "culpable", "multazo", "cana", "juicio", "demanda", "demandar", "cde", "pillaron", "wanblad", "castigar"],
   ["culpa", "lluvia", "deshielo", "clima", "accidente", "evitar", "sabia", "mintio", "mienten", "negligencia", "fenomeno", "nieve", "nevazon", "calor", "excusa", "falla", "electrica", "descuido", "cago", "cagazo", "cagada", "embarro", "ocultaron", "escondieron"],
   ["proyecto", "ley", "leyes", "congreso", "propone", "propuesta", "frente", "amplio", "fa", "diputado", "diputados", "solucion", "soluciones", "senado", "camara", "boric", "comision", "investigadora", "repita", "vuelva", "prevenir", "cambiar"],
   ["reforma", "perdonar", "perdon", "cumplimiento", "kast", "impunidad", "beneficia", "librarse", "salvarse", "zafar", "zafa", "safar", "gratis", "impune", "piola", "indicacion"],
   ["informarme", "informacion", "datos", "confiable", "telefono", "numero", "llamo", "llamar", "cifras", "fuente", "fuentes", "noticias", "fake", "falso", "verdad", "cierto", "chequear", "pagina", "web", "link", "fono", "responde"],
+  ["hervir", "hierve", "hervida", "hervirla", "filtro", "filtros", "filtrar", "purificador"],
+  ["noria", "norias", "pozo", "pozos", "vertiente", "vertientes", "puntera", "aljibe"],
+  ["peces", "pez", "fauna", "animales", "aves", "patos", "cisnes", "coipos"],
+  ["municipio", "municipalidad", "municipal", "muni", "alcalde", "alcaldesa"],
+  ["concejal", "concejales", "concejala", "concejalas", "concejo"],
+  ["sedimentos", "sedimento", "fondo", "barro", "decadas", "anos", "suelo", "suelos"],
+  ["reparar", "recuperar", "recuperara", "limpiar", "restaurar", "costara", "costar"],
+  ["avisar", "aviso", "avisaron", "demoro", "demoraron", "tardo", "tarde"],
+  ["descarga", "descargas", "derrame", "derrames", "vertimiento", "botando", "detuvo", "termino"],
   ["manganeso", "metal", "metales", "toxico", "toxica", "veneno", "acido", "acida", "cobre", "quimico", "quimicos", "norma", "limite", "niveles", "medicion"],
 ];
 const raiz = p => p.slice(0, 5);

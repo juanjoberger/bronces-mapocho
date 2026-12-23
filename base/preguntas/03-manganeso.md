@@ -13,7 +13,7 @@ fuentes:
     oficial: true
 ---
 
-El manganeso es un metal que está en la naturaleza, pero en exceso hace daño. El 23 de diciembre a las 7 de la mañana, el río tenía 0,95 miligramos por litro en la bocatoma. Eso es 20 % menos que el día anterior, pero todavía está sobre el límite de 0,6.
+El manganeso es un metal que está en la naturaleza, pero en exceso hace daño. El 23 de diciembre a las 9 de la mañana, el río tenía 0,90 miligramos por litro en la bocatoma San Enrique. Va bajando, pero todavía está sobre el límite de 0,6.
 
 Esa medición es del agua del río, no del agua de la llave, que sí cumple la norma.
 
