@@ -5,186 +5,314 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pregúntale al Mapocho · Los Bronces y el agua</title>
 <meta name="description" content="Respuestas claras, con fuente, sobre los vertimientos de Los Bronces en la cuenca del Mapocho.">
+<meta property="og:title" content="Pregúntale al Mapocho">
+<meta property="og:description" content="¿Puedo tomar agua de la llave? ¿Qué pasa con el riego? Respuestas claras y con fuente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
+  /* Paleta provisoria: se reemplaza por la de las organizaciones cuando llegue su manual. */
   :root {
-    --tinta: #1a1a1a; --suave: #4a4a4a; --fondo: #ffffff; --panel: #f2f5f4;
-    --acento: #0b5d4f; --acento-claro: #e3f0ed; --aviso: #7a4a00; --aviso-fondo: #fff4e0;
-    --borde: #c9d3d0;
+    --tinta: #16201e; --suave: #3d4a47; --fondo: #fbfcfc; --panel: #eef3f2;
+    --marca: #0b5d4f; --marca-osc: #08453b; --marca-claro: #ddeee9;
+    --aviso: #6b3f00; --aviso-fondo: #fff1d6; --alerta: #8a1c1c; --alerta-fondo: #fde8e8;
+    --borde: #b9c7c3; --foco: #b45309;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-         font-size: 1.125rem; line-height: 1.55; color: var(--tinta); background: var(--fondo); }
-  header { background: var(--acento); color: #fff; padding: 1rem 1.25rem; }
-  header h1 { margin: 0; font-size: 1.5rem; }
-  header p { margin: .25rem 0 0; font-size: 1rem; }
-  main { max-width: 42rem; margin: 0 auto; padding: 1rem 1rem 8rem; }
+  html { scroll-padding-top: 1rem; }
+  body { margin: 0; font-family: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         font-size: 1.1875rem; line-height: 1.6; color: var(--tinta); background: var(--fondo); }
+  a { color: var(--marca); text-underline-offset: .15em; }
   .saltar { position: absolute; left: -999px; }
-  .saltar:focus { left: 1rem; top: 1rem; background: #fff; color: var(--tinta); padding: .5rem; z-index: 2; }
-  #conversacion { display: flex; flex-direction: column; gap: .75rem; }
-  .burbuja { padding: .85rem 1rem; border-radius: 1rem; max-width: 92%; }
-  .bot { background: var(--panel); align-self: flex-start; border-bottom-left-radius: .25rem; }
-  .persona { background: var(--acento); color: #fff; align-self: flex-end; border-bottom-right-radius: .25rem; }
-  .bot p { margin: 0 0 .6rem; } .bot p:last-child { margin-bottom: 0; }
-  .bot ul { margin: 0 0 .6rem; padding-left: 1.25rem; }
-  .sello { display: inline-block; font-size: .875rem; font-weight: 600; padding: .1rem .55rem;
-           border-radius: 999px; margin-bottom: .5rem; }
-  .oficial { background: var(--acento-claro); color: var(--acento); }
-  .prensa { background: var(--aviso-fondo); color: var(--aviso); }
-  .fuentes { font-size: .9375rem; color: var(--suave); margin-top: .6rem; }
-  .fuentes a { color: var(--acento); }
-  h2 { font-size: 1.125rem; margin: 1.5rem 0 .5rem; }
-  .sugerencias { display: flex; flex-wrap: wrap; gap: .5rem; }
-  button, input { font: inherit; }
-  .chip { background: #fff; color: var(--acento); border: 2px solid var(--acento); border-radius: 999px;
-          padding: .45rem .9rem; cursor: pointer; text-align: left; }
-  .chip:hover { background: var(--acento-claro); }
-  form { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid var(--borde);
-         padding: .75rem 1rem; }
-  .fila { max-width: 42rem; margin: 0 auto; display: flex; gap: .5rem; }
-  label { position: absolute; left: -999px; }
-  input { flex: 1; min-width: 0; padding: .7rem .9rem; border: 2px solid var(--borde); border-radius: .75rem; color: var(--tinta); }
-  .enviar { background: var(--acento); color: #fff; border: 0; border-radius: .75rem; padding: .7rem 1.1rem; cursor: pointer; }
-  :focus-visible { outline: 3px solid #d97706; outline-offset: 2px; }
-  footer { font-size: .9375rem; color: var(--suave); margin-top: 2rem; }
-  footer a { color: var(--acento); }
-  @media (prefers-reduced-motion: no-preference) { .burbuja { animation: aparecer .2s ease-out; } }
-  @keyframes aparecer { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  .saltar:focus { left: 1rem; top: 1rem; background: #fff; color: var(--tinta); padding: .5rem 1rem; z-index: 10; }
+  :focus-visible { outline: 3px solid var(--foco); outline-offset: 2px; }
+  .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  header { background: var(--marca); color: #fff; padding: 1.25rem 1rem 1.5rem; }
+  .contenedor { max-width: 40rem; margin: 0 auto; }
+  .logos { display: flex; gap: 1rem; align-items: center; margin-bottom: .75rem; min-height: 0; }
+  .logos img { height: 2.5rem; width: auto; background: #fff; border-radius: .4rem; padding: .2rem .4rem; }
+  header h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; }
+  header p { margin: .4rem 0 0; }
+
+  .oficiales { background: #fff; border-bottom: 1px solid var(--borde); }
+  .oficiales .contenedor { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: .6rem 1rem; font-size: 1rem; }
+  .oficiales a { font-weight: 700; }
+
+  main { padding: 1rem 1rem 9rem; }
+  h2 { font-size: 1.25rem; margin: 1.25rem 0 .6rem; }
+  .temas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: .6rem; }
+  .tema { display: flex; gap: .7rem; align-items: center; text-align: left; background: #fff; color: var(--tinta);
+          border: 2px solid var(--borde); border-radius: .9rem; padding: .8rem 1rem; cursor: pointer; font: inherit; font-weight: 700; }
+  .tema:hover { border-color: var(--marca); background: var(--marca-claro); }
+  .tema .icono { font-size: 1.6rem; line-height: 1; }
+
+  #conversacion { display: flex; flex-direction: column; gap: .9rem; margin-top: 1rem; }
+  .burbuja { padding: .9rem 1.1rem; border-radius: 1.1rem; max-width: 94%; }
+  .bot { background: var(--panel); align-self: flex-start; border-bottom-left-radius: .3rem; }
+  .persona { background: var(--marca); color: #fff; align-self: flex-end; border-bottom-right-radius: .3rem; }
+  .bot p { margin: 0 0 .65rem; } .bot p:last-child { margin-bottom: 0; }
+  .bot ul { margin: 0 0 .65rem; padding-left: 1.3rem; } .bot li { margin-bottom: .3rem; }
+  .bot h3 { font-size: 1.1875rem; margin: 0 0 .5rem; }
+  .sello { display: inline-block; font-size: .9375rem; font-weight: 700; padding: .1rem .6rem; border-radius: 999px; margin-bottom: .6rem; }
+  .sello.oficial { background: var(--marca-claro); color: var(--marca-osc); }
+  .sello.prensa { background: var(--aviso-fondo); color: var(--aviso); }
+  .salud { background: var(--alerta-fondo); color: var(--alerta); border-radius: .7rem; padding: .6rem .8rem; margin-bottom: .7rem; font-weight: 700; }
+  .salud a { color: var(--alerta); }
+  .fuentes { font-size: 1rem; color: var(--suave); margin-top: .7rem; }
+  .acciones { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .8rem; }
+  .boton { display: inline-flex; align-items: center; gap: .4rem; font: inherit; font-size: 1rem; font-weight: 700;
+           border-radius: 999px; padding: .5rem 1rem; cursor: pointer; text-decoration: none; border: 2px solid var(--marca); }
+  .boton.lleno { background: var(--marca); color: #fff; }
+  .boton.vacio { background: #fff; color: var(--marca); }
+  .chips { display: flex; flex-direction: column; gap: .5rem; margin-top: .6rem; }
+  .chip { font: inherit; text-align: left; background: #fff; color: var(--marca-osc); border: 2px solid var(--marca);
+          border-radius: .8rem; padding: .55rem .9rem; cursor: pointer; }
+  .chip:hover { background: var(--marca-claro); }
+  .etiqueta { font-size: 1rem; font-weight: 700; color: var(--suave); margin: .9rem 0 0; }
+
+  form { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 2px solid var(--borde); padding: .6rem 1rem .8rem; }
+  form label { display: block; font-size: 1rem; font-weight: 700; margin-bottom: .3rem; }
+  .fila { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .fila input { flex: 1 1 10rem; }
+  input { flex: 1; min-width: 0; font: inherit; padding: .7rem .9rem; border: 2px solid var(--suave); border-radius: .8rem; color: var(--tinta); background: #fff; }
+  .redondo { font: inherit; font-weight: 700; border: 0; border-radius: .8rem; padding: .7rem 1rem; cursor: pointer; background: var(--marca); color: #fff; }
+  #microfono { background: #fff; color: var(--marca); border: 2px solid var(--marca); padding: .6rem .8rem; border-radius: .8rem; }
+  #microfono[aria-pressed="true"] { background: var(--alerta); color: #fff; border-color: var(--alerta); }
+  #estado-voz { font-size: .9375rem; color: var(--suave); min-height: 1.2em; margin: .25rem 0 0; }
+
+  @media (max-height: 34rem), (max-width: 15rem) { form { position: static; } main { padding-bottom: 1rem; } }
+  footer { font-size: 1rem; color: var(--suave); margin-top: 2.5rem; border-top: 1px solid var(--borde); padding-top: 1rem; }
+  @media (prefers-reduced-motion: no-preference) { .burbuja { animation: aparecer .25s ease-out; } }
+  @keyframes aparecer { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 </style>
 </head>
 <body>
-<a class="saltar" href="#pregunta">Ir a escribir una pregunta</a>
 <header>
-  <h1>Pregúntale al Mapocho</h1>
-  <p>Los Bronces y el agua: respuestas claras, con su fuente.</p>
+  <a class="saltar" href="#pregunta">Ir a escribir una pregunta</a>
+  <div class="contenedor">
+    <div class="logos" id="logos"></div>
+    <h1>Pregúntale al Mapocho</h1>
+    <p>Lo que pasa con Los Bronces y el agua, explicado simple y con su fuente.</p>
+  </div>
 </header>
-<main>
+
+<nav class="oficiales" aria-label="Fuentes oficiales">
+  <div class="contenedor">
+    <a href="https://www.gob.cl/reportemapocho/">Cifras oficiales de hoy</a>
+    <a href="tel:6003607777">Salud Responde: 600 360 7777</a>
+  </div>
+</nav>
+
+<main class="contenedor" id="principal">
+  <h2 id="t-temas">¿Qué quieres saber?</h2>
+  <div class="temas" id="temas" role="group" aria-labelledby="t-temas"></div>
+
   <div id="conversacion" aria-live="polite"></div>
 
-  <h2 id="titulo-sugerencias">Preguntas frecuentes</h2>
-  <div class="sugerencias" id="sugerencias" role="group" aria-labelledby="titulo-sugerencias"></div>
-
   <footer>
-    <p>Una iniciativa del Frente Ecosocial. Respondemos solo con datos que tienen fuente, y marcamos lo que todavía no confirma una fuente oficial.</p>
-    <p>¿Una emergencia de salud? Llama a <a href="tel:6003607777">Salud Responde, 600 360 7777</a>.</p>
-    <p>Datos y código abiertos en <a href="https://github.com/juanjoberger/bronces-mapocho">GitHub</a>. Datos al <span id="fecha"></span>.</p>
+    <p>Una iniciativa del Frente Ecosocial. Solo respondemos con datos que tienen fuente. Lo que todavía no confirma una fuente oficial lo marcamos como «por confirmar».</p>
+    <p>Esto no reemplaza la atención de salud: ante síntomas, llama a <a href="tel:6003607777">Salud Responde, 600 360 7777</a>.</p>
+    <p>Datos y código abiertos en <a href="https://github.com/juanjoberger/bronces-mapocho">GitHub</a>. Información al <span id="fecha"></span>.</p>
   </footer>
 </main>
 
-<form id="formulario" autocomplete="off">
-  <div class="fila">
-    <label for="pregunta">Escribe tu pregunta</label>
-    <input id="pregunta" type="text" placeholder="Escribe tu pregunta…" enterkeyhint="send">
-    <button class="enviar" type="submit">Preguntar</button>
+<form id="formulario" autocomplete="off" role="search" aria-label="Hacer una pregunta">
+  <div class="contenedor">
+    <label for="pregunta">Escribe tu pregunta con tus palabras</label>
+    <div class="fila">
+      <input id="pregunta" type="text" placeholder="Escribe aquí…" enterkeyhint="send">
+      <button id="microfono" type="button" aria-pressed="false" hidden>
+        <span aria-hidden="true">🎤</span><span class="oculto">Dictar la pregunta</span>
+      </button>
+      <button class="redondo" type="submit">Preguntar</button>
+    </div>
+    <p id="estado-voz" aria-live="polite"></p>
   </div>
 </form>
 
 <script>
-const VACIAS = new Set("el la los las un una unos unas de del al a y o que en es se me mi mis por para con como cual cuales cuanto cuanta hay esta estan este esto eso lo le les su sus si no ya tengo puedo hago va van ser fue".split(" "));
+const URL_SITIO = "https://juanjoberger.github.io/bronces-mapocho/";
+const TEMAS = [
+  { icono: "💧", nombre: "El agua de mi casa", temas: ["agua-potable"] },
+  { icono: "🩺", nombre: "Salud, río y canales", temas: ["salud"] },
+  { icono: "🌱", nombre: "Riego y alimentos", temas: ["riego-y-alimentos"] },
+  { icono: "⚖️", nombre: "Responsables y soluciones", temas: ["que-se-esta-haciendo", "responsabilidades", "vias-de-solucion"] },
+  { icono: "📰", nombre: "Qué pasó y dónde informarme", temas: ["contexto"] },
+];
+const SALUD = /sintom|intoxic|dolor|duel|vomit|diarre|mareo|enferm|embaraz|guagua|bebe|hospital|urgenc|picaz|ronch|alergi/;
+const VACIAS = new Set("el la los las un una unos unas de del al a y o que en es se me mi mis por para con como cual cuales cuanto cuanta hay esta estan este esto eso lo le les su sus si no ya tengo puedo hago va van ser fue mas muy quien pasa paso sabe saber dice".split(" "));
 
-function normalizar(t) {
-  return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ ]/g, " ");
-}
-function palabras(t) {
-  return normalizar(t).split(/\s+/).filter(p => p.length > 2 && !VACIAS.has(p))
-    .map(p => p.length > 5 ? p.slice(0, 5) : p);
-}
+const normalizar = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ");
+const palabras = t => normalizar(t).split(/\s+/).filter(p => p.length > 2 && !VACIAS.has(p)).map(p => p.slice(0, 5));
+const fechaCL = f => f.split("-").reverse().join("-");
 
 let base = [];
 const conv = document.getElementById("conversacion");
 
-function burbuja(clase) {
-  const d = document.createElement("div");
-  d.className = "burbuja " + clase;
-  conv.appendChild(d);
-  return d;
+function el(tag, clase, texto) {
+  const e = document.createElement(tag);
+  if (clase) e.className = clase;
+  if (texto != null) e.textContent = texto;
+  return e;
 }
 
-function negritas(destino, texto) {
-  texto.split(/(\*\*[^*]+\*\*)/).forEach(trozo => {
-    if (trozo.startsWith("**") && trozo.endsWith("**")) {
-      const b = document.createElement("strong");
-      b.textContent = trozo.slice(2, -2);
-      destino.appendChild(b);
-    } else if (trozo) {
-      destino.appendChild(document.createTextNode(trozo));
-    }
-  });
+// Texto con **negritas**, sitios (gob.cl/...) y teléfonos como enlaces.
+function enriquecer(destino, texto) {
+  const patron = /(\*\*[^*]+\*\*)|((?:www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:cl|org|com)(?:\/[^\s,;)]*[^\s,;.)])?)|(\+?56 ?9 ?\d{4} ?\d{4}|600 ?\d{3} ?\d{4})/gi;
+  let ultimo = 0, m;
+  while ((m = patron.exec(texto))) {
+    if (m.index > ultimo) destino.appendChild(document.createTextNode(texto.slice(ultimo, m.index)));
+    if (m[1]) destino.appendChild(el("strong", null, m[1].slice(2, -2)));
+    else if (m[2]) { const a = el("a", null, m[2]); a.href = "https://" + m[2].replace(/^https?:\/\//, ""); destino.appendChild(a); }
+    else { const a = el("a", null, m[3]); a.href = "tel:" + m[3].replace(/\s/g, ""); destino.appendChild(a); }
+    ultimo = patron.lastIndex;
+  }
+  if (ultimo < texto.length) destino.appendChild(document.createTextNode(texto.slice(ultimo)));
 }
 
-function responder(ficha) {
-  const b = burbuja("bot");
-  const sello = document.createElement("span");
-  const oficial = ficha.estado === "verificado";
-  sello.className = "sello " + (oficial ? "oficial" : "prensa");
-  sello.textContent = oficial ? "Dato oficial" : "Incluye datos de prensa, por confirmar";
-  b.appendChild(sello);
+function bloques(destino, texto) {
   let lista = null;
-  ficha.respuesta.split("\n").forEach(linea => {
+  texto.split("\n").forEach(linea => {
     linea = linea.trim();
     if (!linea) { lista = null; return; }
     if (linea.startsWith("- ")) {
-      if (!lista) { lista = document.createElement("ul"); b.appendChild(lista); }
-      const li = document.createElement("li");
-      negritas(li, linea.slice(2));
-      lista.appendChild(li);
-    } else {
-      lista = null;
-      const p = document.createElement("p");
-      negritas(p, linea);
-      b.appendChild(p);
-    }
+      if (!lista) { lista = el("ul"); destino.appendChild(lista); }
+      const li = el("li"); enriquecer(li, linea.slice(2)); lista.appendChild(li);
+    } else { lista = null; const p = el("p"); enriquecer(p, linea); destino.appendChild(p); }
   });
-  const f = document.createElement("div");
-  f.className = "fuentes";
+}
+
+function burbuja(clase) { const d = el("div", "burbuja " + clase); conv.appendChild(d); return d; }
+
+function mostrar(b) {
+  const reducir = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  b.scrollIntoView({ block: "start", behavior: reducir ? "auto" : "smooth" });
+}
+
+function chips(destino, fichas, titulo) {
+  if (!fichas.length) return;
+  destino.appendChild(el("p", "etiqueta", titulo));
+  const c = el("div", "chips");
+  fichas.forEach(f => {
+    const b = el("button", "chip", f.pregunta); b.type = "button";
+    b.addEventListener("click", () => preguntar(f.pregunta, f));
+    c.appendChild(b);
+  });
+  destino.appendChild(c);
+}
+
+function avisoSalud(destino) {
+  const s = el("div", "salud");
+  enriquecer(s, "¿Tienes síntomas? Llama a Salud Responde, 600 360 7777, o acude a tu centro de salud.");
+  destino.appendChild(s);
+}
+
+function responder(ficha, esSalud) {
+  const b = burbuja("bot");
+  if (esSalud) avisoSalud(b);
+  const oficial = ficha.estado === "verificado";
+  b.appendChild(el("span", "sello " + (oficial ? "oficial" : "prensa"),
+    oficial ? "Dato oficial" : "Incluye datos de prensa, por confirmar"));
+  b.appendChild(el("h3", null, ficha.pregunta));
+  bloques(b, ficha.respuesta);
+
+  const f = el("p", "fuentes");
   f.appendChild(document.createTextNode("Fuente: "));
   ficha.fuentes.forEach((fu, i) => {
     if (i) f.appendChild(document.createTextNode(" · "));
-    const a = document.createElement("a");
+    const a = el("a", null, fu.nombre + " (" + fechaCL(fu.fecha) + ")");
     if (/^https:\/\//.test(fu.url)) a.href = fu.url;
-    a.textContent = fu.nombre + " (" + fu.fecha.split("-").reverse().join("-") + ")";
-    a.rel = "noopener";
     f.appendChild(a);
   });
   b.appendChild(f);
-  b.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+
+  const acc = el("div", "acciones");
+  const ofi = el("a", "boton lleno", "Ver cifras oficiales de hoy");
+  ofi.href = "https://www.gob.cl/reportemapocho/";
+  acc.appendChild(ofi);
+  const wa = el("a", "boton vacio", "Compartir por WhatsApp");
+  const primera = ficha.respuesta.split("\n")[0].replace(/\*\*/g, "");
+  wa.href = "https://wa.me/?text=" + encodeURIComponent(ficha.pregunta + "\n" + primera + "\n\nMás aquí: " + URL_SITIO + "#" + ficha.id);
+  acc.appendChild(wa);
+  b.appendChild(acc);
+
+  const relacionadas = base.filter(x => x !== ficha && x.tema === ficha.tema)
+    .concat(base.filter(x => x !== ficha && x.tema !== ficha.tema && x.tema === "contexto"))
+    .slice(0, 2);
+  chips(b, relacionadas, "También te puede servir:");
+  history.replaceState(null, "", "#" + ficha.id);
+  mostrar(b);
 }
 
 function buscar(texto) {
   const q = palabras(texto);
-  let mejor = null, puntaje = 0;
-  base.forEach(f => {
+  return base.map(f => {
     const claves = new Set(palabras([f.pregunta, ...f.variantes, f.tema.replace(/-/g, " ")].join(" ")));
-    const p = q.filter(x => claves.has(x)).length;
-    if (p > puntaje) { puntaje = p; mejor = f; }
-  });
-  return puntaje > 0 ? mejor : null;
+    return { f, p: q.filter(x => claves.has(x)).length };
+  }).filter(r => r.p > 0).sort((a, b) => b.p - a.p);
 }
 
 function preguntar(texto, ficha) {
   burbuja("persona").textContent = texto;
-  ficha = ficha || buscar(texto);
-  if (ficha) return responder(ficha);
+  const esSalud = SALUD.test(normalizar(texto));
+  if (ficha) return responder(ficha, esSalud);
+  const r = buscar(texto);
+  if (r.length && (r.length === 1 || r[0].p > r[1].p)) return responder(r[0].f, esSalud);
   const b = burbuja("bot");
-  const p = document.createElement("p");
-  p.textContent = "Todavía no tengo esa respuesta. Mira las preguntas frecuentes de abajo, o pregúntalo con otras palabras.";
-  b.appendChild(p);
+  if (esSalud) avisoSalud(b);
+  if (r.length) {
+    b.appendChild(el("p", null, "Tengo varias respuestas parecidas. ¿Cuál te sirve?"));
+    chips(b, r.slice(0, 3).map(x => x.f), "Elige una:");
+  } else {
+    b.appendChild(el("p", null, "Todavía no tengo esa respuesta. Puedes elegir un tema de arriba, preguntarlo con otras palabras o revisar las cifras oficiales."));
+    const acc = el("div", "acciones");
+    const ofi = el("a", "boton lleno", "Ver cifras oficiales de hoy"); ofi.href = "https://www.gob.cl/reportemapocho/";
+    acc.appendChild(ofi); b.appendChild(acc);
+  }
+  mostrar(b);
+}
+
+function abrirTema(t) {
+  burbuja("persona").textContent = t.icono + " " + t.nombre;
+  const b = burbuja("bot");
+  b.appendChild(el("p", null, "Estas son las preguntas sobre «" + t.nombre.toLowerCase() + "»:"));
+  chips(b, base.filter(f => t.temas.includes(f.tema)), "Toca una:");
+  mostrar(b);
+}
+
+// Dictado por voz, solo si el navegador lo permite.
+const Reconocer = window.SpeechRecognition || window.webkitSpeechRecognition;
+if (Reconocer) {
+  const mic = document.getElementById("microfono"), estado = document.getElementById("estado-voz");
+  const r = new Reconocer(); r.lang = "es-CL"; r.interimResults = false;
+  mic.hidden = false;
+  mic.addEventListener("click", () => {
+    if (mic.getAttribute("aria-pressed") === "true") { r.stop(); return; }
+    try { r.start(); } catch (e) { return; }
+    mic.setAttribute("aria-pressed", "true"); estado.textContent = "Te escucho… habla ahora.";
+  });
+  r.onresult = e => { const t = e.results[0][0].transcript; document.getElementById("pregunta").value = t; preguntar(t); };
+  r.onerror = () => { estado.textContent = "No pude escucharte. Intenta de nuevo o escribe tu pregunta."; };
+  r.onend = () => { mic.setAttribute("aria-pressed", "false"); if (estado.textContent.startsWith("Te escucho")) estado.textContent = ""; };
 }
 
 fetch("base.json").then(r => r.json()).then(datos => {
   base = datos;
-  document.getElementById("fecha").textContent =
-    datos.map(f => f.verificado).sort().pop().split("-").reverse().join("-");
-  const s = document.getElementById("sugerencias");
-  datos.forEach(f => {
-    const c = document.createElement("button");
-    c.type = "button"; c.className = "chip"; c.textContent = f.pregunta;
-    c.addEventListener("click", () => preguntar(f.pregunta, f));
-    s.appendChild(c);
+  document.getElementById("fecha").textContent = fechaCL(datos.map(f => f.verificado).sort().pop());
+  const cont = document.getElementById("temas");
+  TEMAS.forEach(t => {
+    const b = el("button", "tema"); b.type = "button";
+    const i = el("span", "icono", t.icono); i.setAttribute("aria-hidden", "true");
+    b.appendChild(i); b.appendChild(el("span", null, t.nombre));
+    b.addEventListener("click", () => abrirTema(t));
+    cont.appendChild(b);
   });
-  const hola = burbuja("bot");
-  const p = document.createElement("p");
-  p.textContent = "Hola. Respondo preguntas sobre lo que pasa con Los Bronces y el río Mapocho. Toca una pregunta frecuente o escribe la tuya.";
-  hola.appendChild(p);
+  const id = decodeURIComponent(location.hash.slice(1));
+  const desdeEnlace = base.find(f => f.id === id);
+  if (desdeEnlace) preguntar(desdeEnlace.pregunta, desdeEnlace);
+}).catch(() => {
+  conv.appendChild(el("p", null, "No se pudo cargar la información. Revisa tu conexión y vuelve a intentar."));
 });
 
 document.getElementById("formulario").addEventListener("submit", e => {

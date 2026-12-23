@@ -8,6 +8,10 @@ tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23
 fuentes:
+  - nombre: Reporte Minero, SMA formula cargos a Los Bronces
+    url: https://www.reporteminero.cl/noticia/noticias/2026/12/sma-formula-cargos-los-bronces-arriesga-13-8-millones
+    fecha: 2026-12-17
+    oficial: false
   - nombre: El Mostrador, SMA desmiente a Anglo American y presenta tercera denuncia a Fiscalía
     url: https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/
     fecha: 2026-12-22
@@ -24,8 +28,9 @@ fuentes:
 
 La responsable de la faena es Anglo American Sur. Hay tres caminos abiertos:
 
-- **Sanción administrativa:** la SMA le formuló cargos, que pueden terminar en multas o en la clausura de la faena.
+- **Sanción administrativa:** el 17 de diciembre la SMA le formuló tres cargos (uno gravísimo, uno grave y uno leve). La multa máxima es de 16.000 UTA, unos 13,8 millones de dólares, y también puede haber clausura o revocación del permiso. Como es reincidente, la empresa no puede cerrar el caso con un programa de cumplimiento.
 - **Causa penal:** la SMA presentó tres denuncias a la Fiscalía. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado.
-- **Reparación del daño:** el Consejo de Defensa del Estado pidió medidas urgentes al Tribunal Ambiental y evalúa demandar para que la empresa repare la cuenca.
+- **Reparación del daño:** el 21 de diciembre el Consejo de Defensa del Estado (CDE) pidió al Tribunal Ambiental medidas urgentes por 30 días. Todavía no presenta una demanda: evalúa acciones civiles y penales para que la empresa repare la cuenca.
+- **Querellas:** la fundación Modatima presentó una querella por daño ambiental grave y por afectar el agua potable.
 
 **Qué puedes hacer:** estas causas duran meses. Aquí iremos sumando cada resolución oficial.

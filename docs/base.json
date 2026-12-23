@@ -17,7 +17,7 @@
   "estado": "verificado",
   "verificado": "2026-12-23",
   "id": "01-agua-de-la-llave",
-  "respuesta": "Sí. Al 23 de diciembre, el Gobierno informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nLa contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.\n\n**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
+  "respuesta": "Sí. Al 23 de diciembre, el Gobierno informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nLa contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.\n\nEl 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.\n\n**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
@@ -171,6 +171,12 @@
   ],
   "fuentes": [
    {
+    "nombre": "Reporte Minero, SMA formula cargos a Los Bronces",
+    "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/sma-formula-cargos-los-bronces-arriesga-13-8-millones",
+    "fecha": "2026-12-17",
+    "oficial": false
+   },
+   {
     "nombre": "El Mostrador, SMA desmiente a Anglo American y presenta tercera denuncia a Fiscalía",
     "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/",
     "fecha": "2026-12-22",
@@ -194,7 +200,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "08-responsabilidades",
-  "respuesta": "La responsable de la faena es Anglo American Sur. Hay tres caminos abiertos:\n\n- **Sanción administrativa:** la SMA le formuló cargos, que pueden terminar en multas o en la clausura de la faena.\n- **Causa penal:** la SMA presentó tres denuncias a la Fiscalía. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado.\n- **Reparación del daño:** el Consejo de Defensa del Estado pidió medidas urgentes al Tribunal Ambiental y evalúa demandar para que la empresa repare la cuenca.\n\n**Qué puedes hacer:** estas causas duran meses. Aquí iremos sumando cada resolución oficial."
+  "respuesta": "La responsable de la faena es Anglo American Sur. Hay tres caminos abiertos:\n\n- **Sanción administrativa:** el 17 de diciembre la SMA le formuló tres cargos (uno gravísimo, uno grave y uno leve). La multa máxima es de 16.000 UTA, unos 13,8 millones de dólares, y también puede haber clausura o revocación del permiso. Como es reincidente, la empresa no puede cerrar el caso con un programa de cumplimiento.\n- **Causa penal:** la SMA presentó tres denuncias a la Fiscalía. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado.\n- **Reparación del daño:** el 21 de diciembre el Consejo de Defensa del Estado (CDE) pidió al Tribunal Ambiental medidas urgentes por 30 días. Todavía no presenta una demanda: evalúa acciones civiles y penales para que la empresa repare la cuenca.\n- **Querellas:** la fundación Modatima presentó una querella por daño ambiental grave y por afectar el agua potable.\n\n**Qué puedes hacer:** estas causas duran meses. Aquí iremos sumando cada resolución oficial."
  },
  {
   "variantes": [
@@ -202,6 +208,12 @@
    "¿la empresa pudo evitarlo?"
   ],
   "fuentes": [
+   {
+    "nombre": "Reporte Minero, SMA formula cargos a Los Bronces",
+    "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/sma-formula-cargos-los-bronces-arriesga-13-8-millones",
+    "fecha": "2026-12-17",
+    "oficial": false
+   },
    {
     "nombre": "T13, De una falla eléctrica a la paralización de Los Bronces",
     "url": "https://www.t13.cl/noticia/nacional/de-una-falla-electrica-paralizacion-bronces-como-se-origino-agravo-contaminacio-21-12-2026",
@@ -232,7 +244,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "09-nino-o-negligencia",
-  "respuesta": "La primera descarga, el 25 de noviembre, partió con una falla eléctrica en las bombas de una planta de la mina, según informaron la empresa y la Superintendencia del Medio Ambiente (SMA). La empresa lo atribuye a un deshielo récord. Este año sí hubo eventos de clima extremo sin precedentes en los registros, pero las descargas siguientes no se explican por esa falla: ocurrieron cuando la empresa ya estaba advertida y no logró anticiparse.\n\nSegún una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. La SMA le formuló cargos y afirma que le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.\n\n**Qué puedes hacer:** cuando hables del tema, distingue lo que dice la empresa de lo que constatan las autoridades."
+  "respuesta": "La primera descarga, el 25 de noviembre, partió con una falla eléctrica en las bombas de una planta de la mina, según informaron la empresa y la Superintendencia del Medio Ambiente (SMA). La empresa lo atribuye a un deshielo récord. Este año sí hubo eventos de clima extremo sin precedentes en los registros, pero las descargas siguientes no se explican por esa falla: ocurrieron cuando la empresa ya estaba advertida y no logró anticiparse.\n\nSegún una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. Entre los cargos de la SMA, dos sensores de monitoreo en línea del río San Francisco llevaban 150 y 294 días sin transmitir datos. La SMA también afirma que le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.\n\n**Qué puedes hacer:** cuando hables del tema, distingue lo que dice la empresa de lo que constatan las autoridades."
  },
  {
   "variantes": [
@@ -279,5 +291,31 @@
   "verificado": "2026-12-23",
   "id": "11-donde-informarme",
   "respuesta": "- **Reporte diario del Gobierno:** gob.cl/reportemapocho\n- **Mediciones del río (DGA):** sniaqa.mop.gob.cl/informes-laboratorio-ambiental\n- **Calidad del agua potable (Minsal):** minsal.cl/informedecalidaddelaguapotable\n- **Salud Responde:** 600 360 7777\n- **Agricultores (Seremi de Agricultura):** +56 9 5011 5254"
+ },
+ {
+  "variantes": [
+   "¿la empresa se puede librar de la multa?",
+   "¿qué es el programa de cumplimiento?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "El Desconcierto, Reforma a la SMA podría permitir que casos como el de Anglo American eviten multas",
+    "url": "https://eldesconcierto.cl/medio-ambiente/reforma-la-sma-kast-podria-permitir-que-casos-como-el-anglo-american-eviten-multas-dano-ambiental-n5464939",
+    "fecha": "2026-12-15",
+    "oficial": false
+   },
+   {
+    "nombre": "Senado, tramitación del proyecto de fortalecimiento de la SMA",
+    "url": "https://www.senado.cl/comunicaciones/noticias/fortalecimiento-de-la-superintendencia-del-medio-ambiente-luz-verde-idea-de",
+    "fecha": "2026-12-23",
+    "oficial": true
+   }
+  ],
+  "pregunta": "¿Qué es la reforma a la SMA y qué tiene que ver con Los Bronces?",
+  "tema": "vias-de-solucion",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "12-reforma-sma",
+  "respuesta": "En el Senado se discute un proyecto que cambia las reglas de la Superintendencia del Medio Ambiente (boletín 16.553-12). En septiembre, la comisión de Medio Ambiente aprobó una indicación del Gobierno: aunque haya daño ambiental, la empresa podría cerrar su caso sin multa si cumple un «programa de cumplimiento». El proyecto original de 2024 decía lo contrario.\n\nSegún la prensa, hoy Anglo American no puede usar esa salida porque es reincidente. Aun así, se advierte que si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.\n\n**Qué puedes hacer:** sigue la votación en senado.cl. Reparar el daño y sancionar a la empresa no se excluyen: tienen que ir juntos."
  }
 ]

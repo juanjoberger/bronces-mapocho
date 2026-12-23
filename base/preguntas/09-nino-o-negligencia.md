@@ -7,6 +7,10 @@ tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23
 fuentes:
+  - nombre: Reporte Minero, SMA formula cargos a Los Bronces
+    url: https://www.reporteminero.cl/noticia/noticias/2026/12/sma-formula-cargos-los-bronces-arriesga-13-8-millones
+    fecha: 2026-12-17
+    oficial: false
   - nombre: T13, De una falla eléctrica a la paralización de Los Bronces
     url: https://www.t13.cl/noticia/nacional/de-una-falla-electrica-paralizacion-bronces-como-se-origino-agravo-contaminacio-21-12-2026
     fecha: 2026-12-21
@@ -27,6 +31,6 @@ fuentes:
 
 La primera descarga, el 25 de noviembre, partió con una falla eléctrica en las bombas de una planta de la mina, según informaron la empresa y la Superintendencia del Medio Ambiente (SMA). La empresa lo atribuye a un deshielo récord. Este año sí hubo eventos de clima extremo sin precedentes en los registros, pero las descargas siguientes no se explican por esa falla: ocurrieron cuando la empresa ya estaba advertida y no logró anticiparse.
 
-Según una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. La SMA le formuló cargos y afirma que le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.
+Según una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. Entre los cargos de la SMA, dos sensores de monitoreo en línea del río San Francisco llevaban 150 y 294 días sin transmitir datos. La SMA también afirma que le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.
 
 **Qué puedes hacer:** cuando hables del tema, distingue lo que dice la empresa de lo que constatan las autoridades.

@@ -17,4 +17,6 @@ Sí. Al 23 de diciembre, el Gobierno informa que el agua de la llave cumple la n
 
 La contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.
 
+El 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.
+
 **Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777.
