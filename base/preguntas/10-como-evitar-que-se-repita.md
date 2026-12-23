@@ -3,6 +3,7 @@ pregunta: ¿Qué se está proponiendo para que no vuelva a pasar?
 variantes:
   - ¿qué proyectos de ley hay?
   - ¿cuáles son las soluciones?
+  - ¿qué propone el Frente Amplio?
 tema: vias-de-solucion
 estado: sin-verificar
 verificado: 2026-12-23

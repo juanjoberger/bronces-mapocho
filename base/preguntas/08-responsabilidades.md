@@ -4,6 +4,8 @@ variantes:
   - ¿van a sancionar a Anglo American?
   - ¿hay alguien imputado?
   - ¿le van a cobrar una multa a la minera?
+  - ¿cuánto es la multa?
+  - ¿alguien va a ir preso?
 tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23

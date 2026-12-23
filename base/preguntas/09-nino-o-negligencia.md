@@ -3,6 +3,7 @@ pregunta: ¿Fue culpa de las lluvias o del fenómeno de El Niño?
 variantes:
   - ¿fue un accidente?
   - ¿la empresa pudo evitarlo?
+  - ¿la empresa sabía que podía pasar?
 tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23

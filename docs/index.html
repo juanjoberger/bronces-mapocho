@@ -78,7 +78,9 @@
   .etiqueta { font-size: 1rem; font-weight: 700; color: var(--suave); margin: .9rem 0 0; }
 
   form { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 2px solid var(--borde); padding: .6rem 1rem .8rem; }
-  form label { display: block; font-size: 1rem; font-weight: 700; margin-bottom: .3rem; }
+  form label { display: block; font-size: 1rem; font-weight: 700; }
+  .arriba { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .3rem 1rem; margin-bottom: .35rem; }
+  .reiniciar { font: inherit; font-size: 1rem; font-weight: 700; background: none; border: 0; color: var(--enlace); text-decoration: underline; text-underline-offset: .15em; cursor: pointer; padding: .2rem 0; }
   .fila { display: flex; flex-wrap: wrap; gap: .5rem; }
   .fila input { flex: 1 1 10rem; }
   input { flex: 1; min-width: 0; font: inherit; padding: .7rem .9rem; border: 2px solid var(--suave); border-radius: .8rem; color: var(--tinta); background: #fff; }
@@ -114,7 +116,7 @@
 </nav>
 
 <main class="contenedor" id="principal">
-  <h2 id="t-temas">¿Qué quieres saber?</h2>
+  <h2 id="t-temas" tabindex="-1">¿Qué quieres saber?</h2>
   <div class="temas" id="temas" role="group" aria-labelledby="t-temas"></div>
 
   <div id="conversacion" aria-live="polite"></div>
@@ -128,7 +130,10 @@
 
 <form id="formulario" autocomplete="off" role="search" aria-label="Hacer una pregunta">
   <div class="contenedor">
-    <label for="pregunta">Escribe tu pregunta con tus palabras</label>
+    <div class="arriba">
+      <label for="pregunta">Escribe tu pregunta</label>
+      <button id="reiniciar" class="reiniciar" type="button" hidden><span aria-hidden="true">↺</span> Empezar de nuevo</button>
+    </div>
     <div class="fila">
       <input id="pregunta" type="text" placeholder="Escribe aquí…" enterkeyhint="send">
       <button id="microfono" type="button" aria-pressed="false" hidden>
@@ -150,10 +155,68 @@ const TEMAS = [
   { icono: "📰", nombre: "Qué pasó y dónde informarme", temas: ["contexto"] },
 ];
 const SALUD = /sintom|intoxic|dolor|duel|vomit|diarre|mareo|enferm|embaraz|guagua|bebe|hospital|urgenc|picaz|ronch|alergi/;
-const VACIAS = new Set("el la los las un una unos unas de del al a y o que en es se me mi mis por para con como cual cuales cuanto cuanta hay esta estan este esto eso lo le les su sus si no ya tengo puedo hago va van ser fue mas muy quien pasa paso sabe saber dice".split(" "));
-
 const normalizar = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ");
-const palabras = t => normalizar(t).split(/\s+/).filter(p => p.length > 2 && !VACIAS.has(p)).map(p => p.slice(0, 5));
+const VACIAS = new Set("el la los las un una unos unas de del al a y o que en es se me mi mis por para con como cual cuales cuanto cuanta hay esta estan este esto eso lo le les su sus si no ya tengo puedo hago va van ser fue mas muy quien pasa paso sabe saber dice wea weon hoy ahora algo alguien hace hacer haciendo".split(" "));
+// Grupos de palabras que significan lo mismo para la búsqueda. La primera es la que se guarda.
+const SINONIMOS = [
+  ["llave", "grifo", "canilla", "caneria", "potable", "casa"],
+  ["tomar", "beber", "consumir", "hervir", "hierve", "tomarla"],
+  ["guagua", "bebe", "hijo", "hija", "hijos", "ninos", "nino"],
+  ["verdura", "verduras", "lechuga", "tomate", "tomates", "hortaliza", "fruta", "feria", "alimento", "alimentos", "comida", "cultivo", "cosecha", "comer"],
+  ["riego", "regar", "agricultor", "campo", "parcela", "regante", "canalista"],
+  ["banar", "banarme", "banarse", "piscina", "nadar", "pescar", "pesca", "jardin"],
+  ["corte", "cortar", "racionamiento", "faltar", "falta", "suministro"],
+  ["fiscaliza", "controla", "controlar", "supervisa", "superintendencia", "sma", "autoridad", "paralizar", "paralizaron", "paralizacion", "operando", "funcionando", "sigue"],
+  ["multa", "sancion", "castigo", "preso", "carcel", "imputado", "gerente", "ceo", "fiscalia", "querella", "cerrar", "clausura", "responsable", "culpable"],
+  ["culpa", "lluvia", "deshielo", "clima", "accidente", "evitar", "sabia", "mintio", "negligencia", "fenomeno"],
+  ["proyecto", "ley", "leyes", "congreso", "propone", "propuesta", "frente", "amplio", "fa", "diputado", "diputados", "solucion", "soluciones"],
+  ["reforma", "perdonar", "perdon", "cumplimiento", "kast", "impunidad", "beneficia", "librarse", "salvarse"],
+  ["informarme", "informacion", "datos", "confiable", "telefono", "numero", "llamo", "llamar", "cifras", "fuente", "fuentes"],
+  ["manganeso", "metal", "metales", "toxico"],
+];
+const raiz = p => p.slice(0, 5);
+const SIN = {};
+SINONIMOS.forEach(g => g.forEach(w => { SIN[w] = raiz(g[0]); SIN[raiz(w)] = SIN[raiz(w)] || raiz(g[0]); }));
+const palabras = t => normalizar(t).split(/\s+/).filter(Boolean)
+  .map(p => SIN[p] || SIN[raiz(p)] || (p.length > 2 && !VACIAS.has(p) ? raiz(p) : null)).filter(Boolean);
+
+function distancia(a, b) {
+  if (Math.abs(a.length - b.length) > 1) return 2;
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+    d[i][j] = Math.min(d[i-1][j] + 1, d[i][j-1] + 1, d[i-1][j-1] + (a[i-1] === b[j-1] ? 0 : 1));
+  return d[a.length][b.length];
+}
+
+let indice = null;
+function prepararIndice(fichas) {
+  const docs = fichas.map(f => new Set(palabras([f.pregunta, ...f.variantes, f.tema.replace(/-/g, " ")].join(" "))));
+  const titulos = fichas.map(f => new Set(palabras([f.pregunta, ...f.variantes].join(" "))));
+  const df = {};
+  docs.forEach(d => d.forEach(w => df[w] = (df[w] || 0) + 1));
+  return { fichas, docs, titulos, df, vocab: Object.keys(df), n: fichas.length };
+}
+
+// Devuelve las fichas ordenadas por puntaje: las palabras raras pesan más,
+// y una coincidencia en la pregunta o sus variantes pesa el doble que en la respuesta.
+function buscarEn(fichas, texto) {
+  if (!indice || indice.fichas !== fichas) indice = prepararIndice(fichas);
+  const q = [...new Set(palabras(texto).map(w => {
+    if (indice.df[w] || w.length < 4) return w;
+    return indice.vocab.find(v => v.length >= 4 && distancia(v, w) <= 1) || w;
+  }))];
+  return fichas.map((f, i) => {
+    let p = 0;
+    q.forEach(w => {
+      if (!indice.df[w]) return;
+      const idf = Math.log(1 + indice.n / indice.df[w]);
+      if (indice.titulos[i].has(w)) p += 2 * idf; else if (indice.docs[i].has(w)) p += idf;
+    });
+    return { f, p };
+  }).filter(r => r.p > 0).sort((a, b) => b.p - a.p);
+}
+const claro = r => r.length && (r.length === 1 || r[0].p >= 1.25 * r[1].p);
 const fechaCL = f => f.split("-").reverse().join("-");
 
 let base = [];
@@ -192,7 +255,16 @@ function bloques(destino, texto) {
   });
 }
 
-function burbuja(clase) { const d = el("div", "burbuja " + clase); conv.appendChild(d); return d; }
+function burbuja(clase) { const d = el("div", "burbuja " + clase); conv.appendChild(d); document.getElementById("reiniciar").hidden = false; return d; }
+
+function reiniciar() {
+  conv.replaceChildren();
+  document.getElementById("reiniciar").hidden = true;
+  history.replaceState(null, "", location.pathname);
+  const reducir = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({ top: 0, behavior: reducir ? "auto" : "smooth" });
+  document.getElementById("t-temas").focus({ preventScroll: true });
+}
 
 function mostrar(b) {
   const reducir = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -244,6 +316,9 @@ function responder(ficha, esSalud) {
   const primera = ficha.respuesta.split("\n")[0].replace(/\*\*/g, "");
   wa.href = "https://wa.me/?text=" + encodeURIComponent(ficha.pregunta + "\n" + primera + "\n\nMás aquí: " + URL_SITIO + "#" + ficha.id);
   acc.appendChild(wa);
+  const volver = el("button", "boton vacio", "Volver a los temas"); volver.type = "button";
+  volver.addEventListener("click", reiniciar);
+  acc.appendChild(volver);
   b.appendChild(acc);
 
   const relacionadas = base.filter(x => x !== ficha && x.tema === ficha.tema)
@@ -254,20 +329,14 @@ function responder(ficha, esSalud) {
   mostrar(b);
 }
 
-function buscar(texto) {
-  const q = palabras(texto);
-  return base.map(f => {
-    const claves = new Set(palabras([f.pregunta, ...f.variantes, f.tema.replace(/-/g, " ")].join(" ")));
-    return { f, p: q.filter(x => claves.has(x)).length };
-  }).filter(r => r.p > 0).sort((a, b) => b.p - a.p);
-}
+function buscar(texto) { return buscarEn(base, texto); }
 
 function preguntar(texto, ficha) {
   burbuja("persona").textContent = texto;
   const esSalud = SALUD.test(normalizar(texto));
   if (ficha) return responder(ficha, esSalud);
   const r = buscar(texto);
-  if (r.length && (r.length === 1 || r[0].p > r[1].p)) return responder(r[0].f, esSalud);
+  if (claro(r)) return responder(r[0].f, esSalud);
   const b = burbuja("bot");
   if (esSalud) avisoSalud(b);
   if (r.length) {
@@ -323,6 +392,8 @@ fetch("base.json").then(r => r.json()).then(datos => {
 }).catch(() => {
   conv.appendChild(el("p", null, "No se pudo cargar la información. Revisa tu conexión y vuelve a intentar."));
 });
+
+document.getElementById("reiniciar").addEventListener("click", reiniciar);
 
 document.getElementById("formulario").addEventListener("submit", e => {
   e.preventDefault();

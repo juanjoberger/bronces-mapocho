@@ -3,6 +3,7 @@ pregunta: ¿Qué pasó en el Mapocho?
 variantes:
   - ¿por qué el río estaba verde?
   - ¿qué es lo de Los Bronces?
+  - ¿qué pasó con la mina?
 tema: contexto
 estado: sin-verificar
 verificado: 2026-12-23
