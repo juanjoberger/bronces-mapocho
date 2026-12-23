@@ -21,7 +21,7 @@
   "verificado": "2026-12-23",
   "organismo": "siss",
   "consulta": "Vivo en [tu comuna], sector [calle o barrio]. Solicito los resultados de los análisis de agua potable de mi sector desde el 25 de noviembre de 2026: fecha, punto de muestreo, manganeso, cobre, hierro y arsénico, y el límite de la norma NCh409/1 para cada uno. Pido también que me indiquen dónde se publican.",
-  "postura": "Pedimos que los resultados de los análisis se publiquen todos los días y por comuna.",
+  "postura": "Pedimos información oficial y verificable sobre el agua, todos los días.",
   "id": "01-agua-de-la-llave",
   "respuesta": "Sí. Al 23 de diciembre, el Ministerio de Salud informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nLa contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.\n\nEl 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.\n\nNo es necesario juntar agua ni comprar agua embotellada, según el reporte oficial.\n\n**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
  },
@@ -120,7 +120,6 @@
   "verificado": "2026-12-23",
   "organismo": "minsal",
   "consulta": "Solicito los resultados de los análisis de hortalizas y suelos tomados desde el 21 de diciembre de 2026 por la contingencia del río Mapocho: lugar, tipo de cultivo, metales medidos y límite usado. Si aún no están, pido la fecha en que se publicarán y la recomendación vigente para comprar y consumir.",
-  "postura": "Exigimos que se analicen los cultivos y que se publiquen los resultados.",
   "id": "05-riego-y-alimentos",
   "respuesta": "El reporte oficial informa que las hortalizas que hoy se venden son seguras. Explica que las bocatomas de riego se cerraron antes de que llegara la descarga del 19 de diciembre, así que los cultivos no se regaron con esa agua.\n\nNo tenemos resultados publicados de los análisis de los cultivos. Por eso conviene pedirlos.\n\n**Qué puedes hacer:** no laves alimentos con agua del río o de canales. Si tienes dudas, llama a Salud Responde, 600 360 7777."
  },
@@ -585,7 +584,7 @@
   "tema": "que-se-esta-haciendo",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
-  "postura": "Los servicios del Estado actuaron: la Superintendencia del Medio Ambiente dictó medidas y formuló cargos. Lo que faltó fue una respuesta oportuna de todo el Gobierno.",
+  "postura": "Preguntamos si se usaron a tiempo todas las herramientas disponibles, como las medidas provisionales. Pedimos los antecedentes a cada servicio antes de sacar conclusiones. Se puede defender a los servicios públicos y, a la vez, pedirles que actúen a tiempo.",
   "id": "20-respuesta-de-la-autoridad",
   "respuesta": "Estos son los hechos principales, según la prensa:\n\n- **25 de noviembre:** primer derrame.\n- **Diciembre:** la Superintendencia del Medio Ambiente (SMA) dictó dos grupos de medidas urgentes.\n- **17 de diciembre:** la SMA formuló cargos a la empresa.\n- **19 de diciembre:** el Gobierno decretó la alerta sanitaria, más de tres semanas después del primer derrame. Ese día también se ordenó paralizar la mina por 10 días.\n\nEl reporte oficial explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.\n\n**Qué puedes hacer:** puedes pedir esa información a los organismos públicos por la Ley de Transparencia."
  },
@@ -692,7 +691,7 @@
   "verificado": "2026-12-23",
   "organismo": "indap",
   "consulta": "Soy agricultor/a en [comuna y sector] y riego desde el canal [nombre]. Solicito que me informen si puedo regar y con qué agua, cómo pido un análisis de agua y suelo, qué ayudas hay por la emergencia agrícola, sus requisitos y plazos, y cómo quedo registrado/a en la ficha FAS.",
-  "postura": "Los agricultores también son afectados. El costo de quedarse sin riego lo debe pagar la empresa.",
+  "postura": "Los agricultores necesitan información clara. Pedimos que se mida el agua de riego y el sedimento, que se revise la inocuidad de los cultivos y que se informen los resultados.",
   "id": "24-agricultores",
   "respuesta": "No riegues ni laves productos con agua del río o de los canales afectados. Las 19 bocatomas están cerradas de forma preventiva (dato oficial del 23 de diciembre).\n\nSegún la prensa, el Gobierno decretó emergencia agrícola en toda la Región Metropolitana. Con eso, la Seremi de Agricultura puede identificar los predios afectados, constatar daños y coordinar apoyos.\n\n**Qué puedes hacer:**\n\n- registra tus fechas de riego y cosecha;\n- informa tu situación a la Seremi de Agricultura, +56 9 5011 5254, para la ficha FAS;\n- verifica la calidad del agua antes de regar."
  },
@@ -700,7 +699,8 @@
   "variantes": [
    "¿qué le puedo pedir a la municipalidad?",
    "¿el alcalde puede entregar agua?",
-   "¿la muni puede ayudar?"
+   "¿la muni puede ayudar?",
+   "¿cómo pido que el municipio oficie a un organismo?"
   ],
   "fuentes": [
    {
@@ -726,8 +726,10 @@
   "tema": "municipio",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
+  "organismo": "municipio",
+  "consulta": "Vivo en [sector], comuna de [comuna]. Pido que la municipalidad oficie a [organismo: SISS por el agua de la llave; Seremi de Salud por norias y alimentos; DGA por el río y los canales; Seremi de Agricultura por el riego] para que informe qué análisis ha hecho en la comuna desde el 25 de noviembre de 2026, con fecha, lugar, resultados y límite usado, y qué recomienda a los vecinos. Pido también que se publique la respuesta.",
   "id": "25-municipio",
-  "respuesta": "La ley permite a los municipios actuar en salud pública, medio ambiente, asistencia social y gestión de desastres (Ley 18.695, artículo 4). Además, según la prensa, la alerta sanitaria les facilita contratar servicios con urgencia, como camiones aljibe.\n\n**Qué puedes pedirle:**\n\n- que ubique a las familias que usan norias, pozos o vertientes, analice esa agua y les lleve agua potable;\n- que tome muestras en jardines infantiles, Cesfam y hogares de personas mayores, y publique los resultados;\n- que tenga un plan de reparto por si hay cortes;\n- que ponga avisos para no acercarse al río;\n- que reúna al comité comunal de gestión del riesgo, que preside el alcalde o la alcaldesa (Ley 21.364, artículo 8).\n\nPedir estas medidas no significa que el agua de la llave esté contaminada."
+  "respuesta": "La ley permite a los municipios actuar en salud pública, medio ambiente, asistencia social y gestión de desastres (Ley 18.695, artículo 4). Además, según la prensa, la alerta sanitaria les facilita contratar servicios con urgencia, como camiones aljibe.\n\n**Qué puedes pedirle:**\n\n- que oficie a los organismos a cargo, es decir, que les pida respuestas por escrito, y que las publique;\n- que ubique a las familias que usan norias, pozos o vertientes, analice esa agua y les lleve agua potable;\n- que tome muestras en jardines infantiles, Cesfam y hogares de personas mayores, y publique los resultados;\n- que tenga un plan de reparto por si hay cortes;\n- que ponga avisos para no acercarse al río;\n- que reúna al comité comunal de gestión del riesgo, que preside el alcalde o la alcaldesa (Ley 21.364, artículo 8).\n\nPedir estas medidas no significa que el agua de la llave esté contaminada."
  },
  {
   "variantes": [
@@ -746,8 +748,10 @@
   "tema": "municipio",
   "estado": "verificado",
   "verificado": "2026-12-23",
+  "organismo": "concejo",
+  "consulta": "Como [concejal o concejala] de [comuna], solicito que la municipalidad oficie a [organismo: SISS por el agua de la llave; Seremi de Salud por norias y alimentos; DGA por el río y los canales; Seremi de Agricultura por el riego] para que informe qué análisis ha hecho en la comuna desde el 25 de noviembre de 2026, con fecha, lugar, resultados y límite usado, y qué recomienda a los vecinos. Pido que la respuesta se entregue al concejo y se publique.",
   "id": "26-concejales",
-  "respuesta": "La Ley 18.695, en su artículo 79, da estas herramientas:\n\n- **Pedir información:** cualquier concejal o concejala puede hacerlo, por escrito al concejo. El alcalde o la alcaldesa debe responder en un máximo de 15 días.\n- **Proponer medidas:** el concejo puede recomendar al alcalde medidas concretas para la comuna.\n- **Citar a directores municipales:** se necesita el acuerdo de al menos un tercio del concejo.\n\n**Qué puedes hacer:** pregunta por escrito qué análisis de agua ha hecho el municipio, quiénes dependen de norias y qué plan hay si se corta el agua."
+  "respuesta": "La Ley 18.695, en su artículo 79, da estas herramientas:\n\n- **Pedir información:** cualquier concejal o concejala puede hacerlo, por escrito al concejo. El alcalde o la alcaldesa debe responder en un máximo de 15 días.\n- **Proponer medidas:** el concejo puede recomendar al alcalde medidas concretas para la comuna.\n- **Citar a directores municipales:** se necesita el acuerdo de al menos un tercio del concejo.\n\n**Qué puedes hacer:** pregunta por escrito qué análisis de agua ha hecho el municipio, quiénes dependen de norias y qué plan hay si se corta el agua. También puedes pedir que el municipio oficie a los organismos a cargo."
  },
  {
   "variantes": [
@@ -809,8 +813,61 @@
   "tema": "que-se-esta-haciendo",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
-  "postura": "Confiamos en el trabajo de los servicios públicos y sus equipos, y defendemos que tengan las herramientas para fiscalizar. Al Gobierno le exigimos que responda por la conducción: la alerta sanitaria llegó más de tres semanas después del primer derrame.",
+  "postura": "Valoramos el trabajo de los servicios públicos y queremos que tengan herramientas para fiscalizar. Al Gobierno le pedimos que explique qué hizo y cuándo. Esperamos las respuestas antes de sacar conclusiones sobre cada servicio.",
   "id": "28-estado-y-gobierno",
   "respuesta": "No. El **Estado** es permanente: reúne a los servicios públicos, los tribunales, el Congreso y las municipalidades, entre otros. El **Gobierno** es la autoridad elegida por un período: el Presidente y sus ministros, que conducen la administración y deciden las prioridades.\n\nEn esta crisis, por ejemplo:\n\n- **Servicios y órganos del Estado:** la Superintendencia del Medio Ambiente (SMA) fiscaliza y formuló cargos, y el Consejo de Defensa del Estado (CDE) demandó a la empresa.\n- **Gobierno:** decide cosas como cuándo decretar la alerta sanitaria o qué cambios proponer a la ley.\n\nLos datos oficiales los producen equipos técnicos de los servicios. Se pueden usar y, a la vez, exigirle respuestas al Gobierno.\n\n**Qué puedes hacer:** al contar lo que pasa, nombra al organismo que entregó el dato y a la autoridad que tomó la decisión."
+ },
+ {
+  "variantes": [
+   "¿qué herramientas no está usando el Gobierno?",
+   "¿se puede revisar el permiso ambiental de Los Bronces?",
+   "¿qué es revisar la RCA?",
+   "¿qué son las medidas provisionales?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Ley 19.300, Bases Generales del Medio Ambiente, artículo 25 quinquies",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=30667",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Ley 21.455, Marco de Cambio Climático, artículo 40",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1177286",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Ley 20.417, Superintendencia del Medio Ambiente, artículo 48",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1010459",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Gobierno de Santiago, Gobernador y Consejo Regional exigen revisar la RCA de Los Bronces",
+    "url": "https://www.gobiernosantiago.cl/2026/12/18/crisis-del-mapocho-gobernador-orrego-y-consejo-regional-exigen-al-gobierno-revisar-la-rca-de-los-bronces/",
+    "fecha": "2026-12-18",
+    "oficial": true
+   },
+   {
+    "nombre": "El Desconcierto, Reforma a la SMA podría permitir que casos como el de Anglo American eviten multas",
+    "url": "https://eldesconcierto.cl/medio-ambiente/reforma-la-sma-kast-podria-permitir-que-casos-como-el-anglo-american-eviten-multas-dano-ambiental-n5464939",
+    "fecha": "2026-12-15",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Qué más podría hacer el Gobierno?",
+  "tema": "vias-de-solucion",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "postura": "Proponemos que se revise el permiso de 2007 considerando el cambio climático, que se rechace o retire el cambio que permitiría cerrar casos con daño ambiental sin multa, y que se reevalúen los riesgos de otras faenas. También pedimos exigir a la empresa un plan verificable para detener las descargas e informar si se renueva la paralización y en qué condiciones.",
+  "id": "29-que-mas-puede-hacer-el-gobierno",
+  "respuesta": "La ley ya permite varias cosas. Estas son las preguntas que se le pueden hacer:\n\n- **¿Se revisará el permiso ambiental de 2007?** La ley permite revisar un permiso, de forma excepcional, si las condiciones cambiaron mucho respecto de lo previsto. Desde 2024 también se debe considerar el cambio climático. El 18 de diciembre, el gobernador y el Consejo Regional pidieron hacerlo. No encontramos una respuesta oficial.\n- **¿Se usaron a tiempo las medidas provisionales?** Son medidas urgentes para evitar un daño inminente, como corregir fallas o detener instalaciones. La Superintendencia del Medio Ambiente (SMA) puede dictarlas incluso antes de abrir un caso. Duran hasta 30 días y se pueden renovar. Para detener una faena necesita permiso del Tribunal Ambiental.\n- **¿Se renovará la paralización?** El 19 de diciembre se autorizó por 10 días. El reporte oficial dice que la SMA pedirá renovarla.\n- **¿Retirará el Gobierno su cambio a la reforma de la SMA?** Está en el Senado (boletín 16.553-12) y, según la prensa, permitiría cerrar casos con daño ambiental sin multa.\n\n**Qué puedes hacer:** pregunta por escrito al Servicio de Evaluación Ambiental (SEA) si revisará el permiso, y a la SMA qué medidas tomó y cuándo."
  }
 ]

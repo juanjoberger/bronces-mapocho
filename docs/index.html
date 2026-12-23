@@ -196,6 +196,8 @@ const ORGANISMOS = {
   minsal: { nombre: "Ministerio de Salud", url: "https://oirs.minsal.cl/" },
   dga: { nombre: "Dirección General de Aguas (DGA)", url: "https://www.chileatiende.gob.cl/fichas/65461-consultas-reclamos-felicitaciones-o-sugerencias-a-la-direccion-general-de-aguas-dga" },
   indap: { nombre: "INDAP", url: "https://www.indap.gob.cl/atencion-ciudadana" },
+  municipio: { nombre: "tu municipalidad. También puedes mandársela a un concejal o concejala" },
+  concejo: { nombre: "la alcaldía, por medio del concejo municipal" },
   transparencia: { nombre: "Portal de Transparencia", url: "https://www.portaltransparencia.cl/" },
 };
 const TEMAS = [
@@ -367,20 +369,27 @@ function consultaOficial(destino, ficha) {
   const o = ORGANISMOS[ficha.organismo];
   if (!o || !ficha.consulta) return;
   const caja = el("div", "consulta");
-  const titulo = el("h4", null, "Pide la respuesta oficial");
+  const titulo = el("h4", null, o.url ? "Pide la respuesta oficial" : "Pide que el municipio oficie");
   caja.appendChild(titulo);
   if (ficha.organismo !== "transparencia") titulo.after(el("p", "nota", "No hacemos análisis propios ni certificamos la calidad del agua o de los alimentos. Eso lo responde el organismo a cargo."));
-  caja.append(el("p", null, "Copia esta consulta, completa lo que va entre [corchetes] y mándala. Organismo: " + o.nombre + "."));
+  caja.append(el("p", null, "Copia esta consulta, completa lo que va entre [corchetes] y mándala. " + (o.url ? "Organismo: " : "Destino: ") + o.nombre + "."));
   const texto = el("blockquote", null, ficha.consulta);
   const acc = el("div", "acciones");
   const copiar = el("button", "boton lleno", "Copiar consulta"); copiar.type = "button";
-  const ir = el("a", "boton vacio", "Ir a " + o.nombre); ir.href = o.url;
   const aviso = el("p", "ayuda"); aviso.setAttribute("role", "status");
   copiar.addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(ficha.consulta); aviso.textContent = "Consulta copiada. Ahora pégala en el sitio del organismo."; }
+    try { await navigator.clipboard.writeText(ficha.consulta); aviso.textContent = o.url ? "Consulta copiada. Ahora pégala en el sitio del organismo." : "Consulta copiada. Ahora pégala en tu correo o carta."; }
     catch (e) { getSelection().selectAllChildren(texto); aviso.textContent = "No se pudo copiar sola. Dejamos el texto seleccionado para que lo copies."; }
   });
-  acc.append(copiar, ir);
+  acc.append(copiar);
+  if (o.url) { const ir = el("a", "boton vacio", "Ir a " + o.nombre); ir.href = o.url; acc.append(ir); }
+  // En agua, alimentos y salud también se puede pedir que el municipio oficie al organismo.
+  const muni = base.find(f => f.organismo === "municipio");
+  if (muni && ["siss", "minsal", "dga", "indap"].includes(ficha.organismo)) {
+    const via = el("button", "boton vacio", "Pedirlo por el municipio"); via.type = "button";
+    via.addEventListener("click", () => preguntar(muni.pregunta, muni));
+    acc.append(via);
+  }
   caja.append(texto, acc, aviso);
   destino.appendChild(caja);
 }

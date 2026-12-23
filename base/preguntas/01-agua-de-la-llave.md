@@ -11,7 +11,7 @@ estado: verificado
 verificado: 2026-12-23
 organismo: siss
 consulta: Vivo en [tu comuna], sector [calle o barrio]. Solicito los resultados de los análisis de agua potable de mi sector desde el 25 de noviembre de 2026: fecha, punto de muestreo, manganeso, cobre, hierro y arsénico, y el límite de la norma NCh409/1 para cada uno. Pido también que me indiquen dónde se publican.
-postura: Pedimos que los resultados de los análisis se publiquen todos los días y por comuna.
+postura: Pedimos información oficial y verificable sobre el agua, todos los días.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

@@ -4,9 +4,12 @@ variantes:
   - ¿qué le puedo pedir a la municipalidad?
   - ¿el alcalde puede entregar agua?
   - ¿la muni puede ayudar?
+  - ¿cómo pido que el municipio oficie a un organismo?
 tema: municipio
 estado: sin-verificar
 verificado: 2026-12-23
+organismo: municipio
+consulta: Vivo en [sector], comuna de [comuna]. Pido que la municipalidad oficie a [organismo: SISS por el agua de la llave; Seremi de Salud por norias y alimentos; DGA por el río y los canales; Seremi de Agricultura por el riego] para que informe qué análisis ha hecho en la comuna desde el 25 de noviembre de 2026, con fecha, lugar, resultados y límite usado, y qué recomienda a los vecinos. Pido también que se publique la respuesta.
 fuentes:
   - nombre: Ley 18.695, Orgánica Constitucional de Municipalidades
     url: https://www.bcn.cl/leychile/navegar?idNorma=251693
@@ -26,6 +29,7 @@ La ley permite a los municipios actuar en salud pública, medio ambiente, asiste
 
 **Qué puedes pedirle:**
 
+- que oficie a los organismos a cargo, es decir, que les pida respuestas por escrito, y que las publique;
 - que ubique a las familias que usan norias, pozos o vertientes, analice esa agua y les lleve agua potable;
 - que tome muestras en jardines infantiles, Cesfam y hogares de personas mayores, y publique los resultados;
 - que tenga un plan de reparto por si hay cortes;

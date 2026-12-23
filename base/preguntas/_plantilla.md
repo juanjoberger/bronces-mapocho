@@ -5,7 +5,7 @@ variantes:
 tema: agua-potable | riego-y-alimentos | salud | responsabilidades | que-se-esta-haciendo | vias-de-solucion | rio | municipio | consultas | contexto
 estado: verificado | sin-verificar
 verificado: AAAA-MM-DD
-organismo: siss | minsal | dga | indap | transparencia (opcional: a quién se le pregunta)
+organismo: siss | minsal | dga | indap | transparencia | municipio | concejo (opcional: a quién se le pregunta)
 consulta: Texto listo para enviar, con [corchetes] para completar (opcional, en una sola línea).
 postura: Opinión política del Frente, separada de los datos (opcional, en una sola línea).
 fuentes:

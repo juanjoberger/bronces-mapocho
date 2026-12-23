@@ -7,7 +7,7 @@ variantes:
 tema: que-se-esta-haciendo
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Los servicios del Estado actuaron: la Superintendencia del Medio Ambiente dictó medidas y formuló cargos. Lo que faltó fue una respuesta oportuna de todo el Gobierno.
+postura: Preguntamos si se usaron a tiempo todas las herramientas disponibles, como las medidas provisionales. Pedimos los antecedentes a cada servicio antes de sacar conclusiones. Se puede defender a los servicios públicos y, a la vez, pedirles que actúen a tiempo.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

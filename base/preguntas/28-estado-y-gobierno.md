@@ -7,7 +7,7 @@ variantes:
 tema: que-se-esta-haciendo
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Confiamos en el trabajo de los servicios públicos y sus equipos, y defendemos que tengan las herramientas para fiscalizar. Al Gobierno le exigimos que responda por la conducción: la alerta sanitaria llegó más de tres semanas después del primer derrame.
+postura: Valoramos el trabajo de los servicios públicos y queremos que tengan herramientas para fiscalizar. Al Gobierno le pedimos que explique qué hizo y cuándo. Esperamos las respuestas antes de sacar conclusiones sobre cada servicio.
 fuentes:
   - nombre: Constitución Política de la República
     url: https://www.bcn.cl/leychile/navegar?idNorma=242302
