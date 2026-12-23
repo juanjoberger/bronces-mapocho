@@ -6,6 +6,8 @@ variantes:
   - ¿basta con lavar las verduras?
   - ¿qué pasa con el riego?
   - ¿los alimentos están contaminados?
+  - ¿puedo comer lechuga?
+  - ¿qué verduras se pueden comer?
 tema: riego-y-alimentos
 estado: verificado
 verificado: 2026-12-23
@@ -22,4 +24,4 @@ El reporte oficial informa que las hortalizas que hoy se venden son seguras. Exp
 
 No tenemos resultados publicados de los análisis de los cultivos. Por eso conviene pedirlos.
 
-**Qué puedes hacer:** no laves alimentos con agua del río o de canales. Si tienes dudas, llama a Salud Responde, 600 360 7777.
+**Qué puedes hacer:** pide los resultados con la consulta que te dejamos en esta página. El reporte oficial indica no lavar alimentos con agua del río ni de canales. Si tienes dudas, llama a Salud Responde, 600 360 7777.

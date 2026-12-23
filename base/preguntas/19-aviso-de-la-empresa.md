@@ -4,6 +4,7 @@ variantes:
   - ¿cuándo avisó Anglo American?
   - ¿la empresa ocultó el derrame?
   - ¿cuánto se demoró en avisar la minera?
+  - ¿por qué no avisaron?
 tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23

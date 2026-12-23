@@ -4,6 +4,7 @@ variantes:
   - no tengo agua potable, uso noria
   - ¿quiénes están más expuestos?
   - ¿mi pozo está contaminado?
+  - vivo en parcela y tengo pozo
 tema: agua-potable
 estado: sin-verificar
 verificado: 2026-12-23
@@ -24,4 +25,4 @@ No tenemos información para decir si el agua de tu noria, pozo o vertiente est�
 
 Según la prensa, la alerta sanitaria facilita que los municipios contraten camiones aljibe para sectores que dependen de norias.
 
-**Qué puedes hacer:** pide a tu municipio agua potable y un análisis, y manda también la consulta de abajo. Si tienes síntomas, llama a Salud Responde, 600 360 7777.
+**Qué puedes hacer:** llama a tu municipalidad y pide agua potable y un análisis de la tuya. Manda también la consulta que te dejamos en esta página. Si tienes síntomas, llama a Salud Responde, 600 360 7777.

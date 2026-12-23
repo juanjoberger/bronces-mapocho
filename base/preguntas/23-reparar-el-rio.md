@@ -7,7 +7,7 @@ variantes:
 tema: rio
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Debe pagar la empresa, no las familias ni el Estado.
+postura: Debe pagar la empresa: quien causa el daño tiene que hacerse cargo de repararlo.
 fuentes:
   - nombre: Diario Constitucional, CDE demanda a Anglo American por daño ambiental
     url: https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por
@@ -19,7 +19,7 @@ fuentes:
     oficial: false
 ---
 
-Una parte sí. El Consejo de Defensa del Estado (CDE) demandó a Anglo American para que repare y pague. Entre otras cosas, pide:
+Eso lo tendrá que resolver la justicia. El Consejo de Defensa del Estado (CDE) demandó a Anglo American para que repare el daño y pague. Entre otras cosas, pide:
 
 - sacar de forma segura los sedimentos contaminados;
 - recuperar la calidad del agua, los suelos y los hábitats del río;

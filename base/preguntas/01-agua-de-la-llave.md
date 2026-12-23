@@ -6,6 +6,9 @@ variantes:
   - ¿tengo que comprar agua embotellada?
   - ¿tengo que juntar agua?
   - ¿qué agua uso para cocinar y lavarme los dientes?
+  - ¿se puede tomar el agua?
+  - ¿el agua de la llave tiene manganeso?
+  - el agua sale con color, ¿la tomo igual?
 tema: agua-potable
 estado: verificado
 verificado: 2026-12-23
@@ -19,12 +22,12 @@ fuentes:
     oficial: true
 ---
 
-Sí. Al 23 de diciembre, el Ministerio de Salud informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.
+Según el Ministerio de Salud, sí: al 23 de diciembre, el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.
 
-La contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.
+El reporte oficial explica que el agua que llega a tu casa es distinta de la del río: pasa por plantas de tratamiento y se controla con esa norma.
 
 El 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.
 
 No es necesario juntar agua ni comprar agua embotellada, según el reporte oficial.
 
-**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777.
+**Qué puedes hacer:** si notas algo raro en el agua, avisa a tu empresa de agua y pregúntale a la SISS con la consulta que te dejamos en esta página. Si tienes dudas de salud, llama a Salud Responde, 600 360 7777.

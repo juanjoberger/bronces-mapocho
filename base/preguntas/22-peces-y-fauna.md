@@ -18,4 +18,4 @@ No tenemos un informe oficial sobre los peces del río.
 
 Lo que sí informó la prensa es la muerte de cisnes, patos silvestres y peces en la laguna del Club de Golf Los Leones, en Las Condes, que se llenaba con agua del Mapocho. La causa no está determinada: los análisis del agua se esperan para fines de diciembre.
 
-**Qué puedes hacer:** si ves animales muertos o enfermos cerca del río, no los toques y avisa a la autoridad.
+**Qué puedes hacer:** si ves animales muertos o enfermos cerca del río, no los toques y avisa a tu municipalidad.

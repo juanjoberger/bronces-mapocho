@@ -369,7 +369,7 @@ function consultaOficial(destino, ficha) {
   const o = ORGANISMOS[ficha.organismo];
   if (!o || !ficha.consulta) return;
   const caja = el("div", "consulta");
-  const titulo = el("h4", null, o.url ? "Pide la respuesta oficial" : "Pide que el municipio oficie");
+  const titulo = el("h4", null, o.url ? "Pide la respuesta oficial" : "Pide que el municipio pregunte por ti");
   caja.appendChild(titulo);
   if (ficha.organismo !== "transparencia") titulo.after(el("p", "nota", "No hacemos análisis propios ni certificamos la calidad del agua o de los alimentos. Eso lo responde el organismo a cargo."));
   caja.append(el("p", null, "Copia esta consulta, completa lo que va entre [corchetes] y mándala. " + (o.url ? "Organismo: " : "Destino: ") + o.nombre + "."));
@@ -379,7 +379,7 @@ function consultaOficial(destino, ficha) {
   const aviso = el("p", "ayuda"); aviso.setAttribute("role", "status");
   copiar.addEventListener("click", async () => {
     try { await navigator.clipboard.writeText(ficha.consulta); aviso.textContent = o.url ? "Consulta copiada. Ahora pégala en el sitio del organismo." : "Consulta copiada. Ahora pégala en tu correo o carta."; }
-    catch (e) { getSelection().selectAllChildren(texto); aviso.textContent = "No se pudo copiar sola. Dejamos el texto seleccionado para que lo copies."; }
+    catch (e) { getSelection().selectAllChildren(texto); aviso.textContent = "No se pudo copiar automáticamente. Dejamos el texto seleccionado para que lo copies."; }
   });
   acc.append(copiar);
   if (o.url) { const ir = el("a", "boton vacio", "Ir a " + o.nombre); ir.href = o.url; acc.append(ir); }
@@ -465,8 +465,8 @@ function responder(ficha, esSalud, texto) {
   const oficial = ficha.estado === "verificado";
   b.appendChild(el("span", "sello " + (oficial ? "oficial" : "prensa"),
     oficial ? "Dato oficial" : "Incluye datos de prensa, por confirmar"));
-  b.appendChild(el("p", "nota", oficial ? "Todas sus fuentes son de un organismo público."
-    : "Al menos una parte viene de medios y no la hemos confirmado en una fuente oficial."));
+  b.appendChild(el("p", "nota", oficial ? "Todas las fuentes de esta respuesta son de organismos públicos."
+    : "Una parte viene de la prensa y todavía no la confirmamos con una fuente oficial."));
   b.appendChild(el("h3", null, ficha.pregunta));
   // En pantallas anchas, la postura y la consulta van al lado del texto.
   const partes = el("div", "partes"), cuerpo = el("div", "cuerpo"), lado = el("div", "lado");
@@ -526,12 +526,12 @@ function preguntar(texto, ficha) {
   const b = burbuja("bot");
   if (esSalud) avisoSalud(b);
   if (r.length) {
-    b.appendChild(el("p", null, "Tengo varias respuestas parecidas. Busco por palabras, sin inteligencia artificial, así que elige la que te sirva."));
+    b.appendChild(el("p", null, "Encontramos varias respuestas parecidas. Buscamos por palabras, sin inteligencia artificial: elige la que te sirva."));
     chips(b, r.slice(0, 3).map(x => x.f), "¿Cuál te sirve?");
     const acc = el("div", "acciones"); b.appendChild(acc);
     ofrecerRegistro(b, acc, texto, "no-sirvio", "vacio");
   } else {
-    b.appendChild(el("p", null, "No tengo esa información verificada. Puedes preguntarlo con otras palabras o pedirla al organismo público a cargo: te ayudamos a redactar la consulta."));
+    b.appendChild(el("p", null, "No encontramos una respuesta para eso. Prueba con otras palabras o pregúntale al organismo público a cargo: te ayudamos a escribir la consulta."));
     const acc = el("div", "acciones");
     const ofi = el("a", "boton lleno", "Ver cifras oficiales de hoy"); ofi.href = "https://www.gob.cl/reportemapocho/";
     const guia = base.find(f => f.tema === "consultas");

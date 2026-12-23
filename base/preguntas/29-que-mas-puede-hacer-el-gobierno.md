@@ -8,7 +8,7 @@ variantes:
 tema: vias-de-solucion
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Proponemos que se revise el permiso de 2007 considerando el cambio climático, que se rechace o retire el cambio que permitiría cerrar casos con daño ambiental sin multa, y que se reevalúen los riesgos de otras faenas. También pedimos exigir a la empresa un plan verificable para detener las descargas e informar si se renueva la paralización y en qué condiciones.
+postura: El Estado tiene herramientas para enfrentar esta crisis y el Gobierno debe usarlas, no esperar. Proponemos que se revise el permiso de 2007 considerando el cambio climático, que se rechace o corrija el cambio que permitiría cerrar casos con daño ambiental sin multa, y que se reevalúen los riesgos de otras faenas. También pedimos exigir a la empresa un plan verificable para detener las descargas e informar si se renueva la paralización y en qué condiciones.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/
@@ -36,10 +36,12 @@ fuentes:
     oficial: false
 ---
 
-La ley ya permite varias cosas. Estas son las preguntas que se le pueden hacer:
+La ley ya permite revisar el permiso ambiental de la mina y tomar medidas urgentes. Unas cosas le tocan al Gobierno y otras a los servicios del Estado.
 
-- **¿Se revisará el permiso ambiental de 2007?** La ley permite revisar un permiso, de forma excepcional, si las condiciones cambiaron mucho respecto de lo previsto. Desde 2024 también se debe considerar el cambio climático. El 18 de diciembre, el gobernador y el Consejo Regional pidieron hacerlo. No encontramos una respuesta oficial.
-- **¿Se usaron a tiempo las medidas provisionales?** Son medidas urgentes para evitar un daño inminente, como corregir fallas o detener instalaciones. La Superintendencia del Medio Ambiente (SMA) puede dictarlas incluso antes de abrir un caso. Duran hasta 30 días y se pueden renovar. Para detener una faena necesita permiso del Tribunal Ambiental.
+Estas son las preguntas que se pueden hacer:
+
+- **¿Se revisará el permiso ambiental de 2007 (la RCA)?** La ley permite revisar un permiso, de forma excepcional, si las condiciones cambiaron mucho respecto de lo previsto. Desde 2024 también se debe considerar el cambio climático. El 18 de diciembre, el gobernador y el Consejo Regional pidieron hacerlo. No encontramos una respuesta oficial.
+- **¿Se usaron a tiempo las medidas provisionales?** Son medidas urgentes para evitar un daño inminente, como corregir fallas o detener instalaciones. Las dicta la Superintendencia del Medio Ambiente (SMA), un servicio del Estado, incluso antes de abrir un caso. Duran hasta 30 días y se pueden renovar. Para detener una faena necesita permiso del Tribunal Ambiental.
 - **¿Se renovará la paralización?** El 19 de diciembre se autorizó por 10 días. El reporte oficial dice que la SMA pedirá renovarla.
 - **¿Retirará el Gobierno su cambio a la reforma de la SMA?** Está en el Senado (boletín 16.553-12) y, según la prensa, permitiría cerrar casos con daño ambiental sin multa.
 

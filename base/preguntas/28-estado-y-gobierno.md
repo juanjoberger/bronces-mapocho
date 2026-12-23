@@ -7,7 +7,7 @@ variantes:
 tema: que-se-esta-haciendo
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Valoramos el trabajo de los servicios públicos y queremos que tengan herramientas para fiscalizar. Al Gobierno le pedimos que explique qué hizo y cuándo. Esperamos las respuestas antes de sacar conclusiones sobre cada servicio.
+postura: Las instituciones funcionan: el Estado tiene capacidad para fiscalizar, sancionar y enfrentar esta crisis. Nos oponemos a un Gobierno que deja hacer y reacciona tarde, y que además impulsa una reforma que podría dejar casos como este sin multa. Le exigimos que use a tiempo las herramientas que el Estado ya tiene.
 fuentes:
   - nombre: Constitución Política de la República
     url: https://www.bcn.cl/leychile/navegar?idNorma=242302
@@ -30,6 +30,6 @@ En esta crisis, por ejemplo:
 - **Servicios y órganos del Estado:** la Superintendencia del Medio Ambiente (SMA) fiscaliza y formuló cargos, y el Consejo de Defensa del Estado (CDE) demandó a la empresa.
 - **Gobierno:** decide cosas como cuándo decretar la alerta sanitaria o qué cambios proponer a la ley.
 
-Los datos oficiales los producen equipos técnicos de los servicios. Se pueden usar y, a la vez, exigirle respuestas al Gobierno.
+Los datos oficiales los producen equipos técnicos de los servicios. Puedes usar esos datos y, a la vez, exigirle respuestas al Gobierno.
 
 **Qué puedes hacer:** al contar lo que pasa, nombra al organismo que entregó el dato y a la autoridad que tomó la decisión.

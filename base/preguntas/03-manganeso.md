@@ -15,8 +15,8 @@ fuentes:
     oficial: true
 ---
 
-El manganeso es un metal que está en la naturaleza, pero en exceso hace daño. El 23 de diciembre a las 9 de la mañana, el río tenía 0,90 miligramos por litro en la bocatoma San Enrique. Va bajando, pero todavía está sobre el límite de 0,6.
+El manganeso es un metal que está en la naturaleza. Según la Superintendencia de Servicios Sanitarios (SISS), el 23 de diciembre a las 9 de la mañana el río tenía 0,90 miligramos por litro en la bocatoma San Enrique, uno de los puntos donde se saca agua del río. Va bajando, pero todavía está sobre 0,6, el límite que usa el reporte oficial.
 
-Esa medición es del agua del río, no del agua de la llave, que sí cumple la norma.
+Esa medición es del agua del río, no del agua de la llave, que según el reporte oficial cumple la norma. Sobre los efectos del manganeso en la salud debe responder la autoridad sanitaria.
 
-**Qué puedes hacer:** no uses agua del río ni de los canales para beber, cocinar ni bañarte. Ante cualquier síntoma, llama a Salud Responde, 600 360 7777.
+**Qué puedes hacer:** la recomendación oficial es no usar agua del río ni de los canales para beber, cocinar ni bañarse. Ante cualquier síntoma, llama a Salud Responde, 600 360 7777.

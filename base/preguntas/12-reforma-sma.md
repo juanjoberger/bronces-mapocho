@@ -3,10 +3,12 @@ pregunta: ¿Qué es la reforma a la SMA y qué tiene que ver con Los Bronces?
 variantes:
   - ¿la empresa se puede librar de la multa?
   - ¿qué es el programa de cumplimiento?
+  - ¿se van a salir con la suya?
+  - ¿la empresa puede zafar de la multa?
 tema: vias-de-solucion
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Reparar el daño y sancionar a la empresa no se excluyen: tienen que ir juntos.
+postura: Nos oponemos al cambio que impulsa el Gobierno. La empresa tiene que reparar el daño y también recibir una sanción.
 fuentes:
   - nombre: El Desconcierto, Reforma a la SMA podría permitir que casos como el de Anglo American eviten multas
     url: https://eldesconcierto.cl/medio-ambiente/reforma-la-sma-kast-podria-permitir-que-casos-como-el-anglo-american-eviten-multas-dano-ambiental-n5464939
@@ -18,8 +20,8 @@ fuentes:
     oficial: true
 ---
 
-En el Senado se discute un proyecto que cambia las reglas de la Superintendencia del Medio Ambiente (boletín 16.553-12). En septiembre, la comisión de Medio Ambiente aprobó una indicación del Gobierno: aunque haya daño ambiental, la empresa podría cerrar su caso sin multa si cumple un «programa de cumplimiento». El proyecto original de 2024 decía lo contrario.
+En el Senado se discute un proyecto que cambia las reglas de la Superintendencia del Medio Ambiente (boletín 16.553-12). En septiembre, la comisión de Medio Ambiente aprobó una indicación (un cambio al proyecto) que propuso el Gobierno: aunque haya daño ambiental, una empresa podría cerrar su caso sin multa si cumple un «programa de cumplimiento». El proyecto original de 2024 decía lo contrario.
 
-Según la prensa, hoy Anglo American no puede usar esa salida porque es reincidente. Aun así, se advierte que si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.
+Según la prensa, hoy Anglo American no puede usar esa salida porque es reincidente. Aun así, si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.
 
 **Qué puedes hacer:** sigue la votación en senado.cl.

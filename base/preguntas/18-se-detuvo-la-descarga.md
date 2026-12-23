@@ -4,6 +4,7 @@ variantes:
   - ¿siguen los derrames?
   - ¿la mina sigue botando ácido al río?
   - ¿terminó la emergencia?
+  - ¿sigue saliendo ácido?
 tema: contexto
 estado: sin-verificar
 verificado: 2026-12-23

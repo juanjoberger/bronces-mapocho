@@ -22,7 +22,7 @@ salvo lo marcado como **oficial**. Antes de publicar, cada dato se confirma en l
 
 ## Reporte oficial del Gobierno · gob.cl/reportemapocho, 23-12-2026 (**oficial**)
 
-- **Manganeso en la bocatoma:** 0,95 mg/L, 20 % menos que el día anterior y todavía sobre el límite de 0,6 (SISS, 07:00).
+- **Manganeso en la bocatoma:** 0,95 mg/L a las 07:00, 20 % menos que el día anterior, y 0,90 mg/L a las 09:00; todavía sobre el límite de 0,6 (SISS).
 - **Agua de la llave:** cumple la NCh409/1 según 2.402 análisis, sin manganeso ni otros metales del derrame (SISS y Minsal).
 - **Riego:** las 19 bocatomas están cerradas (DGA, 10:00).
 - **Descarga:** «sin descarga visible», según la empresa. La verificación de la SMA está pendiente (06:00).

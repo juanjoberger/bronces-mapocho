@@ -13,8 +13,11 @@ fuentes:
     oficial: true
 ---
 
-- **Reporte oficial diario:** gob.cl/reportemapocho
-- **Mediciones del río (DGA):** sniaqa.mop.gob.cl/informes-laboratorio-ambiental
-- **Calidad del agua potable (Minsal):** minsal.cl/informedecalidaddelaguapotable
+El Reporte Mapocho del Gobierno reúne los datos de los servicios y se publica todos los días en gob.cl/reportemapocho.
+
+Otros canales oficiales:
+
+- **Mediciones del río, de la Dirección General de Aguas:** sniaqa.mop.gob.cl/informes-laboratorio-ambiental
+- **Calidad del agua potable, del Ministerio de Salud:** minsal.cl/informedecalidaddelaguapotable
 - **Salud Responde:** 600 360 7777
 - **Agricultores (Seremi de Agricultura):** +56 9 5011 5254

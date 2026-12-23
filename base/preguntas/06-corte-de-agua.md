@@ -5,6 +5,8 @@ variantes:
   - ¿hay racionamiento?
   - ¿de dónde viene ahora el agua de la llave?
   - ¿va a haber cortes en el verano?
+  - no me sale agua
+  - ¿qué comunas están afectadas?
 tema: agua-potable
 estado: sin-verificar
 verificado: 2026-12-23
@@ -25,8 +27,8 @@ fuentes:
     oficial: false
 ---
 
-Por ahora no. El 23 de diciembre la Superintendencia de Servicios Sanitarios (SISS) informó suministro normal en las 3 comunas que siguen el caso. Según la prensa, Aguas Cordillera detuvo seis plantas que toman agua del Mapocho y abastecen a sectores de Las Condes, Lo Barnechea y Vitacura. El agua de reemplazo viene en un 60 % del río Maipo y en un 40 % de fuentes subterráneas.
+Al 23 de diciembre no hay cortes informados: la Superintendencia de Servicios Sanitarios (SISS) reporta suministro normal en Lo Barnechea, Vitacura y Las Condes. Según la prensa, Aguas Cordillera detuvo seis plantas que toman agua del Mapocho y abastecen a sectores de Las Condes, Lo Barnechea y Vitacura. El agua de reemplazo viene en un 60 % del río Maipo y en un 40 % de fuentes subterráneas.
 
-El ministro de Minería advirtió que, si hay mucho calor este verano, se podría restringir el agua en alguna comuna, y que se avisaría antes.
+Según la prensa, el ministro de Minería advirtió que, si hay mucho calor este verano, se podría restringir el agua en alguna comuna, y que se avisaría antes.
 
-**Qué puedes hacer:** si te falta agua, llama a tu empresa sanitaria y revisa el reporte del día en gob.cl/reportemapocho.
+**Qué puedes hacer:** si te falta agua, llama a tu empresa de agua y revisa el reporte del día en gob.cl/reportemapocho.

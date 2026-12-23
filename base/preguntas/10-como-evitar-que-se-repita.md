@@ -4,6 +4,7 @@ variantes:
   - ¿qué proyectos de ley hay?
   - ¿cuáles son las soluciones?
   - ¿qué propone el Frente Amplio?
+  - ¿qué van a hacer para que no pase de nuevo?
 tema: vias-de-solucion
 estado: sin-verificar
 verificado: 2026-12-23
@@ -18,7 +19,9 @@ fuentes:
     oficial: false
 ---
 
-En el Congreso hay dos propuestas de la bancada del Frente Amplio:
+La bancada del Frente Amplio propone multas más altas y una indemnización rápida para los agricultores.
+
+Son dos propuestas que están en el Congreso:
 
 - **Multas más altas:** triplicar la multa máxima por infracciones ambientales gravísimas, de unos 8.700 a unos 26.100 millones de pesos.
 - **Indemnización rápida:** que la empresa que contamine el agua de riego indemnice a los agricultores sin que tengan que probar culpa ni esperar un juicio.

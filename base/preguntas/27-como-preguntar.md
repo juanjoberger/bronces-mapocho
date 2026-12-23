@@ -5,6 +5,8 @@ variantes:
   - ¿a quién le mando una consulta?
   - ¿cómo pido información al Estado?
   - ¿cómo hago una solicitud de transparencia?
+  - ¿dónde reclamo?
+  - ¿cómo hago un reclamo?
 tema: consultas
 estado: verificado
 verificado: 2026-12-23
@@ -21,7 +23,7 @@ fuentes:
     oficial: true
 ---
 
-Cada servicio público tiene una oficina para recibir consultas, conocida como OIRS o SIAC. Es gratis.
+Por escrito y gratis. Cada servicio público tiene una oficina que recibe consultas y reclamos. La vas a encontrar como OIRS (Oficina de Informaciones, Reclamos y Sugerencias) o SIAC.
 
 **A quién preguntarle:**
 

@@ -25,7 +25,7 @@ fuentes:
     oficial: false
 ---
 
-La ley permite a los municipios actuar en salud pública, medio ambiente, asistencia social y gestión de desastres (Ley 18.695, artículo 4). Además, según la prensa, la alerta sanitaria les facilita contratar servicios con urgencia, como camiones aljibe.
+Puede pedir respuestas a los organismos a cargo, analizar el agua de norias y pozos, repartir agua potable y avisar a los vecinos. La ley le permite actuar en salud pública, medio ambiente, asistencia social y gestión de desastres (Ley 18.695, artículo 4). Además, según la prensa, la alerta sanitaria le facilita contratar servicios con urgencia, como camiones aljibe.
 
 **Qué puedes pedirle:**
 

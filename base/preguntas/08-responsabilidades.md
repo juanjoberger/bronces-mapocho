@@ -7,6 +7,7 @@ variantes:
   - ¿cuánto es la multa?
   - ¿alguien va a ir preso?
   - ¿el Estado demandó a la empresa?
+  - ¿los van a multar?
 tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23
@@ -37,11 +38,11 @@ fuentes:
     oficial: false
 ---
 
-La responsable de la faena es Anglo American Sur. Hay varios caminos abiertos:
+La mina la opera Anglo American Sur. La empresa arriesga multas y perder su permiso, y además enfrenta una causa penal y una demanda por daño ambiental:
 
-- **Sanción administrativa:** el 17 de diciembre la SMA le formuló tres cargos (uno gravísimo, uno grave y uno leve). La multa máxima es de 16.000 UTA, unos 13,8 millones de dólares, y también puede haber clausura o revocación del permiso. Como es reincidente, la empresa no puede cerrar el caso con un programa de cumplimiento.
-- **Causa penal:** la SMA presentó tres denuncias a la Fiscalía y el Consejo de Defensa del Estado (CDE) se querelló contra dos ejecutivos de la empresa. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado.
+- **Sanción administrativa:** el 17 de diciembre la Superintendencia del Medio Ambiente (SMA) le formuló tres cargos (uno gravísimo, uno grave y uno leve). La multa máxima es de unos 13,8 millones de dólares (16.000 UTA, la unidad con que se calculan estas multas). También pueden clausurar la faena o quitarle el permiso ambiental. Según la prensa, como la empresa es reincidente, no puede cerrar el caso con un «programa de cumplimiento», es decir, un plan para corregir las fallas a cambio de no recibir multa.
+- **Causa penal:** la SMA presentó tres denuncias a la Fiscalía y el Consejo de Defensa del Estado (CDE) se querelló contra dos ejecutivos de la empresa. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado. Eso significa que lo están investigando, no que lo hayan condenado.
 - **Reparación del daño:** el CDE demandó a la empresa ante el Segundo Tribunal Ambiental para que repare los ríos, los sedimentos y los suelos, y compense lo que no se pueda recuperar. También pidió medidas urgentes por 30 días.
 - **Querellas:** la fundación Modatima presentó una querella por daño ambiental grave y por afectar el agua potable.
 
-**Qué puedes hacer:** estas causas duran meses. Aquí iremos sumando cada resolución oficial.
+**Qué puedes hacer:** busca el expediente D-310-2026 en snifa.sma.gob.cl. Estas causas pueden durar meses; aquí iremos sumando cada resolución oficial.

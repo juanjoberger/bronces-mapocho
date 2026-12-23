@@ -4,6 +4,7 @@ variantes:
   - ¿el manganeso hace mal?
   - ¿qué efectos tiene el manganeso en los niños?
   - ¿es tóxico el manganeso?
+  - ¿me puedo enfermar?
 tema: salud
 estado: verificado
 verificado: 2026-12-23
@@ -16,8 +17,8 @@ fuentes:
     oficial: true
 ---
 
-No podemos responder sobre efectos en la salud: eso le corresponde a la autoridad sanitaria y a los equipos de salud.
+Las autoridades de salud recomiendan no bañarse ni usar agua del río San Francisco, del Mapocho o de sus canales. Qué efectos puede tener lo debe responder la autoridad sanitaria, no nosotros.
 
-Las autoridades de salud recomiendan no bañarse ni usar agua del río San Francisco, del Mapocho o de sus canales. También buscan casos en los servicios de salud y, al 23 de diciembre, no se han reportado.
+También están buscando posibles casos en los centros de salud. Al 23 de diciembre no se ha informado ninguno.
 
 **Qué puedes hacer:** si tuviste contacto con el agua y te sientes mal, llama a Salud Responde, 600 360 7777, o acude a tu centro de salud.

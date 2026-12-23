@@ -19,8 +19,8 @@ fuentes:
     oficial: false
 ---
 
-Todavía no se sabe. No hay estudios publicados del barro del fondo del río (los sedimentos). Una investigadora citada por la prensa advierte que los efectos podrían durar años o incluso décadas, porque los metales no se degradan.
+Todavía no se sabe. No encontramos estudios publicados sobre el barro del fondo del río (los sedimentos). Una investigadora citada por la prensa advierte que los efectos podrían durar años o incluso décadas, porque los metales no se degradan.
 
 Por eso, que el agua se vea limpia no basta para decir que el río se recuperó. Según la demanda del Consejo de Defensa del Estado, los metales del fondo pueden volver al agua con una crecida o un deshielo, y la contaminación también alcanza a los suelos.
 
-**Qué puedes hacer:** no te acerques al agua ni al barro de la orilla, aunque el río se vea claro.
+**Qué puedes hacer:** la recomendación oficial es no bañarse en el río. Por precaución, evita también el barro de la orilla, aunque el agua se vea clara.

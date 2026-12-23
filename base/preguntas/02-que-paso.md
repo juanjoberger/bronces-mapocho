@@ -6,6 +6,7 @@ variantes:
   - ¿qué pasó con la mina?
   - ¿qué tan grave es?
   - explícame el caso en simple, un resumen
+  - ¿qué está pasando con el Mapocho?
 tema: contexto
 estado: sin-verificar
 verificado: 2026-12-23
@@ -20,8 +21,8 @@ fuentes:
     oficial: false
 ---
 
-Los Bronces es una mina de cobre de la empresa Anglo American, en la cordillera, sobre Lo Barnechea. El 25 de noviembre, tras una falla eléctrica, la mina descargó soluciones ácidas con metales en la cuenca del Mapocho, a través del río San Francisco. Hubo nuevas descargas después. El 19 de diciembre el río se vio verde y la empresa reconoció que no podía contener las descargas.
+El 25 de noviembre, tras una falla eléctrica, la mina Los Bronces descargó líquidos ácidos con metales que llegaron al Mapocho por el río San Francisco. Es una mina de cobre de la empresa Anglo American, en la cordillera, sobre Lo Barnechea. Después hubo nuevas descargas. El 19 de diciembre el río se vio verde y la empresa reconoció que no podía contener las descargas.
 
-Al 23 de diciembre la mina está paralizada y el Estado mide el agua todos los días. El metal que más preocupa es el manganeso.
+Al 23 de diciembre la mina está paralizada y el Estado mide el agua todos los días. Uno de los metales que se miden es el manganeso, que sigue sobre el límite en el río.
 
 **Qué puedes hacer:** sigue las cifras oficiales del día en gob.cl/reportemapocho.

@@ -15,7 +15,7 @@ fuentes:
     oficial: true
 ---
 
-La Ley 18.695, en su artículo 79, da estas herramientas:
+Puedes pedir información por escrito, proponer medidas y, con el apoyo de otros concejales, citar a directores municipales. Así lo permite la Ley 18.695, en su artículo 79:
 
 - **Pedir información:** cualquier concejal o concejala puede hacerlo, por escrito al concejo. El alcalde o la alcaldesa debe responder en un máximo de 15 días.
 - **Proponer medidas:** el concejo puede recomendar al alcalde medidas concretas para la comuna.

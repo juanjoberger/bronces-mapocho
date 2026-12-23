@@ -5,6 +5,7 @@ variantes:
   - ¿la empresa pudo evitarlo?
   - ¿la empresa sabía que podía pasar?
   - ¿fue por el deshielo?
+  - ¿fue negligencia de la empresa?
 tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23
@@ -35,8 +36,12 @@ fuentes:
     oficial: false
 ---
 
-La primera descarga, el 25 de noviembre, partió con una falla eléctrica en las bombas de una planta de la mina, según informaron la empresa y la Superintendencia del Medio Ambiente (SMA). La empresa lo atribuye a un deshielo récord. Pero, según la demanda del Consejo de Defensa del Estado, en noviembre ella misma informó que había la mayor acumulación de nieve en 40 años, y su permiso ya consideraba el riesgo de deshielos extraordinarios. Este año sí hubo eventos de clima extremo sin precedentes en los registros, pero las descargas siguientes no se explican por la falla eléctrica: ocurrieron cuando la empresa ya estaba advertida y no logró anticiparse.
+Eso está en discusión. La empresa culpa a un deshielo récord. La Superintendencia del Medio Ambiente (SMA), en cambio, le formuló cargos por fallas en la operación de la mina.
 
-Según una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. Entre los cargos de la SMA, dos sensores de monitoreo en línea del río San Francisco llevaban 150 y 294 días sin transmitir datos. La SMA también afirma que le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.
+La primera descarga, el 25 de noviembre, partió con una falla eléctrica en las bombas de una planta de la mina, según informaron la empresa y la SMA.
+
+La demanda del Consejo de Defensa del Estado sostiene que la empresa conocía el riesgo: su evaluación ambiental ya consideraba deshielos extraordinarios y cortes de luz. Agrega que en noviembre ella misma informó la mayor acumulación de nieve en 40 años y que, aun así, siguió funcionando con una sola de las dos líneas de cal que neutralizan el ácido.
+
+Según una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. En sus cargos, la SMA señala que dos sensores que miden el río San Francisco en línea llevaban 150 y 294 días sin transmitir datos. También afirma que la empresa le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.
 
 **Qué puedes hacer:** cuando hables del tema, distingue lo que dice la empresa de lo que constatan las autoridades.
