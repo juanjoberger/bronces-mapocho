@@ -74,6 +74,7 @@
   .boton.lleno { background: var(--marca); color: #fff; }
   .boton.vacio { background: #fff; color: var(--marca); }
   .fuentes a { color: var(--enlace); }
+  .bot .etiqueta, .bot .fuentes { margin-top: .9rem; }
   .chips { display: flex; flex-direction: column; gap: .5rem; margin-top: .6rem; }
   .chip { font: inherit; text-align: left; background: #fff; color: var(--enlace); border: 2px solid var(--celeste);
           border-radius: .8rem; padding: .55rem .9rem; cursor: pointer; }
@@ -109,6 +110,28 @@
   .registro .trampa { display: none; }
   .boton[aria-disabled="true"] { background: var(--suave); border-color: var(--suave); cursor: progress; }
   footer { font-size: 1rem; color: var(--suave); margin-top: 2.5rem; border-top: 1px solid var(--borde); padding-top: 1rem; }
+  /* Pantallas anchas: se usa todo el ancho, con líneas de lectura de largo cómodo. */
+  @media (min-width: 60rem) {
+    .contenedor { max-width: none; }
+    header > .contenedor, .franja, .oficiales .contenedor, #formulario { padding-left: 2.5rem; padding-right: 2.5rem; }
+    main.contenedor { padding: 1.5rem 2.5rem 9rem; }
+    .temas { grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); }
+    footer ul { columns: 2; column-gap: 3rem; } footer li { break-inside: avoid; }
+    main:has(#conversacion:not(:empty)) { display: grid; grid-template-columns: 21rem minmax(0, 1fr); column-gap: 2.5rem; align-items: start; }
+    main:has(#conversacion:not(:empty)) .menu { position: sticky; top: 1rem; max-height: calc(100vh - 10rem); overflow-y: auto; padding: .3rem; }
+    main:has(#conversacion:not(:empty)) .temas { grid-template-columns: 1fr; }
+    main:has(#conversacion:not(:empty)) footer { grid-column: 1 / -1; }
+    #conversacion { margin-top: 0; }
+    #conversacion:empty { display: none; }
+    .burbuja { max-width: 100%; } .persona { max-width: 60%; }
+    .cuerpo, .bot > p { max-width: 56ch; }
+    .chips { flex-direction: row; flex-wrap: wrap; }
+  }
+  @media (min-width: 80rem) {
+    .partes:has(.lado) { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+    .bot .lado > :first-child { margin-top: 0; }
+  }
+  @media (min-width: 60rem) and (max-height: 34rem) { main:has(#conversacion:not(:empty)) .menu { position: static; max-height: none; } }
   @media (prefers-reduced-motion: no-preference) { .burbuja { animation: aparecer .25s ease-out; } }
   @keyframes aparecer { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 </style>
@@ -134,9 +157,11 @@
 </nav>
 
 <main class="contenedor" id="principal">
+  <div class="menu">
   <p class="calidad"><strong>Antes de usar esta información:</strong> reunimos datos públicos, con su fuente y su fecha. No somos un organismo técnico y la situación puede cambiar. En agua, alimentos y salud, guíate por el organismo oficial. <a href="#calidad">Cómo cuidamos la información</a></p>
   <h2 id="t-temas" tabindex="-1">¿Qué quieres saber?</h2>
   <div class="temas" id="temas" role="group" aria-labelledby="t-temas"></div>
+  </div>
 
   <div id="conversacion" aria-live="polite"></div>
 
@@ -436,13 +461,17 @@ function responder(ficha, esSalud, texto) {
   b.appendChild(el("span", "sello " + (oficial ? "oficial" : "prensa"),
     oficial ? "Dato oficial" : "Incluye datos de prensa, por confirmar"));
   b.appendChild(el("h3", null, ficha.pregunta));
-  bloques(b, ficha.respuesta);
+  // En pantallas anchas, la postura y la consulta van al lado del texto.
+  const partes = el("div", "partes"), cuerpo = el("div", "cuerpo"), lado = el("div", "lado");
+  partes.appendChild(cuerpo); b.appendChild(partes);
+  bloques(cuerpo, ficha.respuesta);
   if (ficha.postura) {
     const po = el("div", "postura");
     po.append(el("h4", null, "Nuestra postura"), el("p", null, ficha.postura));
-    b.appendChild(po);
+    lado.appendChild(po);
   }
-  consultaOficial(b, ficha);
+  consultaOficial(lado, ficha);
+  if (lado.children.length) partes.appendChild(lado);
 
   const f = el("p", "fuentes");
   f.appendChild(document.createTextNode("Fuente: "));
