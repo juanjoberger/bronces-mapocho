@@ -21,7 +21,7 @@
     --borde: #b9c7c3; --foco: #b45309;
   }
   * { box-sizing: border-box; }
-  html { scroll-padding-top: 1rem; }
+  html { scroll-padding: 1rem 0 11rem; }
   body { margin: 0; font-family: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
          font-size: 1.1875rem; line-height: 1.6; color: var(--tinta); background: var(--fondo); }
   a { color: var(--enlace); text-underline-offset: .15em; }
@@ -77,8 +77,8 @@
   .chip:hover { background: var(--marca-claro); }
   .etiqueta { font-size: 1rem; font-weight: 700; color: var(--suave); margin: .9rem 0 0; }
 
-  form { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 2px solid var(--borde); padding: .6rem 1rem .8rem; }
-  form label { display: block; font-size: 1rem; font-weight: 700; }
+  #formulario { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 2px solid var(--borde); padding: .6rem 1rem .8rem; }
+  #formulario label { display: block; font-size: 1rem; font-weight: 700; }
   .arriba { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .3rem 1rem; margin-bottom: .35rem; }
   .reiniciar { font: inherit; font-size: 1rem; font-weight: 700; background: none; border: 0; color: var(--enlace); text-decoration: underline; text-underline-offset: .15em; cursor: pointer; padding: .2rem 0; }
   .fila { display: flex; flex-wrap: wrap; gap: .5rem; }
@@ -89,7 +89,17 @@
   #microfono[aria-pressed="true"] { background: var(--alerta); color: #fff; border-color: var(--alerta); }
   #estado-voz { font-size: .9375rem; color: var(--suave); min-height: 1.2em; margin: .25rem 0 0; }
 
-  @media (max-height: 34rem), (max-width: 15rem) { form { position: static; } main { padding-bottom: 1rem; } }
+  @media (max-height: 34rem), (max-width: 15rem) { html { scroll-padding-bottom: 1rem; } #formulario { position: static; } main { padding-bottom: 1rem; } }
+  .bot .registro { background: #fff; border: 2px solid var(--marca); border-radius: .9rem; padding: 1rem; margin: .9rem 0 0; }
+  .registro label { display: block; font-weight: 700; margin-top: .8rem; }
+  .registro textarea, .registro input { display: block; width: 100%; margin-top: .25rem; font: inherit; padding: .6rem .8rem;
+    border: 2px solid var(--suave); border-radius: .8rem; color: var(--tinta); background: #fff; }
+  .registro textarea { min-height: 6rem; resize: vertical; }
+  .registro [aria-invalid="true"] { border-color: var(--alerta); }
+  .registro .ayuda { font-size: 1rem; color: var(--suave); margin: .2rem 0 0; }
+  .registro .error { color: var(--alerta); font-weight: 700; margin: .4rem 0 0; }
+  .registro .trampa { display: none; }
+  .boton[aria-disabled="true"] { background: var(--suave); border-color: var(--suave); cursor: progress; }
   footer { font-size: 1rem; color: var(--suave); margin-top: 2.5rem; border-top: 1px solid var(--borde); padding-top: 1rem; }
   @media (prefers-reduced-motion: no-preference) { .burbuja { animation: aparecer .25s ease-out; } }
   @keyframes aparecer { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -147,6 +157,8 @@
 
 <script>
 const URL_SITIO = "https://juanjoberger.github.io/bronces-mapocho/";
+// Dirección del conector (bot/registro.gs). Mientras esté vacía, el formulario no aparece.
+const URL_REGISTRO = "https://script.google.com/macros/s/AKfycbyOk0mJ2w1FxaE7JzLU5wngbv2k0dH2dX3FdvwnB1KvwdkHG0dh70xnyGKcwxI2Fy6P/exec";
 const TEMAS = [
   { icono: "💧", nombre: "El agua de mi casa", temas: ["agua-potable"] },
   { icono: "🩺", nombre: "Salud, río y canales", temas: ["salud"] },
@@ -292,7 +304,72 @@ function avisoSalud(destino) {
   destino.appendChild(s);
 }
 
-function responder(ficha, esSalud) {
+// Botón que abre, en la misma burbuja, el formulario para registrar una pregunta sin respuesta.
+let nRegistro = 0;
+function ofrecerRegistro(destino, acciones, texto, motivo, clase) {
+  if (!URL_REGISTRO) return;
+  const abrir = el("button", "boton " + clase, motivo === "sin-respuesta" ? "Enviar mi pregunta al equipo" : "No era lo que buscaba");
+  abrir.type = "button";
+  abrir.addEventListener("click", () => { abrir.remove(); formularioRegistro(destino, texto, motivo); });
+  acciones.appendChild(abrir);
+}
+
+function campo(form, tipo, id, etiqueta, ayuda, largo) {
+  const l = el("label", null, etiqueta); l.htmlFor = id;
+  const c = el(tipo); c.id = id; c.maxLength = largo;
+  const a = el("p", "ayuda", ayuda); a.id = id + "-ayuda";
+  c.setAttribute("aria-describedby", a.id);
+  form.append(l, a, c);
+  return c;
+}
+
+function formularioRegistro(destino, texto, motivo) {
+  const n = ++nRegistro;
+  const f = el("form", "registro"); f.noValidate = true;
+  const titulo = el("h3", null, "Envía tu pregunta al equipo"); titulo.id = "registro-" + n;
+  f.setAttribute("aria-labelledby", titulo.id);
+  f.append(titulo, el("p", null, "La registramos para saber qué falta responder. Es anónima, así que no podremos contestarte directamente."));
+  const p = campo(f, "textarea", "registro-pregunta-" + n, "Tu pregunta (obligatoria)", "No escribas nombres, teléfonos ni datos de salud.", 500);
+  p.required = true; p.value = texto.slice(0, 500);
+  const error = el("p", "error"); error.id = "registro-error-" + n; error.setAttribute("role", "alert");
+  f.appendChild(error);
+  const c = campo(f, "input", "registro-comuna-" + n, "Tu comuna (opcional)", "Por ejemplo: Providencia.", 60);
+  const trampa = el("input", "trampa"); trampa.name = "sitio"; trampa.tabIndex = -1; trampa.autocomplete = "off"; trampa.setAttribute("aria-hidden", "true");
+  f.appendChild(trampa);
+  const acc = el("div", "acciones");
+  const enviar = el("button", "boton lleno", "Enviar pregunta"); enviar.type = "submit";
+  acc.appendChild(enviar); f.appendChild(acc);
+  const falla = el("p", "error"); falla.setAttribute("role", "alert"); f.appendChild(falla);
+
+  let enviando = false;
+  f.addEventListener("submit", async ev => {
+    ev.preventDefault();
+    if (enviando) return;
+    error.textContent = falla.textContent = "";
+    p.removeAttribute("aria-invalid"); p.setAttribute("aria-describedby", p.id + "-ayuda");
+    if (p.value.trim().length < 5) {
+      error.textContent = "Escribe tu pregunta, con al menos 5 letras.";
+      p.setAttribute("aria-invalid", "true"); p.setAttribute("aria-describedby", p.id + "-ayuda " + error.id);
+      p.focus(); return;
+    }
+    enviando = true; enviar.setAttribute("aria-disabled", "true"); enviar.textContent = "Enviando…";
+    try {
+      // Sin encabezados propios: así el navegador no hace la consulta previa que Apps Script no contesta.
+      const r = await fetch(URL_REGISTRO, { method: "POST", signal: AbortSignal.timeout(30000),
+        body: JSON.stringify({ pregunta: p.value, comuna: c.value, motivo, sitio: trampa.value }) });
+      if (!(await r.json()).ok) throw new Error("no registrada");
+      const listo = el("p", "registro", "Listo, tu pregunta quedó registrada. Gracias por ayudarnos a mejorar.");
+      listo.tabIndex = -1; f.replaceWith(listo); listo.focus();
+    } catch (e) {
+      falla.textContent = "No pudimos confirmar el envío. Tu texto sigue aquí: revisa tu conexión e intenta de nuevo.";
+      enviando = false; enviar.removeAttribute("aria-disabled"); enviar.textContent = "Enviar pregunta";
+    }
+  });
+  destino.appendChild(f);
+  p.focus();
+}
+
+function responder(ficha, esSalud, texto) {
   const b = burbuja("bot");
   if (esSalud) avisoSalud(b);
   const oficial = ficha.estado === "verificado";
@@ -322,6 +399,7 @@ function responder(ficha, esSalud) {
   const volver = el("button", "boton vacio", "Volver a los temas"); volver.type = "button";
   volver.addEventListener("click", reiniciar);
   acc.appendChild(volver);
+  ofrecerRegistro(b, acc, texto || "", "no-sirvio", "vacio");
   b.appendChild(acc);
 
   const relacionadas = base.filter(x => x !== ficha && x.tema === ficha.tema)
@@ -339,16 +417,19 @@ function preguntar(texto, ficha) {
   const esSalud = SALUD.test(normalizar(texto));
   if (ficha) return responder(ficha, esSalud);
   const r = buscar(texto);
-  if (claro(r)) return responder(r[0].f, esSalud);
+  if (claro(r)) return responder(r[0].f, esSalud, texto);
   const b = burbuja("bot");
   if (esSalud) avisoSalud(b);
   if (r.length) {
     b.appendChild(el("p", null, "Tengo varias respuestas parecidas. ¿Cuál te sirve?"));
     chips(b, r.slice(0, 3).map(x => x.f), "Elige una:");
+    const acc = el("div", "acciones"); b.appendChild(acc);
+    ofrecerRegistro(b, acc, texto, "no-sirvio", "vacio");
   } else {
     b.appendChild(el("p", null, "Todavía no tengo esa respuesta. Puedes elegir un tema de arriba, preguntarlo con otras palabras o revisar las cifras oficiales."));
     const acc = el("div", "acciones");
     const ofi = el("a", "boton lleno", "Ver cifras oficiales de hoy"); ofi.href = "https://www.gob.cl/reportemapocho/";
+    ofrecerRegistro(b, acc, texto, "sin-respuesta", "lleno");
     acc.appendChild(ofi); b.appendChild(acc);
   }
   mostrar(b);
