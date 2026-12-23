@@ -7,6 +7,7 @@ variantes:
 tema: rio
 estado: sin-verificar
 verificado: 2026-12-23
+postura: Debe pagar la empresa, no las familias ni el Estado.
 fuentes:
   - nombre: Diario Constitucional, CDE demanda a Anglo American por daño ambiental
     url: https://www.diarioconstitucional.cl/judicial/cde-demanda-a-anglo-american-por-dano-ambiental-y-exige-reparar-los-ecosistemas-afectados-por

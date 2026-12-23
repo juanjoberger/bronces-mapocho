@@ -7,6 +7,7 @@ variantes:
 tema: que-se-esta-haciendo
 estado: sin-verificar
 verificado: 2026-12-23
+postura: Los servicios del Estado actuaron: la Superintendencia del Medio Ambiente dictó medidas y formuló cargos. Lo que faltó fue una respuesta oportuna de todo el Gobierno.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

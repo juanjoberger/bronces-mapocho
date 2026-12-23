@@ -6,6 +6,7 @@ variantes:
 tema: vias-de-solucion
 estado: sin-verificar
 verificado: 2026-12-23
+postura: Reparar el daño y sancionar a la empresa no se excluyen: tienen que ir juntos.
 fuentes:
   - nombre: El Desconcierto, Reforma a la SMA podría permitir que casos como el de Anglo American eviten multas
     url: https://eldesconcierto.cl/medio-ambiente/reforma-la-sma-kast-podria-permitir-que-casos-como-el-anglo-american-eviten-multas-dano-ambiental-n5464939
@@ -21,4 +22,4 @@ En el Senado se discute un proyecto que cambia las reglas de la Superintendencia
 
 Según la prensa, hoy Anglo American no puede usar esa salida porque es reincidente. Aun así, se advierte que si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.
 
-**Qué puedes hacer:** sigue la votación en senado.cl. Reparar el daño y sancionar a la empresa no se excluyen: tienen que ir juntos.
+**Qué puedes hacer:** sigue la votación en senado.cl.

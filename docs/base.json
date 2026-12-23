@@ -21,6 +21,7 @@
   "verificado": "2026-12-23",
   "organismo": "siss",
   "consulta": "Vivo en [tu comuna], sector [calle o barrio]. Solicito los resultados de los análisis de agua potable de mi sector desde el 25 de noviembre de 2026: fecha, punto de muestreo, manganeso, cobre, hierro y arsénico, y el límite de la norma NCh409/1 para cada uno. Pido también que me indiquen dónde se publican.",
+  "postura": "Pedimos que los resultados de los análisis se publiquen todos los días y por comuna.",
   "id": "01-agua-de-la-llave",
   "respuesta": "Sí. Al 23 de diciembre, el Ministerio de Salud informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nLa contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.\n\nEl 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.\n\nNo es necesario juntar agua ni comprar agua embotellada, según el reporte oficial.\n\n**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
  },
@@ -119,6 +120,7 @@
   "verificado": "2026-12-23",
   "organismo": "minsal",
   "consulta": "Solicito los resultados de los análisis de hortalizas y suelos tomados desde el 21 de diciembre de 2026 por la contingencia del río Mapocho: lugar, tipo de cultivo, metales medidos y límite usado. Si aún no están, pido la fecha en que se publicarán y la recomendación vigente para comprar y consumir.",
+  "postura": "Exigimos que se analicen los cultivos y que se publiquen los resultados.",
   "id": "05-riego-y-alimentos",
   "respuesta": "El reporte oficial informa que las hortalizas que hoy se venden son seguras. Explica que las bocatomas de riego se cerraron antes de que llegara la descarga del 19 de diciembre, así que los cultivos no se regaron con esa agua.\n\nNo tenemos resultados publicados de los análisis de los cultivos. Por eso conviene pedirlos.\n\n**Qué puedes hacer:** no laves alimentos con agua del río o de canales. Si tienes dudas, llama a Salud Responde, 600 360 7777."
  },
@@ -360,8 +362,9 @@
   "tema": "vias-de-solucion",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
+  "postura": "Reparar el daño y sancionar a la empresa no se excluyen: tienen que ir juntos.",
   "id": "12-reforma-sma",
-  "respuesta": "En el Senado se discute un proyecto que cambia las reglas de la Superintendencia del Medio Ambiente (boletín 16.553-12). En septiembre, la comisión de Medio Ambiente aprobó una indicación del Gobierno: aunque haya daño ambiental, la empresa podría cerrar su caso sin multa si cumple un «programa de cumplimiento». El proyecto original de 2024 decía lo contrario.\n\nSegún la prensa, hoy Anglo American no puede usar esa salida porque es reincidente. Aun así, se advierte que si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.\n\n**Qué puedes hacer:** sigue la votación en senado.cl. Reparar el daño y sancionar a la empresa no se excluyen: tienen que ir juntos."
+  "respuesta": "En el Senado se discute un proyecto que cambia las reglas de la Superintendencia del Medio Ambiente (boletín 16.553-12). En septiembre, la comisión de Medio Ambiente aprobó una indicación del Gobierno: aunque haya daño ambiental, la empresa podría cerrar su caso sin multa si cumple un «programa de cumplimiento». El proyecto original de 2024 decía lo contrario.\n\nSegún la prensa, hoy Anglo American no puede usar esa salida porque es reincidente. Aun así, se advierte que si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.\n\n**Qué puedes hacer:** sigue la votación en senado.cl."
  },
  {
   "variantes": [
@@ -582,6 +585,7 @@
   "tema": "que-se-esta-haciendo",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
+  "postura": "Los servicios del Estado actuaron: la Superintendencia del Medio Ambiente dictó medidas y formuló cargos. Lo que faltó fue una respuesta oportuna de todo el Gobierno.",
   "id": "20-respuesta-de-la-autoridad",
   "respuesta": "Estos son los hechos principales, según la prensa:\n\n- **25 de noviembre:** primer derrame.\n- **Diciembre:** la Superintendencia del Medio Ambiente (SMA) dictó dos grupos de medidas urgentes.\n- **17 de diciembre:** la SMA formuló cargos a la empresa.\n- **19 de diciembre:** el Gobierno decretó la alerta sanitaria, más de tres semanas después del primer derrame. Ese día también se ordenó paralizar la mina por 10 días.\n\nEl reporte oficial explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.\n\n**Qué puedes hacer:** puedes pedir esa información a los organismos públicos por la Ley de Transparencia."
  },
@@ -658,6 +662,7 @@
   "tema": "rio",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
+  "postura": "Debe pagar la empresa, no las familias ni el Estado.",
   "id": "23-reparar-el-rio",
   "respuesta": "Una parte sí. El Consejo de Defensa del Estado (CDE) demandó a Anglo American para que repare y pague. Entre otras cosas, pide:\n\n- sacar de forma segura los sedimentos contaminados;\n- recuperar la calidad del agua, los suelos y los hábitats del río;\n- limpiar los sistemas de riego;\n- compensar lo que no se pueda recuperar.\n\nTendrá que resolverlo el Segundo Tribunal Ambiental. No encontramos una estimación pública de cuánto costará.\n\n**Qué puedes hacer:** sigue la causa en tribunalambiental.cl."
  },
@@ -687,6 +692,7 @@
   "verificado": "2026-12-23",
   "organismo": "indap",
   "consulta": "Soy agricultor/a en [comuna y sector] y riego desde el canal [nombre]. Solicito que me informen si puedo regar y con qué agua, cómo pido un análisis de agua y suelo, qué ayudas hay por la emergencia agrícola, sus requisitos y plazos, y cómo quedo registrado/a en la ficha FAS.",
+  "postura": "Los agricultores también son afectados. El costo de quedarse sin riego lo debe pagar la empresa.",
   "id": "24-agricultores",
   "respuesta": "No riegues ni laves productos con agua del río o de los canales afectados. Las 19 bocatomas están cerradas de forma preventiva (dato oficial del 23 de diciembre).\n\nSegún la prensa, el Gobierno decretó emergencia agrícola en toda la Región Metropolitana. Con eso, la Seremi de Agricultura puede identificar los predios afectados, constatar daños y coordinar apoyos.\n\n**Qué puedes hacer:**\n\n- registra tus fechas de riego y cosecha;\n- informa tu situación a la Seremi de Agricultura, +56 9 5011 5254, para la ficha FAS;\n- verifica la calidad del agua antes de regar."
  },
@@ -772,5 +778,39 @@
   "consulta": "Solicito los documentos, análisis o informes sobre [tema] en [comuna o sector], desde el 25 de noviembre de 2026 hasta hoy. Pido que incluyan fecha, lugar, resultados y organismo responsable, en formato digital. Si no existen, solicito que me lo informen expresamente.",
   "id": "27-como-preguntar",
   "respuesta": "Cada servicio público tiene una oficina para recibir consultas, conocida como OIRS o SIAC. Es gratis.\n\n**A quién preguntarle:**\n\n- **Agua de la llave y cortes:** Superintendencia de Servicios Sanitarios (SISS), siss.gob.cl\n- **Salud, alimentos y norias:** Ministerio de Salud, oirs.minsal.cl\n- **Agua del río y canales:** Dirección General de Aguas (DGA), siac.mop.gob.cl\n- **Agricultores:** INDAP, indap.gob.cl/atencion-ciudadana\n- **Denuncias ambientales:** Superintendencia del Medio Ambiente (SMA), denuncia.sma.gob.cl\n\n**Para que te respondan bien:**\n\n- haz una pregunta concreta, con comuna, lugar y fechas;\n- pide el dato y el documento que lo respalda;\n- guarda el número de tu solicitud.\n\nSi lo que quieres es un documento o un resultado, usa la Ley de Transparencia: tienen hasta 20 días hábiles para responder, y en casos excepcionales 10 más."
+ },
+ {
+  "variantes": [
+   "¿qué diferencia hay entre el Estado y el Gobierno?",
+   "¿puedo confiar en los datos oficiales si soy de oposición?",
+   "¿el Gobierno respondió bien a la crisis?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Constitución Política de la República",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Diario y Radio Universidad de Chile, SMA desmiente versión de Anglo American",
+    "url": "https://radio.uchile.cl/2026/12/22/sma-desmiente-version-de-anglo-american-descargas-en-los-bronces-continuaron-pese-a-reporte-de-la-minera/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   },
+   {
+    "nombre": "Diario y Radio Universidad de Chile, CDE se querella y demanda daño ambiental",
+    "url": "https://radio.uchile.cl/2026/12/22/cde-se-querella-demanda-dano-ambiental-y-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Es lo mismo el Estado que el Gobierno?",
+  "tema": "que-se-esta-haciendo",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "postura": "Confiamos en el trabajo de los servicios públicos y sus equipos, y defendemos que tengan las herramientas para fiscalizar. Al Gobierno le exigimos que responda por la conducción: la alerta sanitaria llegó más de tres semanas después del primer derrame.",
+  "id": "28-estado-y-gobierno",
+  "respuesta": "No. El **Estado** es permanente: reúne a los servicios públicos, los tribunales, el Congreso y las municipalidades, entre otros. El **Gobierno** es la autoridad elegida por un período: el Presidente y sus ministros, que conducen la administración y deciden las prioridades.\n\nEn esta crisis, por ejemplo:\n\n- **Servicios y órganos del Estado:** la Superintendencia del Medio Ambiente (SMA) fiscaliza y formuló cargos, y el Consejo de Defensa del Estado (CDE) demandó a la empresa.\n- **Gobierno:** decide cosas como cuándo decretar la alerta sanitaria o qué cambios proponer a la ley.\n\nLos datos oficiales los producen equipos técnicos de los servicios. Se pueden usar y, a la vez, exigirle respuestas al Gobierno.\n\n**Qué puedes hacer:** al contar lo que pasa, nombra al organismo que entregó el dato y a la autoridad que tomó la decisión."
  }
 ]

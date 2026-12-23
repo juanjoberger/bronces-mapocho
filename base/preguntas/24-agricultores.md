@@ -9,6 +9,7 @@ estado: sin-verificar
 verificado: 2026-12-23
 organismo: indap
 consulta: Soy agricultor/a en [comuna y sector] y riego desde el canal [nombre]. Solicito que me informen si puedo regar y con qué agua, cómo pido un análisis de agua y suelo, qué ayudas hay por la emergencia agrícola, sus requisitos y plazos, y cómo quedo registrado/a en la ficha FAS.
+postura: Los agricultores también son afectados. El costo de quedarse sin riego lo debe pagar la empresa.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

@@ -95,7 +95,8 @@
   @media (max-height: 34rem), (max-width: 15rem) { html { scroll-padding-bottom: 1rem; } #formulario { position: static; } main { padding-bottom: 1rem; } }
   .bot .registro { background: #fff; border: 2px solid var(--marca); border-radius: .9rem; padding: 1rem; margin: .9rem 0 0; }
   .bot .consulta { background: #fff; border-left: 5px solid var(--celeste); border-radius: .5rem; padding: .9rem 1rem; margin-top: .9rem; }
-  .consulta h4 { font-size: 1.125rem; margin: 0 0 .4rem; }
+  .bot .postura { background: #fff; border-left: 5px solid var(--morado); border-radius: .5rem; padding: .9rem 1rem; margin-top: .9rem; }
+  .postura h4, .consulta h4 { font-size: 1.125rem; margin: 0 0 .4rem; }
   .consulta blockquote { margin: .5rem 0 0; padding: .7rem .8rem; background: var(--marca-claro); border-radius: .5rem; }
   .consulta .ayuda { font-size: 1rem; color: var(--suave); margin: .5rem 0 0; }
   .registro label { display: block; font-weight: 700; margin-top: .8rem; }
@@ -144,6 +145,7 @@
     <ul>
       <li><strong>«Dato oficial»:</strong> todas sus fuentes son de un organismo público.</li>
       <li><strong>«Incluye datos de prensa, por confirmar»:</strong> al menos una parte viene de medios y no la hemos confirmado en una fuente oficial.</li>
+      <li><strong>«Nuestra postura»:</strong> es la opinión política del Frente. Va siempre separada de los datos.</li>
       <li><strong>No hacemos análisis propios</strong> ni certificamos la calidad del agua o de los alimentos.</li>
       <li><strong>Se actualiza a mano.</strong> Mira la fecha de cada respuesta: puede haber datos más nuevos en el <a href="https://www.gob.cl/reportemapocho/">reporte oficial</a>.</li>
       <li><strong>La búsqueda puede equivocarse</strong> de respuesta. No usa inteligencia artificial: compara tus palabras con respuestas ya escritas.</li>
@@ -435,6 +437,11 @@ function responder(ficha, esSalud, texto) {
     oficial ? "Dato oficial" : "Incluye datos de prensa, por confirmar"));
   b.appendChild(el("h3", null, ficha.pregunta));
   bloques(b, ficha.respuesta);
+  if (ficha.postura) {
+    const po = el("div", "postura");
+    po.append(el("h4", null, "Nuestra postura"), el("p", null, ficha.postura));
+    b.appendChild(po);
+  }
   consultaOficial(b, ficha);
 
   const f = el("p", "fuentes");

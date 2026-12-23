@@ -11,6 +11,7 @@ estado: verificado
 verificado: 2026-12-23
 organismo: minsal
 consulta: Solicito los resultados de los análisis de hortalizas y suelos tomados desde el 21 de diciembre de 2026 por la contingencia del río Mapocho: lugar, tipo de cultivo, metales medidos y límite usado. Si aún no están, pido la fecha en que se publicarán y la recomendación vigente para comprar y consumir.
+postura: Exigimos que se analicen los cultivos y que se publiquen los resultados.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/
