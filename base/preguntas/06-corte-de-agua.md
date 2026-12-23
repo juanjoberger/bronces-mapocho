@@ -8,6 +8,8 @@ variantes:
 tema: agua-potable
 estado: sin-verificar
 verificado: 2026-12-23
+organismo: siss
+consulta: Vivo en [tu comuna], sector [calle o barrio]. Solicito que me informen si hay riesgo de cortes o restricciones de agua en mi sector, con cuánta anticipación avisarán, por qué medio y dónde se entregará agua si ocurre.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/
@@ -23,7 +25,7 @@ fuentes:
     oficial: false
 ---
 
-Por ahora no. El 23 de diciembre el Gobierno informó suministro normal en las 3 comunas que siguen el caso. Según la prensa, Aguas Cordillera detuvo seis plantas que toman agua del Mapocho y abastecen a sectores de Las Condes, Lo Barnechea y Vitacura. El agua de reemplazo viene en un 60 % del río Maipo y en un 40 % de fuentes subterráneas.
+Por ahora no. El 23 de diciembre la Superintendencia de Servicios Sanitarios (SISS) informó suministro normal en las 3 comunas que siguen el caso. Según la prensa, Aguas Cordillera detuvo seis plantas que toman agua del Mapocho y abastecen a sectores de Las Condes, Lo Barnechea y Vitacura. El agua de reemplazo viene en un 60 % del río Maipo y en un 40 % de fuentes subterráneas.
 
 El ministro de Minería advirtió que, si hay mucho calor este verano, se podría restringir el agua en alguna comuna, y que se avisaría antes.
 

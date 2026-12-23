@@ -44,6 +44,9 @@
   .oficiales .contenedor { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; padding: .6rem 1rem; font-size: 1rem; }
   .oficiales a { font-weight: 700; color: var(--enlace); }
 
+  .calidad { font-size: 1rem; background: var(--aviso-fondo); color: var(--tinta); border-left: 5px solid var(--aviso); border-radius: .5rem; padding: .7rem .9rem; margin: 0 0 1rem; }
+  footer h2 { margin-top: 0; color: var(--tinta); }
+  footer ul { padding-left: 1.2rem; } footer li { margin-bottom: .4rem; }
   main { padding: 1rem 1rem 9rem; }
   h2 { font-size: 1.25rem; margin: 1.25rem 0 .6rem; }
   .temas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: .6rem; }
@@ -91,6 +94,10 @@
 
   @media (max-height: 34rem), (max-width: 15rem) { html { scroll-padding-bottom: 1rem; } #formulario { position: static; } main { padding-bottom: 1rem; } }
   .bot .registro { background: #fff; border: 2px solid var(--marca); border-radius: .9rem; padding: 1rem; margin: .9rem 0 0; }
+  .bot .consulta { background: #fff; border-left: 5px solid var(--celeste); border-radius: .5rem; padding: .9rem 1rem; margin-top: .9rem; }
+  .consulta h4 { font-size: 1.125rem; margin: 0 0 .4rem; }
+  .consulta blockquote { margin: .5rem 0 0; padding: .7rem .8rem; background: var(--marca-claro); border-radius: .5rem; }
+  .consulta .ayuda { font-size: 1rem; color: var(--suave); margin: .5rem 0 0; }
   .registro label { display: block; font-weight: 700; margin-top: .8rem; }
   .registro textarea, .registro input { display: block; width: 100%; margin-top: .25rem; font: inherit; padding: .6rem .8rem;
     border: 2px solid var(--suave); border-radius: .8rem; color: var(--tinta); background: #fff; }
@@ -126,15 +133,24 @@
 </nav>
 
 <main class="contenedor" id="principal">
+  <p class="calidad"><strong>Antes de usar esta información:</strong> reunimos datos públicos, con su fuente y su fecha. No somos un organismo técnico y la situación puede cambiar. En agua, alimentos y salud, guíate por el organismo oficial. <a href="#calidad">Cómo cuidamos la información</a></p>
   <h2 id="t-temas" tabindex="-1">¿Qué quieres saber?</h2>
   <div class="temas" id="temas" role="group" aria-labelledby="t-temas"></div>
 
   <div id="conversacion" aria-live="polite"></div>
 
   <footer>
-    <p>Una iniciativa del Frente Ecosocial y de Nuevo Modelo de Desarrollo. Solo respondemos con datos que tienen fuente. Lo que todavía no confirma una fuente oficial lo marcamos como «por confirmar».</p>
-    <p>Esto no reemplaza la atención de salud: ante síntomas, llama a <a href="tel:6003607777">Salud Responde, 600 360 7777</a>.</p>
-    <p>Datos y código abiertos en <a href="https://github.com/juanjoberger/bronces-mapocho">GitHub</a>. Información al <span id="fecha"></span>.</p>
+    <h2 id="calidad" tabindex="-1">Sobre la calidad de la información</h2>
+    <ul>
+      <li><strong>«Dato oficial»:</strong> todas sus fuentes son de un organismo público.</li>
+      <li><strong>«Incluye datos de prensa, por confirmar»:</strong> al menos una parte viene de medios y no la hemos confirmado en una fuente oficial.</li>
+      <li><strong>No hacemos análisis propios</strong> ni certificamos la calidad del agua o de los alimentos.</li>
+      <li><strong>Se actualiza a mano.</strong> Mira la fecha de cada respuesta: puede haber datos más nuevos en el <a href="https://www.gob.cl/reportemapocho/">reporte oficial</a>.</li>
+      <li><strong>La búsqueda puede equivocarse</strong> de respuesta. No usa inteligencia artificial: compara tus palabras con respuestas ya escritas.</li>
+      <li><strong>No reemplaza la atención de salud.</strong> Ante síntomas, llama a <a href="tel:6003607777">Salud Responde, 600 360 7777</a>.</li>
+    </ul>
+    <p>Si encuentras un error, avísanos con el botón «No era lo que buscaba» que aparece en cada respuesta.</p>
+    <p>Una iniciativa del Frente Ecosocial y de Nuevo Modelo de Desarrollo. Datos y código abiertos en <a href="https://github.com/juanjoberger/bronces-mapocho">GitHub</a>. Última revisión: <span id="fecha"></span>.</p>
   </footer>
 </main>
 
@@ -159,6 +175,14 @@
 const URL_SITIO = "https://juanjoberger.github.io/bronces-mapocho/";
 // Dirección del conector (bot/registro.gs). Mientras esté vacía, el formulario no aparece.
 const URL_REGISTRO = "https://script.google.com/macros/s/AKfycbyOk0mJ2w1FxaE7JzLU5wngbv2k0dH2dX3FdvwnB1KvwdkHG0dh70xnyGKcwxI2Fy6P/exec";
+// Dónde se manda la consulta de cada ficha (campos «organismo» y «consulta»).
+const ORGANISMOS = {
+  siss: { nombre: "Superintendencia de Servicios Sanitarios (SISS)", url: "https://www.siss.gob.cl/" },
+  minsal: { nombre: "Ministerio de Salud", url: "https://oirs.minsal.cl/" },
+  dga: { nombre: "Dirección General de Aguas (DGA)", url: "https://www.chileatiende.gob.cl/fichas/65461-consultas-reclamos-felicitaciones-o-sugerencias-a-la-direccion-general-de-aguas-dga" },
+  indap: { nombre: "INDAP", url: "https://www.indap.gob.cl/atencion-ciudadana" },
+  transparencia: { nombre: "Portal de Transparencia", url: "https://www.portaltransparencia.cl/" },
+};
 const TEMAS = [
   { icono: "💧", nombre: "El agua de mi casa", temas: ["agua-potable"] },
   { icono: "🩺", nombre: "Salud, río y canales", temas: ["salud"] },
@@ -166,6 +190,7 @@ const TEMAS = [
   { icono: "🏞️", nombre: "El daño al río", temas: ["rio"] },
   { icono: "🏛️", nombre: "Qué puede hacer el municipio", temas: ["municipio"] },
   { icono: "⚖️", nombre: "Responsables y soluciones", temas: ["que-se-esta-haciendo", "responsabilidades", "vias-de-solucion"] },
+  { icono: "✉️", nombre: "Preguntarle a un organismo público", temas: ["consultas"] },
   { icono: "📰", nombre: "Qué pasó y dónde informarme", temas: ["contexto"] },
 ];
 const SALUD = /sintom|intoxic|dolor|duel|vomit|diarre|mareo|enferm|embaraz|guagua|bebe|hospital|urgenc|picaz|ronch|alergi/;
@@ -190,6 +215,7 @@ const SINONIMOS = [
   ["noria", "norias", "pozo", "pozos", "vertiente", "vertientes", "puntera", "aljibe"],
   ["peces", "pez", "fauna", "animales", "aves", "patos", "cisnes", "coipos"],
   ["municipio", "municipalidad", "municipal", "muni", "alcalde", "alcaldesa"],
+  ["oirs", "siac", "oficio", "solicitud", "transparencia", "organismo"],
   ["concejal", "concejales", "concejala", "concejalas", "concejo"],
   ["sedimentos", "sedimento", "fondo", "barro", "decadas", "anos", "suelo", "suelos"],
   ["reparar", "recuperar", "recuperara", "limpiar", "restaurar", "costara", "costar"],
@@ -315,6 +341,27 @@ function avisoSalud(destino) {
   destino.appendChild(s);
 }
 
+// Consulta ya redactada para que la persona la copie y la mande al organismo a cargo.
+function consultaOficial(destino, ficha) {
+  const o = ORGANISMOS[ficha.organismo];
+  if (!o || !ficha.consulta) return;
+  const caja = el("div", "consulta");
+  const titulo = el("h4", null, "Pide la respuesta oficial");
+  caja.append(titulo, el("p", null, "Copia esta consulta, completa lo que va entre [corchetes] y mándala. Organismo: " + o.nombre + "."));
+  const texto = el("blockquote", null, ficha.consulta);
+  const acc = el("div", "acciones");
+  const copiar = el("button", "boton lleno", "Copiar consulta"); copiar.type = "button";
+  const ir = el("a", "boton vacio", "Ir a " + o.nombre); ir.href = o.url;
+  const aviso = el("p", "ayuda"); aviso.setAttribute("role", "status");
+  copiar.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(ficha.consulta); aviso.textContent = "Consulta copiada. Ahora pégala en el sitio del organismo."; }
+    catch (e) { getSelection().selectAllChildren(texto); aviso.textContent = "No se pudo copiar sola. Dejamos el texto seleccionado para que lo copies."; }
+  });
+  acc.append(copiar, ir);
+  caja.append(texto, acc, aviso);
+  destino.appendChild(caja);
+}
+
 // Botón que abre, en la misma burbuja, el formulario para registrar una pregunta sin respuesta.
 let nRegistro = 0;
 function ofrecerRegistro(destino, acciones, texto, motivo, clase) {
@@ -388,6 +435,7 @@ function responder(ficha, esSalud, texto) {
     oficial ? "Dato oficial" : "Incluye datos de prensa, por confirmar"));
   b.appendChild(el("h3", null, ficha.pregunta));
   bloques(b, ficha.respuesta);
+  consultaOficial(b, ficha);
 
   const f = el("p", "fuentes");
   f.appendChild(document.createTextNode("Fuente: "));
@@ -397,6 +445,7 @@ function responder(ficha, esSalud, texto) {
     if (/^https:\/\//.test(fu.url)) a.href = fu.url;
     f.appendChild(a);
   });
+  f.appendChild(document.createTextNode(". Revisado el " + fechaCL(ficha.verificado) + "."));
   b.appendChild(f);
 
   const acc = el("div", "acciones");
@@ -405,7 +454,7 @@ function responder(ficha, esSalud, texto) {
   acc.appendChild(ofi);
   const wa = el("a", "boton vacio", "Compartir por WhatsApp");
   const primera = ficha.respuesta.split("\n")[0].replace(/\*\*/g, "");
-  wa.href = "https://wa.me/?text=" + encodeURIComponent(ficha.pregunta + "\n" + primera + "\n\nMás aquí: " + URL_SITIO + "#" + ficha.id);
+  wa.href = "https://wa.me/?text=" + encodeURIComponent(ficha.pregunta + "\n" + primera + "\n\nInformación revisada el " + fechaCL(ficha.verificado) + (ficha.estado === "verificado" ? ", con fuente oficial" : ", incluye prensa por confirmar") + ". Puede cambiar.\nRespuesta completa y fuentes: " + URL_SITIO + "#" + ficha.id);
   acc.appendChild(wa);
   const volver = el("button", "boton vacio", "Volver a los temas"); volver.type = "button";
   volver.addEventListener("click", reiniciar);
@@ -437,10 +486,16 @@ function preguntar(texto, ficha) {
     const acc = el("div", "acciones"); b.appendChild(acc);
     ofrecerRegistro(b, acc, texto, "no-sirvio", "vacio");
   } else {
-    b.appendChild(el("p", null, "Todavía no tengo esa respuesta. Puedes elegir un tema de arriba, preguntarlo con otras palabras o revisar las cifras oficiales."));
+    b.appendChild(el("p", null, "No tengo esa información verificada. Puedes preguntarlo con otras palabras o pedirla al organismo público a cargo: te ayudamos a redactar la consulta."));
     const acc = el("div", "acciones");
     const ofi = el("a", "boton lleno", "Ver cifras oficiales de hoy"); ofi.href = "https://www.gob.cl/reportemapocho/";
-    ofrecerRegistro(b, acc, texto, "sin-respuesta", "lleno");
+    const guia = base.find(f => f.tema === "consultas");
+    if (guia) {
+      const pedir = el("button", "boton lleno", "Preguntarle a un organismo público"); pedir.type = "button";
+      pedir.addEventListener("click", () => preguntar(guia.pregunta, guia));
+      acc.appendChild(pedir);
+    }
+    ofrecerRegistro(b, acc, texto, "sin-respuesta", "vacio");
     acc.appendChild(ofi); b.appendChild(acc);
   }
   mostrar(b);

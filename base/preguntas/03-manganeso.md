@@ -6,6 +6,8 @@ variantes:
 tema: salud
 estado: verificado
 verificado: 2026-12-23
+organismo: dga
+consulta: Solicito los resultados de los análisis del río Mapocho en [comuna o sector] desde el 25 de noviembre de 2026: fecha, punto de muestreo, manganeso, cobre, hierro y arsénico, y el límite con que se compara cada uno. Pido también que me indiquen cada cuánto se mide.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

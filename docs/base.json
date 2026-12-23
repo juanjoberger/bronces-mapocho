@@ -19,8 +19,10 @@
   "tema": "agua-potable",
   "estado": "verificado",
   "verificado": "2026-12-23",
+  "organismo": "siss",
+  "consulta": "Vivo en [tu comuna], sector [calle o barrio]. Solicito los resultados de los análisis de agua potable de mi sector desde el 25 de noviembre de 2026: fecha, punto de muestreo, manganeso, cobre, hierro y arsénico, y el límite de la norma NCh409/1 para cada uno. Pido también que me indiquen dónde se publican.",
   "id": "01-agua-de-la-llave",
-  "respuesta": "Sí. Al 23 de diciembre, el Gobierno informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nLa contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.\n\nEl 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.\n\nNo es necesario juntar agua ni comprar agua embotellada, según el Gobierno.\n\n**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
+  "respuesta": "Sí. Al 23 de diciembre, el Ministerio de Salud informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nLa contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.\n\nEl 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.\n\nNo es necesario juntar agua ni comprar agua embotellada, según el reporte oficial.\n\n**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
@@ -68,6 +70,8 @@
   "tema": "salud",
   "estado": "verificado",
   "verificado": "2026-12-23",
+  "organismo": "dga",
+  "consulta": "Solicito los resultados de los análisis del río Mapocho en [comuna o sector] desde el 25 de noviembre de 2026: fecha, punto de muestreo, manganeso, cobre, hierro y arsénico, y el límite con que se compara cada uno. Pido también que me indiquen cada cuánto se mide.",
   "id": "03-manganeso",
   "respuesta": "El manganeso es un metal que está en la naturaleza, pero en exceso hace daño. El 23 de diciembre a las 9 de la mañana, el río tenía 0,90 miligramos por litro en la bocatoma San Enrique. Va bajando, pero todavía está sobre el límite de 0,6.\n\nEsa medición es del agua del río, no del agua de la llave, que sí cumple la norma.\n\n**Qué puedes hacer:** no uses agua del río ni de los canales para beber, cocinar ni bañarte. Ante cualquier síntoma, llama a Salud Responde, 600 360 7777."
  },
@@ -88,8 +92,10 @@
   "tema": "salud",
   "estado": "verificado",
   "verificado": "2026-12-23",
+  "organismo": "minsal",
+  "consulta": "Vivo cerca de [río o canal, y comuna]. Solicito que me informen si hay riesgo por contacto con esa agua, qué análisis lo respaldan, con su fecha y lugar, y hasta cuándo rige la recomendación de no acercarse.",
   "id": "04-banarse-rio-canales",
-  "respuesta": "No. La recomendación oficial es no bañarse en ríos ni canales y no usar esa agua para cocinar. El Gobierno aclara que siempre se recomienda así, haya derrame o no, y ahora con más razón.\n\n**Qué puedes hacer:** usa solo agua de la llave. Si alguien tuvo contacto con el agua y se siente mal, llama a Salud Responde, 600 360 7777."
+  "respuesta": "No. La recomendación oficial es no bañarse en ríos ni canales y no usar esa agua para cocinar. El reporte oficial aclara que siempre se recomienda así, haya derrame o no, y ahora con más razón.\n\n**Qué puedes hacer:** usa solo agua de la llave. Si alguien tuvo contacto con el agua y se siente mal, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
@@ -105,32 +111,16 @@
     "url": "https://www.gob.cl/reportemapocho/",
     "fecha": "2026-12-23",
     "oficial": true
-   },
-   {
-    "nombre": "Emol, contaminación del Mapocho y riego",
-    "url": "https://www.emol.com/noticias/Nacional/2026/12/16/1220115/manganeso-detectado-mapocho-efectos-salud.html",
-    "fecha": "2026-12-16",
-    "oficial": false
-   },
-   {
-    "nombre": "TVN, qué dicen el Minsal y la Seremi sobre frutas y verduras",
-    "url": "https://www.tvn.cl/noticias/se-pueden-comer-frutas-y-verduras-tras-la-contaminacion-del-mapocho",
-    "fecha": "2026-12-21",
-    "oficial": false
-   },
-   {
-    "nombre": "Adprensa, INTA y Seremi de Salud evalúan hortalizas y suelo",
-    "url": "https://adprensa.cl/inta-de-la-u-de-chile-y-seremi-de-salud-inician-evaluacion-de-hortalizas-y-suelo-ante-contaminacion-del-rio-mapocho-con-residuos-mineros/",
-    "fecha": "2026-12-21",
-    "oficial": false
    }
   ],
   "pregunta": "¿Puedo comer frutas y verduras?",
   "tema": "riego-y-alimentos",
-  "estado": "sin-verificar",
+  "estado": "verificado",
   "verificado": "2026-12-23",
+  "organismo": "minsal",
+  "consulta": "Solicito los resultados de los análisis de hortalizas y suelos tomados desde el 21 de diciembre de 2026 por la contingencia del río Mapocho: lugar, tipo de cultivo, metales medidos y límite usado. Si aún no están, pido la fecha en que se publicarán y la recomendación vigente para comprar y consumir.",
   "id": "05-riego-y-alimentos",
-  "respuesta": "Según el Gobierno, sí: las que hoy se venden en ferias, mercados y supermercados son seguras. Explica que las 19 bocatomas de riego se cerraron antes de que llegara la descarga del 19 de diciembre, así que los cultivos no se regaron con esa agua.\n\nPara confirmarlo, el INTA de la Universidad de Chile y la Seremi de Salud toman muestras de hortalizas y suelo desde el 21 de diciembre. Analizan también si las plantas absorbieron metales. Todavía no encontramos resultados publicados.\n\n**Qué puedes hacer:** lava las frutas y verduras con agua de la llave, nunca con agua del río o de canales. Si tienes dudas, llama a Salud Responde, 600 360 7777."
+  "respuesta": "El reporte oficial informa que las hortalizas que hoy se venden son seguras. Explica que las bocatomas de riego se cerraron antes de que llegara la descarga del 19 de diciembre, así que los cultivos no se regaron con esa agua.\n\nNo tenemos resultados publicados de los análisis de los cultivos. Por eso conviene pedirlos.\n\n**Qué puedes hacer:** no laves alimentos con agua del río o de canales. Si tienes dudas, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
@@ -163,8 +153,10 @@
   "tema": "agua-potable",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
+  "organismo": "siss",
+  "consulta": "Vivo en [tu comuna], sector [calle o barrio]. Solicito que me informen si hay riesgo de cortes o restricciones de agua en mi sector, con cuánta anticipación avisarán, por qué medio y dónde se entregará agua si ocurre.",
   "id": "06-corte-de-agua",
-  "respuesta": "Por ahora no. El 23 de diciembre el Gobierno informó suministro normal en las 3 comunas que siguen el caso. Según la prensa, Aguas Cordillera detuvo seis plantas que toman agua del Mapocho y abastecen a sectores de Las Condes, Lo Barnechea y Vitacura. El agua de reemplazo viene en un 60 % del río Maipo y en un 40 % de fuentes subterráneas.\n\nEl ministro de Minería advirtió que, si hay mucho calor este verano, se podría restringir el agua en alguna comuna, y que se avisaría antes.\n\n**Qué puedes hacer:** si te falta agua, llama a tu empresa sanitaria y revisa el reporte del día en gob.cl/reportemapocho."
+  "respuesta": "Por ahora no. El 23 de diciembre la Superintendencia de Servicios Sanitarios (SISS) informó suministro normal en las 3 comunas que siguen el caso. Según la prensa, Aguas Cordillera detuvo seis plantas que toman agua del Mapocho y abastecen a sectores de Las Condes, Lo Barnechea y Vitacura. El agua de reemplazo viene en un 60 % del río Maipo y en un 40 % de fuentes subterráneas.\n\nEl ministro de Minería advirtió que, si hay mucho calor este verano, se podría restringir el agua en alguna comuna, y que se avisaría antes.\n\n**Qué puedes hacer:** si te falta agua, llama a tu empresa sanitaria y revisa el reporte del día en gob.cl/reportemapocho."
  },
  {
   "variantes": [
@@ -343,7 +335,7 @@
   "estado": "verificado",
   "verificado": "2026-12-23",
   "id": "11-donde-informarme",
-  "respuesta": "- **Reporte diario del Gobierno:** gob.cl/reportemapocho\n- **Mediciones del río (DGA):** sniaqa.mop.gob.cl/informes-laboratorio-ambiental\n- **Calidad del agua potable (Minsal):** minsal.cl/informedecalidaddelaguapotable\n- **Salud Responde:** 600 360 7777\n- **Agricultores (Seremi de Agricultura):** +56 9 5011 5254"
+  "respuesta": "- **Reporte oficial diario:** gob.cl/reportemapocho\n- **Mediciones del río (DGA):** sniaqa.mop.gob.cl/informes-laboratorio-ambiental\n- **Calidad del agua potable (Minsal):** minsal.cl/informedecalidaddelaguapotable\n- **Salud Responde:** 600 360 7777\n- **Agricultores (Seremi de Agricultura):** +56 9 5011 5254"
  },
  {
   "variantes": [
@@ -383,20 +375,16 @@
     "url": "https://www.gob.cl/reportemapocho/",
     "fecha": "2026-12-23",
     "oficial": true
-   },
-   {
-    "nombre": "T13, advierten que hervir el agua no elimina el manganeso",
-    "url": "https://www.t13.cl/noticia/nacional/manganeso-rio-mapocho-advierten-hervir-agua-no-hace-potable-16-12-2026",
-    "fecha": "2026-12-16",
-    "oficial": false
    }
   ],
   "pregunta": "¿Qué agua uso para la mamadera o si estoy embarazada?",
   "tema": "agua-potable",
-  "estado": "sin-verificar",
+  "estado": "verificado",
   "verificado": "2026-12-23",
+  "organismo": "minsal",
+  "consulta": "Solicito la recomendación vigente sobre el uso de agua de la llave en [tu comuna] para preparar mamaderas y para el consumo de embarazadas y lactantes. Pido la fecha de los análisis que la respaldan y qué se debe hacer si la situación cambia.",
   "id": "13-mamaderas-y-embarazo",
-  "respuesta": "El Gobierno dice que el agua de la llave es segura y recomendada para todas las personas, también para embarazadas, y que no hace falta comprar agua embotellada.\n\nSegún la prensa, especialistas de la Clínica Alemana aconsejan, por precaución, usar agua embotellada para las mamaderas y para embarazadas si hay dudas sobre el suministro. Es un consejo preventivo: no significa que el agua de la llave esté contaminada.\n\n**Qué puedes hacer:** nunca prepares mamaderas con agua del río o de canales. Si tienes dudas, consulta en tu Cesfam o llama a Salud Responde, 600 360 7777."
+  "respuesta": "El reporte oficial informa que el agua de la llave es segura y recomendada para todas las personas, también para embarazadas, y que no hace falta comprar agua embotellada. Pide no preparar mamaderas con agua del río ni de canales.\n\n**Qué puedes hacer:** para el caso de tu familia, consulta en tu Cesfam o con tu equipo de salud, o llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
@@ -409,20 +397,16 @@
     "url": "https://www.gob.cl/reportemapocho/",
     "fecha": "2026-12-23",
     "oficial": true
-   },
-   {
-    "nombre": "T13, advierten que hervir el agua no elimina el manganeso",
-    "url": "https://www.t13.cl/noticia/nacional/manganeso-rio-mapocho-advierten-hervir-agua-no-hace-potable-16-12-2026",
-    "fecha": "2026-12-16",
-    "oficial": false
    }
   ],
   "pregunta": "¿Sirve hervir o filtrar el agua?",
   "tema": "agua-potable",
-  "estado": "sin-verificar",
+  "estado": "verificado",
   "verificado": "2026-12-23",
+  "organismo": "minsal",
+  "consulta": "Solicito que me informen si hervir el agua o usar filtros domésticos sirve para eliminar manganeso y otros metales, qué recomiendan en [tu comuna] y qué documento técnico respalda la respuesta.",
   "id": "14-hervir-o-filtrar",
-  "respuesta": "Para los metales, no. Según especialistas citados por la prensa, hervir mata bacterias, pero el manganeso sigue en el agua. Los filtros domésticos simples tampoco son una solución.\n\nCon el agua de la llave no hace falta: según el Gobierno, cumple la norma y no tiene metales del derrame.\n\n**Qué puedes hacer:** no uses agua del río ni de canales, aunque la hiervas o la filtres. Si tienes dudas, llama a Salud Responde, 600 360 7777."
+  "respuesta": "No tenemos una respuesta oficial sobre si hervir o filtrar elimina los metales, así que no podemos confirmarlo.\n\nLo que sí informa el reporte oficial es que el agua de la llave cumple la norma chilena, y que no se debe usar agua del río ni de canales para beber, cocinar, preparar mamaderas o lavar alimentos.\n\n**Qué puedes hacer:** no uses agua del río o de canales, tampoco hervida o filtrada. Si tienes dudas, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
@@ -448,8 +432,10 @@
   "tema": "agua-potable",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
+  "organismo": "minsal",
+  "consulta": "Uso agua de [noria, pozo o vertiente] en [comuna y sector], a unos [distancia] del río o canal. Solicito que me informen si debo dejar de usarla, quién puede analizarla y cómo pido el análisis, y dónde puedo recibir agua potable mientras tanto.",
   "id": "15-norias-y-pozos",
-  "respuesta": "Los análisis oficiales que dicen que el agua es segura son del agua potable de la red. No permiten saber cómo está el agua de una noria, un pozo o una vertiente en particular.\n\nSegún la prensa, la alerta sanitaria del 19 de diciembre facilita que los municipios contraten con urgencia camiones aljibe para sectores que dependen de norias, como la zona de la ruta G-21, en Lo Barnechea.\n\n**Qué puedes hacer:** pide a tu municipio que analice tu agua y pregunta por la entrega de agua potable. Si tienes síntomas, llama a Salud Responde, 600 360 7777."
+  "respuesta": "No tenemos información para decir si el agua de tu noria, pozo o vertiente está en buen estado. Los análisis que publica el Ministerio de Salud son del agua potable de la red.\n\nSegún la prensa, la alerta sanitaria facilita que los municipios contraten camiones aljibe para sectores que dependen de norias.\n\n**Qué puedes hacer:** pide a tu municipio agua potable y un análisis, y manda también la consulta de abajo. Si tienes síntomas, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
@@ -463,20 +449,16 @@
     "url": "https://www.gob.cl/reportemapocho/",
     "fecha": "2026-12-23",
     "oficial": true
-   },
-   {
-    "nombre": "T13, advierten que hervir el agua no elimina el manganeso",
-    "url": "https://www.t13.cl/noticia/nacional/manganeso-rio-mapocho-advierten-hervir-agua-no-hace-potable-16-12-2026",
-    "fecha": "2026-12-16",
-    "oficial": false
    }
   ],
   "pregunta": "¿Qué le puede hacer a la salud el agua del río?",
   "tema": "salud",
-  "estado": "sin-verificar",
+  "estado": "verificado",
   "verificado": "2026-12-23",
+  "organismo": "minsal",
+  "consulta": "Solicito información sobre los efectos en la salud de la exposición al agua del río Mapocho desde el 25 de noviembre de 2026: qué metales se evaluaron, qué grupos tienen más riesgo, qué síntomas vigilar y dónde atenderse en [tu comuna].",
   "id": "16-agua-del-rio-y-salud",
-  "respuesta": "El manganeso en exceso puede afectar el sistema nervioso. Según una neuróloga infantil de la Clínica Alemana, citada por la prensa, los más sensibles son los fetos y los lactantes. También aclara que no está del todo establecido qué nivel ni cuánto tiempo de exposición se necesitan para que aparezcan efectos.\n\nEl Gobierno busca casos en los servicios de salud y, al 23 de diciembre, no se han reportado.\n\n**Qué puedes hacer:** no bebas, no cocines ni te bañes con agua del río o de los canales. Si tuviste contacto y te sientes mal, llama a Salud Responde, 600 360 7777."
+  "respuesta": "No podemos responder sobre efectos en la salud: eso le corresponde a la autoridad sanitaria y a los equipos de salud.\n\nLas autoridades de salud recomiendan no bañarse ni usar agua del río San Francisco, del Mapocho o de sus canales. También buscan casos en los servicios de salud y, al 23 de diciembre, no se han reportado.\n\n**Qué puedes hacer:** si tuviste contacto con el agua y te sientes mal, llama a Salud Responde, 600 360 7777, o acude a tu centro de salud."
  },
  {
   "variantes": [
@@ -601,7 +583,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "20-respuesta-de-la-autoridad",
-  "respuesta": "Estos son los hechos principales, según la prensa:\n\n- **25 de noviembre:** primer derrame.\n- **Diciembre:** la Superintendencia del Medio Ambiente (SMA) dictó dos grupos de medidas urgentes.\n- **17 de diciembre:** la SMA formuló cargos a la empresa.\n- **19 de diciembre:** el Gobierno decretó la alerta sanitaria, más de tres semanas después del primer derrame. Ese día también se ordenó paralizar la mina por 10 días.\n\nEl Gobierno explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.\n\n**Qué puedes hacer:** puedes pedir esa información a los organismos públicos por la Ley de Transparencia."
+  "respuesta": "Estos son los hechos principales, según la prensa:\n\n- **25 de noviembre:** primer derrame.\n- **Diciembre:** la Superintendencia del Medio Ambiente (SMA) dictó dos grupos de medidas urgentes.\n- **17 de diciembre:** la SMA formuló cargos a la empresa.\n- **19 de diciembre:** el Gobierno decretó la alerta sanitaria, más de tres semanas después del primer derrame. Ese día también se ordenó paralizar la mina por 10 días.\n\nEl reporte oficial explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.\n\n**Qué puedes hacer:** puedes pedir esa información a los organismos públicos por la Ley de Transparencia."
  },
  {
   "variantes": [
@@ -703,6 +685,8 @@
   "tema": "riego-y-alimentos",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
+  "organismo": "indap",
+  "consulta": "Soy agricultor/a en [comuna y sector] y riego desde el canal [nombre]. Solicito que me informen si puedo regar y con qué agua, cómo pido un análisis de agua y suelo, qué ayudas hay por la emergencia agrícola, sus requisitos y plazos, y cómo quedo registrado/a en la ficha FAS.",
   "id": "24-agricultores",
   "respuesta": "No riegues ni laves productos con agua del río o de los canales afectados. Las 19 bocatomas están cerradas de forma preventiva (dato oficial del 23 de diciembre).\n\nSegún la prensa, el Gobierno decretó emergencia agrícola en toda la Región Metropolitana. Con eso, la Seremi de Agricultura puede identificar los predios afectados, constatar daños y coordinar apoyos.\n\n**Qué puedes hacer:**\n\n- registra tus fechas de riego y cosecha;\n- informa tu situación a la Seremi de Agricultura, +56 9 5011 5254, para la ficha FAS;\n- verifica la calidad del agua antes de regar."
  },
@@ -758,5 +742,35 @@
   "verificado": "2026-12-23",
   "id": "26-concejales",
   "respuesta": "La Ley 18.695, en su artículo 79, da estas herramientas:\n\n- **Pedir información:** cualquier concejal o concejala puede hacerlo, por escrito al concejo. El alcalde o la alcaldesa debe responder en un máximo de 15 días.\n- **Proponer medidas:** el concejo puede recomendar al alcalde medidas concretas para la comuna.\n- **Citar a directores municipales:** se necesita el acuerdo de al menos un tercio del concejo.\n\n**Qué puedes hacer:** pregunta por escrito qué análisis de agua ha hecho el municipio, quiénes dependen de norias y qué plan hay si se corta el agua."
+ },
+ {
+  "variantes": [
+   "¿qué es una OIRS?",
+   "¿a quién le mando una consulta?",
+   "¿cómo pido información al Estado?",
+   "¿cómo hago una solicitud de transparencia?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "ChileAtiende, solicitar información pública por Ley de Transparencia",
+    "url": "https://www.chileatiende.gob.cl/fichas/138417-solicitar-informacion-publica-a-la-subsecretaria-general-de-gobierno-ley-de-transparencia",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "ChileAtiende, consultas a la Dirección General de Aguas",
+    "url": "https://www.chileatiende.gob.cl/fichas/65461-consultas-reclamos-felicitaciones-o-sugerencias-a-la-direccion-general-de-aguas-dga",
+    "fecha": "2026-12-23",
+    "oficial": true
+   }
+  ],
+  "pregunta": "¿Cómo le pregunto a un organismo público?",
+  "tema": "consultas",
+  "estado": "verificado",
+  "verificado": "2026-12-23",
+  "organismo": "transparencia",
+  "consulta": "Solicito los documentos, análisis o informes sobre [tema] en [comuna o sector], desde el 25 de noviembre de 2026 hasta hoy. Pido que incluyan fecha, lugar, resultados y organismo responsable, en formato digital. Si no existen, solicito que me lo informen expresamente.",
+  "id": "27-como-preguntar",
+  "respuesta": "Cada servicio público tiene una oficina para recibir consultas, conocida como OIRS o SIAC. Es gratis.\n\n**A quién preguntarle:**\n\n- **Agua de la llave y cortes:** Superintendencia de Servicios Sanitarios (SISS), siss.gob.cl\n- **Salud, alimentos y norias:** Ministerio de Salud, oirs.minsal.cl\n- **Agua del río y canales:** Dirección General de Aguas (DGA), siac.mop.gob.cl\n- **Agricultores:** INDAP, indap.gob.cl/atencion-ciudadana\n- **Denuncias ambientales:** Superintendencia del Medio Ambiente (SMA), denuncia.sma.gob.cl\n\n**Para que te respondan bien:**\n\n- haz una pregunta concreta, con comuna, lugar y fechas;\n- pide el dato y el documento que lo respalda;\n- guarda el número de tu solicitud.\n\nSi lo que quieres es un documento o un resultado, usa la Ley de Transparencia: tienen hasta 20 días hábiles para responder, y en casos excepcionales 10 más."
  }
 ]

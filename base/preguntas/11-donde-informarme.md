@@ -13,7 +13,7 @@ fuentes:
     oficial: true
 ---
 
-- **Reporte diario del Gobierno:** gob.cl/reportemapocho
+- **Reporte oficial diario:** gob.cl/reportemapocho
 - **Mediciones del río (DGA):** sniaqa.mop.gob.cl/informes-laboratorio-ambiental
 - **Calidad del agua potable (Minsal):** minsal.cl/informedecalidaddelaguapotable
 - **Salud Responde:** 600 360 7777

@@ -29,6 +29,6 @@ Estos son los hechos principales, según la prensa:
 - **17 de diciembre:** la SMA formuló cargos a la empresa.
 - **19 de diciembre:** el Gobierno decretó la alerta sanitaria, más de tres semanas después del primer derrame. Ese día también se ordenó paralizar la mina por 10 días.
 
-El Gobierno explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.
+El reporte oficial explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.
 
 **Qué puedes hacer:** puedes pedir esa información a los organismos públicos por la Ley de Transparencia.

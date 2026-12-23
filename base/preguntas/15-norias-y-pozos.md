@@ -7,6 +7,8 @@ variantes:
 tema: agua-potable
 estado: sin-verificar
 verificado: 2026-12-23
+organismo: minsal
+consulta: Uso agua de [noria, pozo o vertiente] en [comuna y sector], a unos [distancia] del río o canal. Solicito que me informen si debo dejar de usarla, quién puede analizarla y cómo pido el análisis, y dónde puedo recibir agua potable mientras tanto.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/
@@ -18,8 +20,8 @@ fuentes:
     oficial: false
 ---
 
-Los análisis oficiales que dicen que el agua es segura son del agua potable de la red. No permiten saber cómo está el agua de una noria, un pozo o una vertiente en particular.
+No tenemos información para decir si el agua de tu noria, pozo o vertiente está en buen estado. Los análisis que publica el Ministerio de Salud son del agua potable de la red.
 
-Según la prensa, la alerta sanitaria del 19 de diciembre facilita que los municipios contraten con urgencia camiones aljibe para sectores que dependen de norias, como la zona de la ruta G-21, en Lo Barnechea.
+Según la prensa, la alerta sanitaria facilita que los municipios contraten camiones aljibe para sectores que dependen de norias.
 
-**Qué puedes hacer:** pide a tu municipio que analice tu agua y pregunta por la entrega de agua potable. Si tienes síntomas, llama a Salud Responde, 600 360 7777.
+**Qué puedes hacer:** pide a tu municipio agua potable y un análisis, y manda también la consulta de abajo. Si tienes síntomas, llama a Salud Responde, 600 360 7777.

@@ -9,6 +9,8 @@ preguntas y alimentar bots de consulta.
 - Cada dato lleva su fuente, su fecha y su estado: **verificado** (confirmado en la fuente
   oficial) o **sin verificar** (solo en prensa).
 - Se responde con hechos, en lenguaje claro. Lo que no está en la base no se responde: se deriva.
+- En agua, alimentos y salud mostramos solo lo que informa el organismo oficial y entregamos la
+  consulta redactada para pedirle la respuesta (campos `organismo` y `consulta` de cada ficha).
 - Las preguntas de salud se derivan siempre a Salud Responde (600 360 7777).
 - Aquí no van datos personales ni conversaciones privadas.
 
