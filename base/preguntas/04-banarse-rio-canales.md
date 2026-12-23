@@ -1,7 +1,7 @@
 ---
 pregunta: ¿Puedo bañarme o usar el agua del río o de los canales?
 variantes:
-  - ¿puedo regar mi patio con agua del canal?
+  - ¿puedo usar agua del canal en mi patio o jardín?
   - ¿es peligroso tocar el agua del Mapocho?
 tema: salud
 estado: verificado

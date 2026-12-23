@@ -159,24 +159,27 @@ const normalizar = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f
 const VACIAS = new Set("el la los las un una unos unas de del al a y o que en es se me mi mis por para con como cual cuales cuanto cuanta hay esta estan este esto eso lo le les su sus si no ya tengo puedo hago va van ser fue mas muy quien pasa paso sabe saber dice wea weon hoy ahora algo alguien hace hacer haciendo".split(" "));
 // Grupos de palabras que significan lo mismo para la búsqueda. La primera es la que se guarda.
 const SINONIMOS = [
-  ["llave", "grifo", "canilla", "caneria", "potable", "casa"],
+  ["llave", "grifo", "canilla", "caneria", "canerias", "potable", "casa", "depa", "departamento", "hervida", "hervirla", "bidon", "bidones", "embotellada", "filtro", "filtrar", "ducharme", "ducha", "tina", "cocinar", "aguas", "andinas", "sanitaria", "cordillera"],
   ["tomar", "beber", "consumir", "hervir", "hierve", "tomarla"],
-  ["guagua", "bebe", "hijo", "hija", "hijos", "ninos", "nino"],
-  ["verdura", "verduras", "lechuga", "tomate", "tomates", "hortaliza", "fruta", "feria", "alimento", "alimentos", "comida", "cultivo", "cosecha", "comer"],
-  ["riego", "regar", "agricultor", "campo", "parcela", "regante", "canalista"],
-  ["banar", "banarme", "banarse", "piscina", "nadar", "pescar", "pesca", "jardin"],
-  ["corte", "cortar", "racionamiento", "faltar", "falta", "suministro"],
-  ["fiscaliza", "controla", "controlar", "supervisa", "superintendencia", "sma", "autoridad", "paralizar", "paralizaron", "paralizacion", "operando", "funcionando", "sigue"],
-  ["multa", "sancion", "castigo", "preso", "carcel", "imputado", "gerente", "ceo", "fiscalia", "querella", "cerrar", "clausura", "responsable", "culpable"],
-  ["culpa", "lluvia", "deshielo", "clima", "accidente", "evitar", "sabia", "mintio", "negligencia", "fenomeno"],
-  ["proyecto", "ley", "leyes", "congreso", "propone", "propuesta", "frente", "amplio", "fa", "diputado", "diputados", "solucion", "soluciones"],
-  ["reforma", "perdonar", "perdon", "cumplimiento", "kast", "impunidad", "beneficia", "librarse", "salvarse"],
-  ["informarme", "informacion", "datos", "confiable", "telefono", "numero", "llamo", "llamar", "cifras", "fuente", "fuentes"],
-  ["manganeso", "metal", "metales", "toxico"],
+  ["guagua", "bebe", "bebes", "hijo", "hija", "hijos", "cabros", "chicos", "abuelo", "abuela", "viejos", "embarazada", "mascota", "mascotas", "perro", "perros", "gato"],
+  ["verdura", "verduras", "lechuga", "tomate", "tomates", "hortaliza", "fruta", "feria", "alimento", "alimentos", "comida", "cultivo", "cosecha", "comer", "verduleria", "vega", "lechugas", "papas", "cebolla", "cebollas", "porotos", "choclo", "huerta", "huerto", "frutas", "lavarlas", "lavar"],
+  ["riego", "regar", "agricultor", "agricultores", "campo", "parcela", "chacra", "regante", "regantes", "acequia", "bocatoma", "bocatomas", "talagante", "penaflor", "melipilla", "pudahuel", "animales", "ganado", "noria"],
+  ["banar", "banarme", "banarse", "piscina", "nadar", "pescar", "pesca", "jardin", "pasto", "patio", "tocar", "toque", "mojarse", "mojarme", "chapotear", "orilla", "costanera"],
+  ["corte", "cortar", "cortaron", "cortan", "racionamiento", "faltar", "falta", "suministro", "barnechea", "condes", "vitacura", "arrayan", "juntar", "acopiar", "presion"],
+  ["fiscaliza", "controla", "controlar", "supervisa", "superintendencia", "sma", "autoridad", "paralizar", "paralizaron", "paralizacion", "operando", "funcionando", "sigue", "parada", "parar", "detenida", "gobierno", "ministro", "ministra", "estado", "seremi", "dga", "tribunal", "hacen"],
+  ["multa", "sancion", "castigo", "preso", "carcel", "imputado", "gerente", "ceo", "fiscalia", "querella", "cerrar", "clausura", "responsable", "culpable", "multazo", "cana", "juicio", "demanda", "demandar", "cde", "pillaron", "wanblad", "castigar"],
+  ["culpa", "lluvia", "deshielo", "clima", "accidente", "evitar", "sabia", "mintio", "mienten", "negligencia", "fenomeno", "nieve", "nevazon", "calor", "excusa", "falla", "electrica", "descuido", "cago", "cagazo", "cagada", "embarro", "ocultaron", "escondieron"],
+  ["proyecto", "ley", "leyes", "congreso", "propone", "propuesta", "frente", "amplio", "fa", "diputado", "diputados", "solucion", "soluciones", "senado", "camara", "boric", "comision", "investigadora", "repita", "vuelva", "prevenir", "cambiar"],
+  ["reforma", "perdonar", "perdon", "cumplimiento", "kast", "impunidad", "beneficia", "librarse", "salvarse", "zafar", "zafa", "safar", "gratis", "impune", "piola", "indicacion"],
+  ["informarme", "informacion", "datos", "confiable", "telefono", "numero", "llamo", "llamar", "cifras", "fuente", "fuentes", "noticias", "fake", "falso", "verdad", "cierto", "chequear", "pagina", "web", "link", "fono", "responde"],
+  ["manganeso", "metal", "metales", "toxico", "toxica", "veneno", "acido", "acida", "cobre", "quimico", "quimicos", "norma", "limite", "niveles", "medicion"],
 ];
 const raiz = p => p.slice(0, 5);
 const SIN = {};
-SINONIMOS.forEach(g => g.forEach(w => { SIN[w] = raiz(g[0]); SIN[raiz(w)] = SIN[raiz(w)] || raiz(g[0]); }));
+// Las raíces que comparten palabras de grupos distintos (canal/canalista, conta-minación/conta-cto) no se usan.
+const grupoDeRaiz = {};
+SINONIMOS.forEach((g, i) => g.forEach(w => { const r = raiz(w); grupoDeRaiz[r] = grupoDeRaiz[r] === undefined || grupoDeRaiz[r] === i ? i : -1; }));
+SINONIMOS.forEach((g, i) => g.forEach(w => { SIN[w] = raiz(g[0]); if (grupoDeRaiz[raiz(w)] === i) SIN[raiz(w)] = raiz(g[0]); }));
 const palabras = t => normalizar(t).split(/\s+/).filter(Boolean)
   .map(p => SIN[p] || SIN[raiz(p)] || (p.length > 2 && !VACIAS.has(p) ? raiz(p) : null)).filter(Boolean);
 
