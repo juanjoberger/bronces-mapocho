@@ -8,6 +8,10 @@ tema: que-se-esta-haciendo
 estado: sin-verificar
 verificado: 2026-12-23
 fuentes:
+  - nombre: CNN Chile, Gobierno anuncia clausura provisional de Los Bronces
+    url: https://www.cnnchile.com/pais/sernageomin-clausura-los-bronces-incumplimiento-medidas-anglo-american/
+    fecha: 2026-12-23
+    oficial: false
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/
     fecha: 2026-12-23
@@ -22,7 +26,8 @@ Las instituciones del Estado están actuando: fiscalizan la mina, miden el agua 
 
 Esto hace cada una:
 
-- **Superintendencia del Medio Ambiente (SMA):** pidió parar la mina. El Segundo Tribunal Ambiental autorizó 10 días de paralización el 19 de diciembre. La SMA fiscaliza todos los días y pedirá renovar la medida por el máximo que permite la ley.
+- **Superintendencia del Medio Ambiente (SMA):** pidió parar la mina. El Segundo Tribunal Ambiental autorizó 10 días de paralización el 19 de diciembre. La SMA fiscaliza todos los días.
+- **Servicio Nacional de Geología y Minería (Sernageomin):** el 23 de diciembre, el ministro de Minería anunció que este servicio clausura la mina de forma provisional, porque la empresa no cumplió exigencias de seguridad.
 - **Dirección General de Aguas (DGA):** mide el río y publica los resultados.
 - **Seremi de Salud (la oficina regional del Ministerio de Salud):** abrió 3 sumarios sanitarios, es decir, investigaciones.
 - **Gobierno:** coordina la respuesta por medio del Ministerio de Minería.

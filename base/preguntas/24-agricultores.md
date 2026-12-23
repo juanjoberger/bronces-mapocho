@@ -9,7 +9,7 @@ estado: sin-verificar
 verificado: 2026-12-23
 organismo: indap
 consulta: Soy agricultor/a en [comuna y sector] y riego desde el canal [nombre]. Solicito que me informen si puedo regar y con qué agua, cómo pido un análisis de agua y suelo, qué ayudas hay por la emergencia agrícola, sus requisitos y plazos, y cómo quedo registrado/a en la ficha FAS.
-postura: Los agricultores necesitan información clara. Pedimos que se midan el agua de riego y el barro del fondo del río, y que se publiquen los resultados.
+postura: Los agricultores no tienen por qué pagar el daño que causó otro: la empresa debe repararlos a tiempo, sin esperar años de juicio. Pedimos que se midan el agua de riego y el barro del fondo del río, y que se publiquen los resultados.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

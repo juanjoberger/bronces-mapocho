@@ -24,7 +24,7 @@
   "verificado": "2026-12-23",
   "organismo": "siss",
   "consulta": "Vivo en [tu comuna], sector [calle o barrio]. Solicito los resultados de los análisis de agua potable de mi sector desde el 25 de noviembre de 2026: fecha, punto de muestreo, manganeso, cobre, hierro y arsénico, y el límite de la norma NCh409/1 para cada uno. Pido también que me indiquen dónde se publican.",
-  "postura": "Pedimos información oficial y verificable sobre el agua, todos los días.",
+  "postura": "El Gobierno no ha comunicado con claridad. Pedimos información oficial, independiente y diaria sobre el agua.",
   "id": "01-agua-de-la-llave",
   "respuesta": "Según el Ministerio de Salud, sí: al 23 de diciembre, el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nEl reporte oficial explica que el agua que llega a tu casa es distinta de la del río: pasa por plantas de tratamiento y se controla con esa norma.\n\nEl 19 de diciembre se decretó alerta sanitaria en la Región Metropolitana. La alerta permite que Salud actúe más rápido; no significa que el agua de la llave esté contaminada.\n\nNo es necesario juntar agua ni comprar agua embotellada, según el reporte oficial.\n\n**Qué puedes hacer:** si notas algo raro en el agua, avisa a tu empresa de agua y pregúntale a la SISS con la consulta que te dejamos en esta página. Si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
  },
@@ -56,7 +56,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "02-que-paso",
-  "respuesta": "El 25 de noviembre, tras una falla eléctrica, la mina Los Bronces descargó líquidos ácidos con metales que llegaron al Mapocho por el río San Francisco. Es una mina de cobre de la empresa Anglo American, en la cordillera, sobre Lo Barnechea. Después hubo nuevas descargas. El 19 de diciembre el río se vio verde y la empresa reconoció que no podía contener las descargas.\n\nAl 23 de diciembre la mina está paralizada y el Estado mide el agua todos los días. Uno de los metales que se miden es el manganeso, que sigue sobre el límite en el río.\n\n**Qué puedes hacer:** sigue las cifras oficiales del día en gob.cl/reportemapocho."
+  "respuesta": "El 25 de noviembre, tras una falla eléctrica, la mina Los Bronces descargó líquidos ácidos con metales que llegaron al Mapocho por el río San Francisco. Es una mina de cobre de la empresa Anglo American, en la cordillera, sobre Lo Barnechea. Después hubo nuevas descargas. El 19 de diciembre el río se vio verde y la empresa reconoció que no podía contener las descargas.\n\nAl 23 de diciembre la mina está clausurada de forma provisional y el Estado mide el agua todos los días. Uno de los metales que se miden es el manganeso, que sigue sobre el límite en el río.\n\n**Qué puedes hacer:** sigue las cifras oficiales del día en gob.cl/reportemapocho."
  },
  {
   "variantes": [
@@ -115,6 +115,12 @@
   ],
   "fuentes": [
    {
+    "nombre": "Radio Pauta, Minsal descarta restricciones de alimentos",
+    "url": "https://www.pauta.cl/actualidad/2026/12/21/crisis-del-rio-mapocho-minsal-aclara-que-el-agua-potable-es-segura-y-descarta-restricciones-de-alimentos.html",
+    "fecha": "2026-12-21",
+    "oficial": false
+   },
+   {
     "nombre": "Gobierno de Chile, Reporte Mapocho",
     "url": "https://www.gob.cl/reportemapocho/",
     "fecha": "2026-12-23",
@@ -123,12 +129,13 @@
   ],
   "pregunta": "¿Puedo comer frutas y verduras?",
   "tema": "riego-y-alimentos",
-  "estado": "verificado",
+  "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "organismo": "minsal",
   "consulta": "Solicito los resultados de los análisis de hortalizas y suelos tomados desde el 21 de diciembre de 2026 por la contingencia del río Mapocho: lugar, tipo de cultivo, metales medidos y límite usado. Si aún no están, pido la fecha en que se publicarán y la recomendación vigente para comprar y consumir.",
+  "postura": "Las familias necesitan certezas. Pedimos que el Gobierno publique en un solo sitio los análisis de agua, suelos y hortalizas, con fecha y lugar de cada muestra, y que dé indicaciones claras a quienes compran en ferias.",
   "id": "05-riego-y-alimentos",
-  "respuesta": "El reporte oficial informa que las hortalizas que hoy se venden son seguras. Explica que las bocatomas de riego se cerraron antes de que llegara la descarga del 19 de diciembre, así que los cultivos no se regaron con esa agua.\n\nNo tenemos resultados publicados de los análisis de los cultivos. Por eso conviene pedirlos.\n\n**Qué puedes hacer:** pide los resultados con la consulta que te dejamos en esta página. El reporte oficial indica no lavar alimentos con agua del río ni de canales. Si tienes dudas, llama a Salud Responde, 600 360 7777."
+  "respuesta": "El reporte oficial informa que las hortalizas que hoy se venden son seguras. Explica que las bocatomas de riego se cerraron antes de que llegara la descarga del 19 de diciembre, así que los cultivos no se regaron con esa agua.\n\nEl Ministerio de Salud recomienda lavar las frutas y verduras con abundante agua potable, como siempre.\n\nNo encontramos publicados los resultados de los análisis de los cultivos. Por eso conviene pedirlos.\n\n**Qué puedes hacer:** pide los resultados con la consulta que te dejamos en esta página. El reporte oficial indica no lavar alimentos con agua del río ni de canales. Si tienes dudas, llama a Salud Responde, 600 360 7777."
  },
  {
   "variantes": [
@@ -176,6 +183,12 @@
   ],
   "fuentes": [
    {
+    "nombre": "CNN Chile, Gobierno anuncia clausura provisional de Los Bronces",
+    "url": "https://www.cnnchile.com/pais/sernageomin-clausura-los-bronces-incumplimiento-medidas-anglo-american/",
+    "fecha": "2026-12-23",
+    "oficial": false
+   },
+   {
     "nombre": "Gobierno de Chile, Reporte Mapocho",
     "url": "https://www.gob.cl/reportemapocho/",
     "fecha": "2026-12-23",
@@ -193,7 +206,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "07-quien-fiscaliza",
-  "respuesta": "Las instituciones del Estado están actuando: fiscalizan la mina, miden el agua del río y abrieron investigaciones sanitarias.\n\nEsto hace cada una:\n\n- **Superintendencia del Medio Ambiente (SMA):** pidió parar la mina. El Segundo Tribunal Ambiental autorizó 10 días de paralización el 19 de diciembre. La SMA fiscaliza todos los días y pedirá renovar la medida por el máximo que permite la ley.\n- **Dirección General de Aguas (DGA):** mide el río y publica los resultados.\n- **Seremi de Salud (la oficina regional del Ministerio de Salud):** abrió 3 sumarios sanitarios, es decir, investigaciones.\n- **Gobierno:** coordina la respuesta por medio del Ministerio de Minería.\n\n**Qué puedes hacer:** los datos oficiales del día están en gob.cl/reportemapocho."
+  "respuesta": "Las instituciones del Estado están actuando: fiscalizan la mina, miden el agua del río y abrieron investigaciones sanitarias.\n\nEsto hace cada una:\n\n- **Superintendencia del Medio Ambiente (SMA):** pidió parar la mina. El Segundo Tribunal Ambiental autorizó 10 días de paralización el 19 de diciembre. La SMA fiscaliza todos los días.\n- **Servicio Nacional de Geología y Minería (Sernageomin):** el 23 de diciembre, el ministro de Minería anunció que este servicio clausura la mina de forma provisional, porque la empresa no cumplió exigencias de seguridad.\n- **Dirección General de Aguas (DGA):** mide el río y publica los resultados.\n- **Seremi de Salud (la oficina regional del Ministerio de Salud):** abrió 3 sumarios sanitarios, es decir, investigaciones.\n- **Gobierno:** coordina la respuesta por medio del Ministerio de Minería.\n\n**Qué puedes hacer:** los datos oficiales del día están en gob.cl/reportemapocho."
  },
  {
   "variantes": [
@@ -206,6 +219,18 @@
    "¿los van a multar?"
   ],
   "fuentes": [
+   {
+    "nombre": "Emol, SMA formula cargos a Anglo American: las sanciones que arriesga",
+    "url": "https://www.emol.com/noticias/Economia/2026/12/17/1220282/sma-cargos-anglo-american-sanciones.html",
+    "fecha": "2026-12-17",
+    "oficial": false
+   },
+   {
+    "nombre": "BioBioChile, Gobierno Regional y 52 municipios anuncian acciones legales",
+    "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/21/gore-y-52-municipios-de-la-rm-anuncian-acciones-legales-contra-anglo-american-por-crisis-del-mapocho.shtml",
+    "fecha": "2026-12-21",
+    "oficial": false
+   },
    {
     "nombre": "Reporte Minero, SMA formula cargos a Los Bronces",
     "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/sma-formula-cargos-los-bronces-arriesga-13-8-millones",
@@ -248,7 +273,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "08-responsabilidades",
-  "respuesta": "La mina la opera Anglo American Sur. La empresa arriesga multas y perder su permiso, y además enfrenta una causa penal y una demanda por daño ambiental:\n\n- **Sanción administrativa:** el 17 de diciembre la Superintendencia del Medio Ambiente (SMA) le formuló tres cargos (uno gravísimo, uno grave y uno leve). La multa máxima es de unos 13,8 millones de dólares (16.000 UTA, la unidad con que se calculan estas multas). También pueden clausurar la faena o quitarle el permiso ambiental. Según la prensa, como la empresa es reincidente, no puede cerrar el caso con un «programa de cumplimiento», es decir, un plan para corregir las fallas a cambio de no recibir multa.\n- **Causa penal:** la SMA presentó tres denuncias a la Fiscalía y el Consejo de Defensa del Estado (CDE) se querelló contra dos ejecutivos de la empresa. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado. Eso significa que lo están investigando, no que lo hayan condenado.\n- **Reparación del daño:** el CDE demandó a la empresa ante el Segundo Tribunal Ambiental para que repare los ríos, los sedimentos y los suelos, y compense lo que no se pueda recuperar. También pidió medidas urgentes por 30 días.\n- **Querellas:** la fundación Modatima presentó una querella por daño ambiental grave y por afectar el agua potable.\n\n**Qué puedes hacer:** busca el expediente D-310-2026 en snifa.sma.gob.cl. Estas causas pueden durar meses; aquí iremos sumando cada resolución oficial."
+  "respuesta": "La mina la opera Anglo American Sur. La empresa arriesga multas y perder su permiso, y además enfrenta una causa penal y una demanda por daño ambiental:\n\n- **Sanción administrativa:** el 17 de diciembre la Superintendencia del Medio Ambiente (SMA) le formuló tres cargos (uno gravísimo, uno grave y uno leve). La multa máxima es de unos 13,8 millones de dólares (16.000 UTA, la unidad con que se calculan estas multas). También pueden clausurar la faena o quitarle el permiso ambiental. Ese máximo suma los tres cargos. Según la prensa, la empresa no puede cerrar el caso con un «programa de cumplimiento», es decir, un plan para corregir las fallas a cambio de no recibir multa, porque ya usó uno hace menos de tres años.\n- **Causa penal:** la SMA presentó tres denuncias a la Fiscalía y el Consejo de Defensa del Estado (CDE) se querelló contra dos ejecutivos de la empresa. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado. Eso significa que lo están investigando, no que lo hayan condenado.\n- **Reparación del daño:** el CDE demandó a la empresa ante el Segundo Tribunal Ambiental para que repare los ríos, los sedimentos y los suelos, y compense lo que no se pueda recuperar. También pidió medidas urgentes por 30 días.\n- **Querellas:** la fundación Modatima presentó una querella por daño ambiental grave y por afectar el agua potable. El Gobierno de Santiago y los 52 municipios de la región anunciaron más acciones legales.\n\n**Qué puedes hacer:** busca el expediente D-310-2026 en snifa.sma.gob.cl. Estas causas pueden durar meses; aquí iremos sumando cada resolución oficial."
  },
  {
   "variantes": [
@@ -312,6 +337,18 @@
   ],
   "fuentes": [
    {
+    "nombre": "ADPrensa, bancada del Frente Amplio propone triplicar las multas",
+    "url": "https://adprensa.cl/bancada-del-frente-amplio-presenta-proyecto-que-busca-triplicar-las-multas-a-empresas-que-generen-danos-ambientales/",
+    "fecha": "2026-12-21",
+    "oficial": false
+   },
+   {
+    "nombre": "BioBioChile, Cámara crea comisión investigadora por unanimidad",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/camara-aprueba-por-unanimidad-crear-comision-investigadora-por-derrames-toxicos-de-los-bronces.shtml",
+    "fecha": "2026-12-21",
+    "oficial": false
+   },
+   {
     "nombre": "Radio Agricultura, FA propone triplicar multas por infracciones ambientales gravísimas",
     "url": "https://www.radioagricultura.cl/noticias/politica/de-8-700-millones-a-26-100-millones-fa-propone-triplicar-multas-por-infracciones-ambientales-gravisimas_20261221/",
     "fecha": "2026-12-21",
@@ -329,7 +366,7 @@
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
   "id": "10-como-evitar-que-se-repita",
-  "respuesta": "La bancada del Frente Amplio propone multas más altas y una indemnización rápida para los agricultores.\n\nSon dos propuestas que están en el Congreso:\n\n- **Multas más altas:** triplicar la multa máxima por infracciones ambientales gravísimas, de unos 8.700 a unos 26.100 millones de pesos.\n- **Indemnización rápida:** que la empresa que contamine el agua de riego indemnice a los agricultores sin que tengan que probar culpa ni esperar un juicio.\n\nLa oposición también pidió crear una comisión investigadora en la Cámara.\n\n**Qué puedes hacer:** sigue la tramitación en camara.cl. Aquí sumaremos el número de boletín de cada proyecto cuando lo confirmemos."
+  "respuesta": "La bancada del Frente Amplio propone multas más altas, una indemnización rápida para los agricultores y quitar derechos de agua a las empresas condenadas por contaminar.\n\nEn detalle:\n\n- **Multas más altas:** triplicar la multa máxima por infracciones ambientales gravísimas, de unos 8.700 a unos 26.100 millones de pesos.\n- **Indemnización rápida:** que la empresa que contamine el agua de riego indemnice a los agricultores sin que tengan que probar culpa ni esperar un juicio.\n- **Derechos de agua:** que una empresa condenada por afectar gravemente el agua potable o de riego pierda los derechos de agua de esa faena.\n\nAdemás, la Cámara aprobó por unanimidad crear una comisión investigadora.\n\n**Qué puedes hacer:** sigue la tramitación en camara.cl. Aquí sumaremos el número de boletín de cada proyecto cuando lo confirmemos."
  },
  {
   "variantes": [
@@ -378,7 +415,7 @@
   "verificado": "2026-12-23",
   "postura": "Nos oponemos al cambio que impulsa el Gobierno. La empresa tiene que reparar el daño y también recibir una sanción.",
   "id": "12-reforma-sma",
-  "respuesta": "En el Senado se discute un proyecto que cambia las reglas de la Superintendencia del Medio Ambiente (boletín 16.553-12). En septiembre, la comisión de Medio Ambiente aprobó una indicación (un cambio al proyecto) que propuso el Gobierno: aunque haya daño ambiental, una empresa podría cerrar su caso sin multa si cumple un «programa de cumplimiento». El proyecto original de 2024 decía lo contrario.\n\nSegún la prensa, hoy Anglo American no puede usar esa salida porque es reincidente. Aun así, si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.\n\n**Qué puedes hacer:** sigue la votación en senado.cl."
+  "respuesta": "En el Senado se discute un proyecto que cambia las reglas de la Superintendencia del Medio Ambiente (boletín 16.553-12). En septiembre, la comisión de Medio Ambiente aprobó una indicación (un cambio al proyecto) que propuso el Gobierno: aunque haya daño ambiental, una empresa podría cerrar su caso sin multa si cumple un «programa de cumplimiento». El proyecto original de 2024 decía lo contrario.\n\nSegún la prensa, hoy Anglo American no puede usar esa salida, porque ya usó un programa de cumplimiento hace menos de tres años. Aun así, si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.\n\n**Qué puedes hacer:** sigue la votación en senado.cl."
  },
  {
   "variantes": [
@@ -538,6 +575,7 @@
   "tema": "contexto",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
+  "postura": "El fin de la emergencia no lo puede declarar la empresa. Pedimos que lo confirme una medición independiente.",
   "id": "18-se-detuvo-la-descarga",
   "respuesta": "Todavía no está confirmado. El reporte oficial del 23 de diciembre dice que no hay descarga visible, pero aclara que es la versión de la empresa y que falta que la Superintendencia del Medio Ambiente (SMA) la verifique.\n\nAntes hubo versiones distintas. La empresa sostiene que la descarga terminó el domingo 20 de diciembre en la noche. La SMA dice que el lunes 21 en la mañana fiscalizó y todavía salían 10 litros por segundo.\n\n**Qué puedes hacer:** revisa el estado del día en gob.cl/reportemapocho."
  },
@@ -583,6 +621,12 @@
   ],
   "fuentes": [
    {
+    "nombre": "CNN Chile, Gobierno anuncia clausura provisional de Los Bronces",
+    "url": "https://www.cnnchile.com/pais/sernageomin-clausura-los-bronces-incumplimiento-medidas-anglo-american/",
+    "fecha": "2026-12-23",
+    "oficial": false
+   },
+   {
     "nombre": "Gobierno de Chile, Reporte Mapocho",
     "url": "https://www.gob.cl/reportemapocho/",
     "fecha": "2026-12-23",
@@ -605,9 +649,9 @@
   "tema": "que-se-esta-haciendo",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
-  "postura": "El Gobierno reaccionó tarde: la alerta sanitaria llegó más de tres semanas después del primer derrame. Las instituciones del Estado funcionan y tienen capacidad para enfrentar esta crisis. Al Gobierno le toca actuar a tiempo. A los servicios les pedimos que informen qué hicieron y cuándo, antes de sacar conclusiones sobre cada uno.",
+  "postura": "El Gobierno reaccionó tarde y no ha comunicado con claridad: la alerta sanitaria llegó más de tres semanas después del primer derrame. Falta que el Presidente conduzca la emergencia. Las instituciones del Estado funcionan y tienen capacidad para enfrentar esta crisis. A los servicios les pedimos que informen qué hicieron y cuándo.",
   "id": "20-respuesta-de-la-autoridad",
-  "respuesta": "La Superintendencia del Medio Ambiente (SMA) dictó medidas urgentes a principios de diciembre. El Gobierno decretó la alerta sanitaria el día 19, más de tres semanas después del primer derrame.\n\nEstos son los hechos principales, según la prensa:\n\n- **25 de noviembre:** primer derrame.\n- **2 y 7 de diciembre:** la SMA ordenó medidas urgentes a la empresa.\n- **17 de diciembre:** la SMA formuló cargos a la empresa.\n- **19 de diciembre:** el Gobierno decretó la alerta sanitaria. Ese día, además, el Segundo Tribunal Ambiental autorizó paralizar la mina por 10 días, a pedido de la SMA.\n\nEl reporte oficial explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.\n\n**Qué puedes hacer:** pide esa explicación por la Ley de Transparencia. Te mostramos cómo en «¿Cómo le pregunto a un organismo público?»."
+  "respuesta": "La Superintendencia del Medio Ambiente (SMA) dictó medidas urgentes a principios de diciembre. El Gobierno decretó la alerta sanitaria el día 19, más de tres semanas después del primer derrame.\n\nEstos son los hechos principales, según la prensa:\n\n- **25 de noviembre:** primer derrame.\n- **2 y 7 de diciembre:** la SMA ordenó medidas urgentes a la empresa.\n- **17 de diciembre:** la SMA formuló cargos a la empresa.\n- **19 de diciembre:** el Gobierno decretó la alerta sanitaria. Ese día, además, el Segundo Tribunal Ambiental autorizó paralizar la mina por 10 días, a pedido de la SMA.\n- **23 de diciembre:** el Gobierno anunció la clausura provisional de la mina por parte del Servicio Nacional de Geología y Minería (Sernageomin), porque la empresa no cumplió exigencias de seguridad.\n\nEl reporte oficial explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.\n\n**Qué puedes hacer:** pide esa explicación por la Ley de Transparencia. Te mostramos cómo en «¿Cómo le pregunto a un organismo público?»."
  },
  {
   "variantes": [
@@ -712,7 +756,7 @@
   "verificado": "2026-12-23",
   "organismo": "indap",
   "consulta": "Soy agricultor/a en [comuna y sector] y riego desde el canal [nombre]. Solicito que me informen si puedo regar y con qué agua, cómo pido un análisis de agua y suelo, qué ayudas hay por la emergencia agrícola, sus requisitos y plazos, y cómo quedo registrado/a en la ficha FAS.",
-  "postura": "Los agricultores necesitan información clara. Pedimos que se midan el agua de riego y el barro del fondo del río, y que se publiquen los resultados.",
+  "postura": "Los agricultores no tienen por qué pagar el daño que causó otro: la empresa debe repararlos a tiempo, sin esperar años de juicio. Pedimos que se midan el agua de riego y el barro del fondo del río, y que se publiquen los resultados.",
   "id": "24-agricultores",
   "respuesta": "El reporte oficial pide no regar ni lavar productos con agua del río o de los canales afectados. Las 19 bocatomas están cerradas de forma preventiva (dato oficial del 23 de diciembre).\n\nSegún la prensa, el Gobierno decretó emergencia agrícola en toda la Región Metropolitana. Con eso, la Seremi de Agricultura puede identificar los predios afectados, constatar daños y coordinar apoyos.\n\n**Qué puedes hacer:**\n\n- registra tus fechas de riego y cosecha;\n- informa tu situación a la Seremi de Agricultura, +56 9 5011 5254, para que te inscriban en la ficha FAS, el registro de agricultores afectados;\n- antes de volver a regar, pide que analicen el agua."
  },
@@ -849,6 +893,12 @@
   ],
   "fuentes": [
    {
+    "nombre": "CNN Chile, Gobierno anuncia clausura provisional de Los Bronces",
+    "url": "https://www.cnnchile.com/pais/sernageomin-clausura-los-bronces-incumplimiento-medidas-anglo-american/",
+    "fecha": "2026-12-23",
+    "oficial": false
+   },
+   {
     "nombre": "Gobierno de Chile, Reporte Mapocho",
     "url": "https://www.gob.cl/reportemapocho/",
     "fecha": "2026-12-23",
@@ -889,8 +939,290 @@
   "tema": "vias-de-solucion",
   "estado": "sin-verificar",
   "verificado": "2026-12-23",
-  "postura": "El Estado tiene herramientas para enfrentar esta crisis y el Gobierno debe usarlas, no esperar. Proponemos que se revise el permiso de 2007 considerando el cambio climático, que se rechace o corrija el cambio que permitiría cerrar casos con daño ambiental sin multa, y que se reevalúen los riesgos de otras faenas. También pedimos exigir a la empresa un plan verificable para detener las descargas e informar si se renueva la paralización y en qué condiciones.",
+  "postura": "El Estado tiene herramientas para enfrentar esta crisis y el Gobierno debe usarlas, no esperar. Proponemos que se revise el permiso de 2007 considerando el cambio climático, que se rechace o corrija el cambio que permitiría cerrar casos con daño ambiental sin multa, y que se reevalúen los riesgos de otras faenas. También pedimos exigir a la empresa un plan verificable para detener las descargas e informar en qué condiciones podría volver a funcionar.",
   "id": "29-que-mas-puede-hacer-el-gobierno",
-  "respuesta": "La ley ya permite revisar el permiso ambiental de la mina y tomar medidas urgentes. Unas cosas le tocan al Gobierno y otras a los servicios del Estado.\n\nEstas son las preguntas que se pueden hacer:\n\n- **¿Se revisará el permiso ambiental de 2007 (la RCA)?** La ley permite revisar un permiso, de forma excepcional, si las condiciones cambiaron mucho respecto de lo previsto. Desde 2024 también se debe considerar el cambio climático. El 18 de diciembre, el gobernador y el Consejo Regional pidieron hacerlo. No encontramos una respuesta oficial.\n- **¿Se usaron a tiempo las medidas provisionales?** Son medidas urgentes para evitar un daño inminente, como corregir fallas o detener instalaciones. Las dicta la Superintendencia del Medio Ambiente (SMA), un servicio del Estado, incluso antes de abrir un caso. Duran hasta 30 días y se pueden renovar. Para detener una faena necesita permiso del Tribunal Ambiental.\n- **¿Se renovará la paralización?** El 19 de diciembre se autorizó por 10 días. El reporte oficial dice que la SMA pedirá renovarla.\n- **¿Retirará el Gobierno su cambio a la reforma de la SMA?** Está en el Senado (boletín 16.553-12) y, según la prensa, permitiría cerrar casos con daño ambiental sin multa.\n\n**Qué puedes hacer:** pregunta por escrito al Servicio de Evaluación Ambiental (SEA) si revisará el permiso, y a la SMA qué medidas tomó y cuándo."
+  "respuesta": "La ley ya permite revisar el permiso ambiental de la mina y tomar medidas urgentes. Unas cosas le tocan al Gobierno y otras a los servicios del Estado.\n\nEstas son las preguntas que se pueden hacer:\n\n- **¿Se revisará el permiso ambiental de 2007 (la RCA)?** La ley permite revisar un permiso, de forma excepcional, si las condiciones cambiaron mucho respecto de lo previsto. Desde 2024 también se debe considerar el cambio climático. El 18 de diciembre, el gobernador y el Consejo Regional pidieron hacerlo. No encontramos una respuesta oficial.\n- **¿Se usaron a tiempo las medidas provisionales?** Son medidas urgentes para evitar un daño inminente, como corregir fallas o detener instalaciones. Las dicta la Superintendencia del Medio Ambiente (SMA), un servicio del Estado, incluso antes de abrir un caso. Duran hasta 30 días y se pueden renovar. Para detener una faena necesita permiso del Tribunal Ambiental.\n- **¿Qué se exigirá para que la mina vuelva a funcionar?** El 19 de diciembre se autorizó paralizarla por 10 días. El 23 se anunció además su clausura provisional, hasta que la empresa cumpla las exigencias de seguridad.\n- **¿Retirará el Gobierno su cambio a la reforma de la SMA?** Está en el Senado (boletín 16.553-12) y, según la prensa, permitiría cerrar casos con daño ambiental sin multa.\n\n**Qué puedes hacer:** pregunta por escrito al Servicio de Evaluación Ambiental (SEA) si revisará el permiso, y a la SMA qué medidas tomó y cuándo."
+ },
+ {
+  "variantes": [
+   "¿no fue Boric el que aprobó la mina?",
+   "¿qué es Los Bronces Integrado?",
+   "¿qué hizo el gobierno anterior con Los Bronces?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Reporte Minero, SMA formula cargos a Los Bronces",
+    "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/sma-formula-cargos-los-bronces-arriesga-13-8-millones",
+    "fecha": "2026-12-17",
+    "oficial": false
+   },
+   {
+    "nombre": "24 Horas, Comité de Ministros aprobó Los Bronces Integrado",
+    "url": "https://www.24horas.cl/actualidad/nacional/comite-de-ministros-aprobo-proyecto-minero-los-bronces-integrado",
+    "fecha": "2023-04-17",
+    "oficial": false
+   },
+   {
+    "nombre": "Diario Constitucional, SMA formula cuatro cargos a Anglo American en 2024",
+    "url": "https://www.diarioconstitucional.cl/2024/12/24/sma-formula-cuatro-cargos-en-contra-de-la-empresa-anglo-american-sur-s-a-titular-del-proyecto-minero-los-bronces-por-incumplimientos-a-sus-permisos-ambientales/",
+    "fecha": "2024-12-24",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿El gobierno de Boric aprobó Los Bronces?",
+  "tema": "responsabilidades",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "postura": "La responsabilidad es de la empresa que opera la mina. Por eso pedimos revisar el permiso de 2007 considerando el cambio climático.",
+  "id": "30-gobierno-anterior",
+  "respuesta": "Aprobó un proyecto de la mina en 2023, pero los cargos por estos derrames se basan en otro permiso, el de 2007.\n\n- **2007:** se aprobó el permiso ambiental «Desarrollo Los Bronces». La Superintendencia del Medio Ambiente (SMA) acusa a la empresa de no cumplir ese permiso.\n- **Abril de 2023:** el Comité de Ministros del gobierno anterior aprobó otro proyecto, Los Bronces Integrado, para seguir operando hasta 2036.\n- **Diciembre de 2024:** también durante el gobierno anterior, la SMA le formuló cuatro cargos a la empresa. Uno era por no dar una solución definitiva al drenaje ácido.\n\n**Qué puedes hacer:** cuando salga el tema, reconoce la aprobación de 2023 y explica que los cargos de hoy son por el permiso de 2007."
+ },
+ {
+  "variantes": [
+   "¿Anglo American es reincidente?",
+   "¿la empresa ya había contaminado antes?",
+   "¿la habían multado antes?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Emol, SMA formula cargos a Anglo American: las sanciones que arriesga",
+    "url": "https://www.emol.com/noticias/Economia/2026/12/17/1220282/sma-cargos-anglo-american-sanciones.html",
+    "fecha": "2026-12-17",
+    "oficial": false
+   },
+   {
+    "nombre": "Reporte Minero, SMA formula cargos a Los Bronces",
+    "url": "https://www.reporteminero.cl/noticia/noticias/2026/12/sma-formula-cargos-los-bronces-arriesga-13-8-millones",
+    "fecha": "2026-12-17",
+    "oficial": false
+   },
+   {
+    "nombre": "Diario Constitucional, SMA formula cuatro cargos a Anglo American en 2024",
+    "url": "https://www.diarioconstitucional.cl/2024/12/24/sma-formula-cuatro-cargos-en-contra-de-la-empresa-anglo-american-sur-s-a-titular-del-proyecto-minero-los-bronces-por-incumplimientos-a-sus-permisos-ambientales/",
+    "fecha": "2024-12-24",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Es la primera vez que sancionan a Los Bronces?",
+  "tema": "responsabilidades",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "postura": "Las multas no bastan si contaminar sale más barato que cumplir. La empresa debe reparar todo el daño, recibir una sanción y dar garantías de que no se repetirá.",
+  "id": "31-es-la-primera-vez",
+  "respuesta": "No. Según la prensa, la Superintendencia del Medio Ambiente (SMA) ya la había multado en 2015 y le formuló nuevos cargos en 2024.\n\n- **2015:** la multa fue de 7.361 UTA, unos 3.842 millones de pesos de ese año. Una de las faltas fue no dar una solución permanente al drenaje ácido, es decir, al agua ácida que escurre de los desechos de la mina.\n- **2024:** la SMA le formuló cuatro cargos. La empresa se acogió a un «programa de cumplimiento», un plan para corregir las fallas a cambio de no recibir multa.\n- **2026:** por haber usado ese plan hace menos de tres años, ahora no puede pedir otro.\n\nLos tres cargos de este año todavía no son una condena: la empresa puede defenderse.\n\n**Qué puedes hacer:** busca los expedientes en snifa.sma.gob.cl."
+ },
+ {
+  "variantes": [
+   "¿por qué no cierran Los Bronces?",
+   "¿clausuraron la mina?",
+   "¿la mina va a volver a funcionar?",
+   "¿hasta cuándo está cerrada la mina?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "CNN Chile, Gobierno anuncia clausura provisional de Los Bronces",
+    "url": "https://www.cnnchile.com/pais/sernageomin-clausura-los-bronces-incumplimiento-medidas-anglo-american/",
+    "fecha": "2026-12-23",
+    "oficial": false
+   },
+   {
+    "nombre": "Pauta, Tribunal Ambiental autoriza paralizar la faena por 10 días",
+    "url": "https://www.pauta.cl/actualidad/2026/12/19/los-bronces-tribunal-ambiental-da-luz-verde-a-la-sma-para-paralizar-la-faena-minera-por-10-dias.html",
+    "fecha": "2026-12-19",
+    "oficial": false
+   },
+   {
+    "nombre": "BioBioChile, Cámara pide sancionar a Anglo American y rechaza la idea de control estatal",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/22/camara-pide-severas-sanciones-contra-anglo-american-pero-rechaza-idea-de-control-estatal-del-pc-y-fa.shtml",
+    "fecha": "2026-12-22",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Hay que cerrar la mina?",
+  "tema": "que-se-esta-haciendo",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "postura": "Si la empresa no garantiza que dejará de contaminar, tenerla detenida se justifica por precaución. No puede volver a funcionar sin garantías.",
+  "id": "32-cerrar-la-mina",
+  "respuesta": "Hoy la mina está clausurada, pero de forma provisional. Así lo informa el reporte oficial del 23 de diciembre.\n\n- **19 de diciembre:** el Segundo Tribunal Ambiental autorizó a la Superintendencia del Medio Ambiente (SMA) a paralizarla por 10 días. La SMA había pedido 30.\n- **23 de diciembre:** el ministro de Minería anunció la clausura provisional que dispone el Servicio Nacional de Geología y Minería (Sernageomin). Según informó, dura hasta que la empresa cumpla las exigencias de seguridad.\n\nUn cierre definitivo o perder el permiso ambiental son sanciones posibles en el caso que lleva la SMA, que sigue abierto.\n\n**Qué puedes hacer:** revisa si la mina sigue clausurada en gob.cl/reportemapocho."
+ },
+ {
+  "variantes": [
+   "¿qué es el estado de catástrofe?",
+   "¿quieren estatizar Los Bronces?",
+   "¿el Estado puede tomar el control de la mina?",
+   "¿se puede intervenir la mina?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Está Pasando, ministra Chomali responde sobre el estado de catástrofe",
+    "url": "https://estapasando.cl/politica/ministra-chomali-descarta-declarar-estado-de-catastrofe-por-crisis-en-el-mapocho/",
+    "fecha": "2026-12-23",
+    "oficial": false
+   },
+   {
+    "nombre": "BioBioChile, Cámara pide sancionar a Anglo American y rechaza la idea de control estatal",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/22/camara-pide-severas-sanciones-contra-anglo-american-pero-rechaza-idea-de-control-estatal-del-pc-y-fa.shtml",
+    "fecha": "2026-12-22",
+    "oficial": false
+   },
+   {
+    "nombre": "ADPrensa, diputadas y diputados del Frente Amplio exigen estado de catástrofe",
+    "url": "https://adprensa.cl/diputadas-y-diputados-del-frente-amplio-exigen-decretar-estado-de-catastrofe-y-que-el-presidente-kast-pida-disculpas-publicas/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   },
+   {
+    "nombre": "El Mostrador, Orrego y 18 alcaldes exigen intervenir Los Bronces",
+    "url": "https://www.elmostrador.cl/noticias/pais/2026/12/21/crisis-del-mapocho-orrego-y-18-alcaldes-exigen-intervenir-los-bronces-y-anuncian-acciones-legales/",
+    "fecha": "2026-12-21",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Por qué se pide estado de catástrofe?",
+  "tema": "vias-de-solucion",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "postura": "Pedimos decretar estado de catástrofe para que el Estado tome ahora el control de la emergencia, con un plan que tenga responsables, recursos y plazos. Lo urgente es detener las descargas y dar certezas a las familias.",
+  "id": "33-estado-de-catastrofe",
+  "respuesta": "Para que el Estado tenga más recursos y facultades frente a la emergencia. Lo decreta el Presidente de la República.\n\n- **Quién lo pidió:** la bancada del Frente Amplio, el 22 de diciembre. Su propuesta incluía que el Estado tomara por un tiempo el control de la empresa, sin cambiar de dueño. Eso no es estatizar.\n- **Qué pasó:** la Cámara rechazó esa propuesta. De todos modos, estas votaciones no obligan al Gobierno.\n- **Qué dice el Gobierno:** el 23 de diciembre, la ministra de Salud dijo que por ahora no lo aprueba ni lo descarta.\n- **Quién más pide actuar:** el gobernador de Santiago y 18 alcaldes y alcaldesas de distintos sectores exigieron que el Gobierno intervenga la faena.\n\n**Qué puedes hacer:** pregúntale a tu alcalde o alcaldesa si apoya que se intervenga la faena."
+ },
+ {
+  "variantes": [
+   "¿qué pasó con los cisnes de Valdivia?",
+   "¿qué pasó en el río Cruces?",
+   "¿hay ríos que se hayan recuperado?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "BioBioChile, columna de la alcaldesa de Valdivia, Valdivia ya cruzó este río",
+    "url": "https://www.biobiochile.cl/noticias/opinion/columnas-bbcl/2026/12/22/valdivia-ya-cruzo-este-rio.shtml",
+    "fecha": "2026-12-22",
+    "oficial": false
+   },
+   {
+    "nombre": "BioBioChile, condenan a Celulosa Arauco por el río Cruces",
+    "url": "https://www.biobiochile.cl/noticias/2013/07/27/condenan-a-celulosa-arauco-por-desastre-ambiental-en-rio-cruces-de-valdivia-el-2004.shtml",
+    "fecha": "2013-07-27",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Se puede recuperar un río contaminado, como pasó en Valdivia?",
+  "tema": "rio",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "postura": "El Mapocho también puede recuperarse. Santiago tiene las leyes y las instituciones para lograrlo. Falta un Gobierno dispuesto a usarlas.",
+  "id": "34-valdivia",
+  "respuesta": "Hay un caso en Chile que muestra que se puede avanzar mucho, pero toma años: el río Cruces, en Valdivia.\n\n- **2004:** los cisnes de cuello negro murieron o se fueron, aguas abajo de una planta de celulosa. De 5.091 quedaron 533.\n- **2013:** la justicia condenó a la empresa, Celulosa Arauco, tras una demanda del Consejo de Defensa del Estado.\n- **Después:** el Estado, la empresa, la universidad y la comunidad formaron un consejo científico para definir cómo reparar.\n- **2025:** Valdivia fue reconocida como Ciudad Humedal por la Convención Ramsar, el acuerdo internacional que protege los humedales.\n\nSon casos distintos: todavía no se sabe cuánto tardaría el Mapocho.\n\n**Qué puedes hacer:** cuenta este caso cuando te digan que ya no hay nada que hacer."
+ },
+ {
+  "variantes": [
+   "¿qué son los 43 decretos ambientales?",
+   "¿por qué sacaron fiscalizadores de la DGA?",
+   "¿el Gobierno bajó la fiscalización?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "BioBioChile, el Gobierno bajó la meta de fiscalización del agua para agilizar permisos",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/14/del-terreno-al-escritorio-gobierno-reasigno-fiscalizadores-del-agua-dga-y-bajo-metas-para-apurar-permisos.shtml",
+    "fecha": "2026-12-14",
+    "oficial": false
+   },
+   {
+    "nombre": "CNN Chile, la mayoría de los 43 decretos retirados no ha vuelto a Contraloría",
+    "url": "https://www.cnnchile.com/pais/gobierno-mantiene-sin-reingresar-a-contraloria-mayoria-de-43-decretos-ambientales-retirados-esta-pendiente-el-que-protege-al-pinguino-de-humboldt/",
+    "fecha": "2026-10-12",
+    "oficial": false
+   },
+   {
+    "nombre": "El Desconcierto, Reforma a la SMA podría permitir que casos como el de Anglo American eviten multas",
+    "url": "https://eldesconcierto.cl/medio-ambiente/reforma-la-sma-kast-podria-permitir-que-casos-como-el-anglo-american-eviten-multas-dano-ambiental-n5464939",
+    "fecha": "2026-12-15",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿El Gobierno debilitó la protección del medio ambiente?",
+  "tema": "que-se-esta-haciendo",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "postura": "Cuidar las instituciones ambientales es cuidar el agua de Santiago. Pedimos que el Gobierno detenga la desregulación, reponga los decretos retirados y no debilite la fiscalización en plena crisis.",
+  "id": "35-normas-ambientales",
+  "respuesta": "Según la prensa, este año tomó tres decisiones que redujeron controles o frenaron normas ambientales:\n\n- **Decretos:** en marzo retiró 43 decretos ambientales que estaban en la Contraloría. Siete meses después, 34 no habían vuelto a trámite.\n- **Fiscalización del agua:** la Dirección General de Aguas (DGA) pasó a 27 funcionarios de fiscalización a tramitar permisos. La meta de fiscalizaciones de 2026 bajó un 40 % en la Región Metropolitana.\n- **Multas:** impulsa un cambio que permitiría cerrar casos con daño ambiental sin multa.\n\nEl Ministerio de Obras Públicas niega que esto haya debilitado la fiscalización. La misma investigación de prensa aclara que no se puede afirmar que el cambio en la DGA haya causado lo de Los Bronces.\n\n**Qué puedes hacer:** usa estos datos sin decir que causaron el derrame."
+ },
+ {
+  "variantes": [
+   "¿qué pasó con el riego antes del 19 de diciembre?",
+   "¿las verduras se regaron con agua del Mapocho?",
+   "¿cuándo cerraron los canales de riego?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "CNN Chile, Gobierno descarta peligro para riego",
+    "url": "https://www.cnnchile.com/pais/manganeso-en-el-rio-mapocho-gobierno-advierte-que-el-riesgo-aun-persiste-pero-descarta-peligro-para-riego/",
+    "fecha": "2026-12-07",
+    "oficial": false
+   },
+   {
+    "nombre": "El Desconcierto, Gobierno Regional pide publicar datos de los alimentos",
+    "url": "https://eldesconcierto.cl/medio-ambiente/gobierno-regional-cuestiona-seguridad-alimentos-regados-agua-del-mapocho-piden-publicar-datos-n5465028",
+    "fecha": "2026-12-17",
+    "oficial": false
+   },
+   {
+    "nombre": "La Tercera, Gobierno mantiene restricciones para el riego",
+    "url": "https://www.latercera.com/nacional/noticia/crisis-ambiental-en-el-rio-mapocho-gobierno-asegura-que-el-agua-potable-es-segura-y-mantiene-restricciones-para-el-riego/",
+    "fecha": "2026-12-21",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Se regaron cultivos con agua contaminada?",
+  "tema": "riego-y-alimentos",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "organismo": "minsal",
+  "consulta": "Solicito información sobre el riego con agua del río Mapocho y sus canales entre el 25 de noviembre y el 19 de diciembre de 2026: qué canales siguieron abiertos, qué cultivos se regaron, qué análisis de agua, suelo y hortalizas se hicieron, con fecha y lugar, y qué recomiendan a quienes compran o cultivan. Si le corresponde a otro organismo, pido que deriven esta solicitud.",
+  "postura": "El Gobierno se ha contradicho en este tema. Pedimos que explique qué pasó con el riego entre el 25 de noviembre y el 19 de diciembre, y que publique los análisis.",
+  "id": "36-que-paso-con-el-riego",
+  "respuesta": "No encontramos una respuesta oficial completa sobre lo que pasó entre el 25 de noviembre y el 19 de diciembre. Esto es lo que se ha informado:\n\n- **7 de diciembre:** la Delegación Presidencial dijo que no había riesgos significativos para el riego.\n- **17 de diciembre:** el Gobierno de Santiago dijo que el agua de un canal con que se riegan hortalizas superaba el máximo de manganeso.\n- **19 de diciembre:** tras la nueva descarga se cerraron las 19 bocatomas, los puntos donde el río entra a los canales.\n- **21 de diciembre:** la ministra de Salud aseguró que las verduras que se venden no se regaron con agua de los derrames.\n\nEsto no permite decir que haya alimentos contaminados. Eso lo deben responder los organismos a cargo, con análisis.\n\n**Qué puedes hacer:** pide los resultados con la consulta que te dejamos en esta página."
+ },
+ {
+  "variantes": [
+   "¿va a renunciar la ministra Toledo?",
+   "¿la Cámara pidió la salida de la ministra?",
+   "¿piden la salida de algún ministro?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "La Tercera, Cámara aprueba solicitar la renuncia de la ministra Toledo",
+    "url": "https://www.latercera.com/politica/noticia/con-cuatro-votos-oficialistas-camara-aprueba-solicitar-a-kast-que-le-pida-la-renuncia-a-ministra-toledo-por-crisis-ambiental-de-los-bronces/",
+    "fecha": "2026-12-23",
+    "oficial": false
+   },
+   {
+    "nombre": "El Desconcierto, diputados oficialistas se disculpan por su voto",
+    "url": "https://eldesconcierto.cl/actualidad/oficialismo-no-leyo-la-letra-chica-diputados-se-disculpan-ministra-toledo-al-pedir-su-renuncia-error-n5465192",
+    "fecha": "2026-12-23",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Piden la renuncia de la ministra del Medio Ambiente?",
+  "tema": "que-se-esta-haciendo",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "postura": "El problema no es solo una ministra. Aunque cambien los ministros, lo que falta es que el Presidente conduzca la emergencia.",
+  "id": "37-renuncia-ministra",
+  "respuesta": "Sí. El 22 de diciembre, la Cámara de Diputadas y Diputados aprobó pedirle al Presidente la renuncia de la ministra del Medio Ambiente, Francisca Toledo, por 67 votos contra 50.\n\nLa petición critica que la respuesta fue tardía e insuficiente. No es obligatoria: decide el Presidente. Cuatro votos fueron de diputados y diputadas oficialistas, que después se disculparon y dijeron que no habían advertido ese punto al votar.\n\n**Qué puedes hacer:** revisa cómo votó cada diputado o diputada en camara.cl."
  }
 ]

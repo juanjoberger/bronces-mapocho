@@ -8,6 +8,7 @@ variantes:
 tema: contexto
 estado: sin-verificar
 verificado: 2026-12-23
+postura: El fin de la emergencia no lo puede declarar la empresa. Pedimos que lo confirme una medición independiente.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

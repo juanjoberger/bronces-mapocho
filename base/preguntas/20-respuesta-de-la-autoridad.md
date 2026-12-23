@@ -7,8 +7,12 @@ variantes:
 tema: que-se-esta-haciendo
 estado: sin-verificar
 verificado: 2026-12-23
-postura: El Gobierno reaccionó tarde: la alerta sanitaria llegó más de tres semanas después del primer derrame. Las instituciones del Estado funcionan y tienen capacidad para enfrentar esta crisis. Al Gobierno le toca actuar a tiempo. A los servicios les pedimos que informen qué hicieron y cuándo, antes de sacar conclusiones sobre cada uno.
+postura: El Gobierno reaccionó tarde y no ha comunicado con claridad: la alerta sanitaria llegó más de tres semanas después del primer derrame. Falta que el Presidente conduzca la emergencia. Las instituciones del Estado funcionan y tienen capacidad para enfrentar esta crisis. A los servicios les pedimos que informen qué hicieron y cuándo.
 fuentes:
+  - nombre: CNN Chile, Gobierno anuncia clausura provisional de Los Bronces
+    url: https://www.cnnchile.com/pais/sernageomin-clausura-los-bronces-incumplimiento-medidas-anglo-american/
+    fecha: 2026-12-23
+    oficial: false
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/
     fecha: 2026-12-23
@@ -31,6 +35,7 @@ Estos son los hechos principales, según la prensa:
 - **2 y 7 de diciembre:** la SMA ordenó medidas urgentes a la empresa.
 - **17 de diciembre:** la SMA formuló cargos a la empresa.
 - **19 de diciembre:** el Gobierno decretó la alerta sanitaria. Ese día, además, el Segundo Tribunal Ambiental autorizó paralizar la mina por 10 días, a pedido de la SMA.
+- **23 de diciembre:** el Gobierno anunció la clausura provisional de la mina por parte del Servicio Nacional de Geología y Minería (Sernageomin), porque la empresa no cumplió exigencias de seguridad.
 
 El reporte oficial explica que la alerta sirve para actuar más rápido y que no significa que haya personas intoxicadas. No tenemos una explicación oficial de por qué no se decretó antes.
 

@@ -22,6 +22,6 @@ fuentes:
 
 En el Senado se discute un proyecto que cambia las reglas de la Superintendencia del Medio Ambiente (boletín 16.553-12). En septiembre, la comisión de Medio Ambiente aprobó una indicación (un cambio al proyecto) que propuso el Gobierno: aunque haya daño ambiental, una empresa podría cerrar su caso sin multa si cumple un «programa de cumplimiento». El proyecto original de 2024 decía lo contrario.
 
-Según la prensa, hoy Anglo American no puede usar esa salida porque es reincidente. Aun así, si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.
+Según la prensa, hoy Anglo American no puede usar esa salida, porque ya usó un programa de cumplimiento hace menos de tres años. Aun así, si la reforma se aprobara con su caso abierto, la empresa podría pedir que se le aplique la norma más favorable.
 
 **Qué puedes hacer:** sigue la votación en senado.cl.
