@@ -1,0 +1,32 @@
+---
+pregunta: ¿Fue culpa de las lluvias o del fenómeno de El Niño?
+variantes:
+  - ¿fue un accidente?
+  - ¿la empresa pudo evitarlo?
+tema: responsabilidades
+estado: sin-verificar
+verificado: 2026-12-23
+fuentes:
+  - nombre: T13, De una falla eléctrica a la paralización de Los Bronces
+    url: https://www.t13.cl/noticia/nacional/de-una-falla-electrica-paralizacion-bronces-como-se-origino-agravo-contaminacio-21-12-2026
+    fecha: 2026-12-21
+    oficial: false
+  - nombre: La Tercera, Las alertas que antecedieron al tercer derrame de Los Bronces
+    url: https://www.latercera.com/nacional/noticia/las-alertas-que-antecedieron-al-tercer-derrame-de-los-bronces-y-la-arremetida-de-los-alcaldes-oficialistas/
+    fecha: 2026-12-21
+    oficial: false
+  - nombre: BioBioChile, Riesgo extremo, las alertas que Anglo American ignoró
+    url: https://biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/21/riesgo-extremo-las-alertas-que-anglo-american-ignoro-mientras-obtenia-multimillonarias-ganancias.shtml
+    fecha: 2026-12-21
+    oficial: false
+  - nombre: El Mostrador, SMA desmiente a Anglo American
+    url: https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/
+    fecha: 2026-12-22
+    oficial: false
+---
+
+La primera descarga, el 25 de noviembre, partió con una falla eléctrica en las bombas de una planta de la mina, según informaron la empresa y la Superintendencia del Medio Ambiente (SMA). La empresa lo atribuye a un deshielo récord. Este año sí hubo eventos de clima extremo sin precedentes en los registros, pero las descargas siguientes no se explican por esa falla: ocurrieron cuando la empresa ya estaba advertida y no logró anticiparse.
+
+Según una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. La SMA le formuló cargos y afirma que le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.
+
+**Qué puedes hacer:** cuando hables del tema, distingue lo que dice la empresa de lo que constatan las autoridades.

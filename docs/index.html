@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pregúntale al Mapocho · Los Bronces y el agua</title>
+<meta name="description" content="Respuestas claras, con fuente, sobre los vertimientos de Los Bronces en la cuenca del Mapocho.">
+<style>
+  :root {
+    --tinta: #1a1a1a; --suave: #4a4a4a; --fondo: #ffffff; --panel: #f2f5f4;
+    --acento: #0b5d4f; --acento-claro: #e3f0ed; --aviso: #7a4a00; --aviso-fondo: #fff4e0;
+    --borde: #c9d3d0;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         font-size: 1.125rem; line-height: 1.55; color: var(--tinta); background: var(--fondo); }
+  header { background: var(--acento); color: #fff; padding: 1rem 1.25rem; }
+  header h1 { margin: 0; font-size: 1.5rem; }
+  header p { margin: .25rem 0 0; font-size: 1rem; }
+  main { max-width: 42rem; margin: 0 auto; padding: 1rem 1rem 8rem; }
+  .saltar { position: absolute; left: -999px; }
+  .saltar:focus { left: 1rem; top: 1rem; background: #fff; color: var(--tinta); padding: .5rem; z-index: 2; }
+  #conversacion { display: flex; flex-direction: column; gap: .75rem; }
+  .burbuja { padding: .85rem 1rem; border-radius: 1rem; max-width: 92%; }
+  .bot { background: var(--panel); align-self: flex-start; border-bottom-left-radius: .25rem; }
+  .persona { background: var(--acento); color: #fff; align-self: flex-end; border-bottom-right-radius: .25rem; }
+  .bot p { margin: 0 0 .6rem; } .bot p:last-child { margin-bottom: 0; }
+  .bot ul { margin: 0 0 .6rem; padding-left: 1.25rem; }
+  .sello { display: inline-block; font-size: .875rem; font-weight: 600; padding: .1rem .55rem;
+           border-radius: 999px; margin-bottom: .5rem; }
+  .oficial { background: var(--acento-claro); color: var(--acento); }
+  .prensa { background: var(--aviso-fondo); color: var(--aviso); }
+  .fuentes { font-size: .9375rem; color: var(--suave); margin-top: .6rem; }
+  .fuentes a { color: var(--acento); }
+  h2 { font-size: 1.125rem; margin: 1.5rem 0 .5rem; }
+  .sugerencias { display: flex; flex-wrap: wrap; gap: .5rem; }
+  button, input { font: inherit; }
+  .chip { background: #fff; color: var(--acento); border: 2px solid var(--acento); border-radius: 999px;
+          padding: .45rem .9rem; cursor: pointer; text-align: left; }
+  .chip:hover { background: var(--acento-claro); }
+  form { position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid var(--borde);
+         padding: .75rem 1rem; }
+  .fila { max-width: 42rem; margin: 0 auto; display: flex; gap: .5rem; }
+  label { position: absolute; left: -999px; }
+  input { flex: 1; min-width: 0; padding: .7rem .9rem; border: 2px solid var(--borde); border-radius: .75rem; color: var(--tinta); }
+  .enviar { background: var(--acento); color: #fff; border: 0; border-radius: .75rem; padding: .7rem 1.1rem; cursor: pointer; }
+  :focus-visible { outline: 3px solid #d97706; outline-offset: 2px; }
+  footer { font-size: .9375rem; color: var(--suave); margin-top: 2rem; }
+  footer a { color: var(--acento); }
+  @media (prefers-reduced-motion: no-preference) { .burbuja { animation: aparecer .2s ease-out; } }
+  @keyframes aparecer { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+</style>
+</head>
+<body>
+<a class="saltar" href="#pregunta">Ir a escribir una pregunta</a>
+<header>
+  <h1>Pregúntale al Mapocho</h1>
+  <p>Los Bronces y el agua: respuestas claras, con su fuente.</p>
+</header>
+<main>
+  <div id="conversacion" aria-live="polite"></div>
+
+  <h2 id="titulo-sugerencias">Preguntas frecuentes</h2>
+  <div class="sugerencias" id="sugerencias" role="group" aria-labelledby="titulo-sugerencias"></div>
+
+  <footer>
+    <p>Una iniciativa del Frente Ecosocial. Respondemos solo con datos que tienen fuente, y marcamos lo que todavía no confirma una fuente oficial.</p>
+    <p>¿Una emergencia de salud? Llama a <a href="tel:6003607777">Salud Responde, 600 360 7777</a>.</p>
+    <p>Datos y código abiertos en <a href="https://github.com/juanjoberger/bronces-mapocho">GitHub</a>. Datos al <span id="fecha"></span>.</p>
+  </footer>
+</main>
+
+<form id="formulario" autocomplete="off">
+  <div class="fila">
+    <label for="pregunta">Escribe tu pregunta</label>
+    <input id="pregunta" type="text" placeholder="Escribe tu pregunta…" enterkeyhint="send">
+    <button class="enviar" type="submit">Preguntar</button>
+  </div>
+</form>
+
+<script>
+const VACIAS = new Set("el la los las un una unos unas de del al a y o que en es se me mi mis por para con como cual cuales cuanto cuanta hay esta estan este esto eso lo le les su sus si no ya tengo puedo hago va van ser fue".split(" "));
+
+function normalizar(t) {
+  return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9ñ ]/g, " ");
+}
+function palabras(t) {
+  return normalizar(t).split(/\s+/).filter(p => p.length > 2 && !VACIAS.has(p))
+    .map(p => p.length > 5 ? p.slice(0, 5) : p);
+}
+
+let base = [];
+const conv = document.getElementById("conversacion");
+
+function burbuja(clase) {
+  const d = document.createElement("div");
+  d.className = "burbuja " + clase;
+  conv.appendChild(d);
+  return d;
+}
+
+function negritas(destino, texto) {
+  texto.split(/(\*\*[^*]+\*\*)/).forEach(trozo => {
+    if (trozo.startsWith("**") && trozo.endsWith("**")) {
+      const b = document.createElement("strong");
+      b.textContent = trozo.slice(2, -2);
+      destino.appendChild(b);
+    } else if (trozo) {
+      destino.appendChild(document.createTextNode(trozo));
+    }
+  });
+}
+
+function responder(ficha) {
+  const b = burbuja("bot");
+  const sello = document.createElement("span");
+  const oficial = ficha.estado === "verificado";
+  sello.className = "sello " + (oficial ? "oficial" : "prensa");
+  sello.textContent = oficial ? "Dato oficial" : "Incluye datos de prensa, por confirmar";
+  b.appendChild(sello);
+  let lista = null;
+  ficha.respuesta.split("\n").forEach(linea => {
+    linea = linea.trim();
+    if (!linea) { lista = null; return; }
+    if (linea.startsWith("- ")) {
+      if (!lista) { lista = document.createElement("ul"); b.appendChild(lista); }
+      const li = document.createElement("li");
+      negritas(li, linea.slice(2));
+      lista.appendChild(li);
+    } else {
+      lista = null;
+      const p = document.createElement("p");
+      negritas(p, linea);
+      b.appendChild(p);
+    }
+  });
+  const f = document.createElement("div");
+  f.className = "fuentes";
+  f.appendChild(document.createTextNode("Fuente: "));
+  ficha.fuentes.forEach((fu, i) => {
+    if (i) f.appendChild(document.createTextNode(" · "));
+    const a = document.createElement("a");
+    if (/^https:\/\//.test(fu.url)) a.href = fu.url;
+    a.textContent = fu.nombre + " (" + fu.fecha.split("-").reverse().join("-") + ")";
+    a.rel = "noopener";
+    f.appendChild(a);
+  });
+  b.appendChild(f);
+  b.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}
+
+function buscar(texto) {
+  const q = palabras(texto);
+  let mejor = null, puntaje = 0;
+  base.forEach(f => {
+    const claves = new Set(palabras([f.pregunta, ...f.variantes, f.tema.replace(/-/g, " ")].join(" ")));
+    const p = q.filter(x => claves.has(x)).length;
+    if (p > puntaje) { puntaje = p; mejor = f; }
+  });
+  return puntaje > 0 ? mejor : null;
+}
+
+function preguntar(texto, ficha) {
+  burbuja("persona").textContent = texto;
+  ficha = ficha || buscar(texto);
+  if (ficha) return responder(ficha);
+  const b = burbuja("bot");
+  const p = document.createElement("p");
+  p.textContent = "Todavía no tengo esa respuesta. Mira las preguntas frecuentes de abajo, o pregúntalo con otras palabras.";
+  b.appendChild(p);
+}
+
+fetch("base.json").then(r => r.json()).then(datos => {
+  base = datos;
+  document.getElementById("fecha").textContent =
+    datos.map(f => f.verificado).sort().pop().split("-").reverse().join("-");
+  const s = document.getElementById("sugerencias");
+  datos.forEach(f => {
+    const c = document.createElement("button");
+    c.type = "button"; c.className = "chip"; c.textContent = f.pregunta;
+    c.addEventListener("click", () => preguntar(f.pregunta, f));
+    s.appendChild(c);
+  });
+  const hola = burbuja("bot");
+  const p = document.createElement("p");
+  p.textContent = "Hola. Respondo preguntas sobre lo que pasa con Los Bronces y el río Mapocho. Toca una pregunta frecuente o escribe la tuya.";
+  hola.appendChild(p);
+});
+
+document.getElementById("formulario").addEventListener("submit", e => {
+  e.preventDefault();
+  const i = document.getElementById("pregunta");
+  if (i.value.trim()) { preguntar(i.value.trim()); i.value = ""; }
+});
+</script>
+</body>
+</html>

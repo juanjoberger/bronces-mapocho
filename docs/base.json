@@ -1,0 +1,283 @@
+[
+ {
+  "variantes": [
+   "¿el agua potable está contaminada?",
+   "¿es seguro tomar agua en Santiago?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   }
+  ],
+  "pregunta": "¿Puedo tomar agua de la llave?",
+  "tema": "agua-potable",
+  "estado": "verificado",
+  "verificado": "2026-12-23",
+  "id": "01-agua-de-la-llave",
+  "respuesta": "Sí. Al 23 de diciembre, el Gobierno informa que el agua de la llave cumple la norma chilena de agua potable (NCh409/1). Según la Superintendencia de Servicios Sanitarios (SISS), hay 2.402 análisis sin incumplimientos y el agua no tiene manganeso ni otros metales del derrame.\n\nLa contaminación está en el río, no en la llave: el agua del río no llega directo a tu casa, sino que pasa antes por plantas que la tratan.\n\n**Qué puedes hacer:** si tienes dudas de salud, llama a Salud Responde, 600 360 7777."
+ },
+ {
+  "variantes": [
+   "¿por qué el río estaba verde?",
+   "¿qué es lo de Los Bronces?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "BioBioChile, La cronología del desastre ambiental de Anglo American en el Mapocho",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/21/la-cronologia-del-desastre-ambiental-de-anglo-american-en-el-mapocho-y-que-kast-abordo-26-dias-despues.shtml",
+    "fecha": "2026-12-21",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Qué pasó en el Mapocho?",
+  "tema": "contexto",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "02-que-paso",
+  "respuesta": "Los Bronces es una mina de cobre de la empresa Anglo American, en la cordillera, sobre Lo Barnechea. El 25 de noviembre, tras una falla eléctrica, la mina descargó soluciones ácidas con metales al estero San Francisco, que baja hasta el río Mapocho. Hubo nuevas descargas después. El 19 de diciembre el río se vio verde y la empresa reconoció que no podía contener las descargas.\n\nHoy la mina está paralizada y el Estado mide el agua todos los días. El metal que más preocupa es el manganeso.\n\n**Qué puedes hacer:** sigue las cifras oficiales del día en gob.cl/reportemapocho."
+ },
+ {
+  "variantes": [
+   "¿cuánta contaminación tiene el Mapocho?",
+   "¿el río sigue contaminado?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   }
+  ],
+  "pregunta": "¿Qué es el manganeso y cuánto hay en el río?",
+  "tema": "salud",
+  "estado": "verificado",
+  "verificado": "2026-12-23",
+  "id": "03-manganeso",
+  "respuesta": "El manganeso es un metal que está en la naturaleza, pero en exceso hace daño. El 23 de diciembre a las 7 de la mañana, el río tenía 0,95 miligramos por litro en la bocatoma. Eso es 20 % menos que el día anterior, pero todavía está sobre el límite de 0,6.\n\nEsa medición es del agua del río, no del agua de la llave, que sí cumple la norma.\n\n**Qué puedes hacer:** no uses agua del río ni de los canales para beber, cocinar ni bañarte. Ante cualquier síntoma, llama a Salud Responde, 600 360 7777."
+ },
+ {
+  "variantes": [
+   "¿puedo regar mi patio con agua del canal?",
+   "¿es peligroso tocar el agua del Mapocho?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   }
+  ],
+  "pregunta": "¿Puedo bañarme o usar el agua del río o de los canales?",
+  "tema": "salud",
+  "estado": "verificado",
+  "verificado": "2026-12-23",
+  "id": "04-banarse-rio-canales",
+  "respuesta": "No. La recomendación oficial es no bañarse en ríos ni canales y no usar esa agua para cocinar. El Gobierno aclara que siempre se recomienda así, haya derrame o no, y ahora con más razón.\n\n**Qué puedes hacer:** usa solo agua de la llave. Si alguien tuvo contacto con el agua y se siente mal, llama a Salud Responde, 600 360 7777."
+ },
+ {
+  "variantes": [
+   "¿puedo comer verduras de la zona?",
+   "¿soy agricultor, qué hago?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Emol, contaminación del Mapocho y riego",
+    "url": "https://www.emol.com/noticias/Nacional/2026/12/16/1220115/manganeso-detectado-mapocho-efectos-salud.html",
+    "fecha": "2026-12-16",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Qué pasa con el riego y las verduras?",
+  "tema": "riego-y-alimentos",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "05-riego-y-alimentos",
+  "respuesta": "Por precaución, la Dirección General de Aguas (DGA) cerró las 19 bocatomas de canales de riego que sacan agua del río (dato oficial del 23 de diciembre). La prensa informa que un estudio del Gobierno de Santiago midió en el agua manganeso hasta casi 94 veces sobre el límite para riego. No hay todavía un informe oficial sobre los alimentos ya regados.\n\n**Qué puedes hacer:** si eres agricultor, informa tu situación a la Seremi de Agricultura (+56 9 5011 5254) para quedar en la ficha FAS. Si tienes dudas sobre alimentos, llama a Salud Responde, 600 360 7777."
+ },
+ {
+  "variantes": [
+   "vivo en Las Condes, Vitacura o Lo Barnechea, ¿me afecta?",
+   "¿hay racionamiento?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Meganoticias, seis plantas de Aguas Andinas paralizaron su producción",
+    "url": "https://www.meganoticias.cl/nacional/538029-seis-plantas-aguas-andinas-paralizaron-produccion-contaminacion-mapocho-05-12-2026.html",
+    "fecha": "2026-12-05",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Me van a cortar el agua?",
+  "tema": "agua-potable",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "06-corte-de-agua",
+  "respuesta": "Por ahora no. El 23 de diciembre el Gobierno informó suministro normal en las 3 comunas que siguen el caso. Según la prensa, Aguas Cordillera detuvo seis plantas que toman agua del Mapocho y abastecen a sectores de Las Condes, Lo Barnechea y Vitacura. Para no cortar el servicio, trae agua del río Maipo.\n\n**Qué puedes hacer:** si te falta agua, llama a tu empresa sanitaria y revisa el reporte del día en gob.cl/reportemapocho."
+ },
+ {
+  "variantes": [
+   "¿quién fiscaliza a la minera?",
+   "¿la mina sigue funcionando?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   },
+   {
+    "nombre": "Portal Minero, Tribunal Ambiental dispone paralización temporal de Los Bronces",
+    "url": "https://www.portalminero.com/tribunal-ambiental-dispone-paralizacion-temporal-de-los-bronces-por-contingencia-ambiental",
+    "fecha": "2026-12-19",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Qué está haciendo el Estado?",
+  "tema": "que-se-esta-haciendo",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "07-quien-fiscaliza",
+  "respuesta": "Varias instituciones trabajan a la vez:\n\n- **Superintendencia del Medio Ambiente (SMA):** pidió parar la mina. El Segundo Tribunal Ambiental autorizó 10 días de paralización el 19 de diciembre. La SMA fiscaliza todos los días y pedirá renovar la medida por el máximo que permite la ley.\n- **Dirección General de Aguas (DGA):** mide el río y publica los resultados.\n- **Seremi de Salud:** ha abierto 3 sumarios sanitarios.\n- **Ministerio de Minería:** coordina la respuesta.\n\n**Qué puedes hacer:** los datos oficiales del día están en gob.cl/reportemapocho."
+ },
+ {
+  "variantes": [
+   "¿van a sancionar a Anglo American?",
+   "¿hay alguien imputado?",
+   "¿le van a cobrar una multa a la minera?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "El Mostrador, SMA desmiente a Anglo American y presenta tercera denuncia a Fiscalía",
+    "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   },
+   {
+    "nombre": "BioBioChile, CEO de Anglo American declara como imputado",
+    "url": "https://biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/23/ceo-de-anglo-american-llega-a-fiscalia-oriente-para-declarar-como-imputado-por-desastre-en-los-bronces.shtml",
+    "fecha": "2026-12-23",
+    "oficial": false
+   },
+   {
+    "nombre": "La Tercera, gestiones del CDE",
+    "url": "https://www.latercera.com/nacional/noticia/cde-irrumpe-en-la-crisis-ambiental-las-gestiones-del-consejo-para-perseguir-judicialmente-los-derrames-desde-los-bronces/",
+    "fecha": "2026-12-21",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Quién es responsable y qué le puede pasar a la empresa?",
+  "tema": "responsabilidades",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "08-responsabilidades",
+  "respuesta": "La responsable de la faena es Anglo American Sur. Hay tres caminos abiertos:\n\n- **Sanción administrativa:** la SMA le formuló cargos, que pueden terminar en multas o en la clausura de la faena.\n- **Causa penal:** la SMA presentó tres denuncias a la Fiscalía. El 23 de diciembre, el gerente general mundial de la empresa declaró como imputado.\n- **Reparación del daño:** el Consejo de Defensa del Estado pidió medidas urgentes al Tribunal Ambiental y evalúa demandar para que la empresa repare la cuenca.\n\n**Qué puedes hacer:** estas causas duran meses. Aquí iremos sumando cada resolución oficial."
+ },
+ {
+  "variantes": [
+   "¿fue un accidente?",
+   "¿la empresa pudo evitarlo?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "T13, De una falla eléctrica a la paralización de Los Bronces",
+    "url": "https://www.t13.cl/noticia/nacional/de-una-falla-electrica-paralizacion-bronces-como-se-origino-agravo-contaminacio-21-12-2026",
+    "fecha": "2026-12-21",
+    "oficial": false
+   },
+   {
+    "nombre": "La Tercera, Las alertas que antecedieron al tercer derrame de Los Bronces",
+    "url": "https://www.latercera.com/nacional/noticia/las-alertas-que-antecedieron-al-tercer-derrame-de-los-bronces-y-la-arremetida-de-los-alcaldes-oficialistas/",
+    "fecha": "2026-12-21",
+    "oficial": false
+   },
+   {
+    "nombre": "BioBioChile, Riesgo extremo, las alertas que Anglo American ignoró",
+    "url": "https://biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/21/riesgo-extremo-las-alertas-que-anglo-american-ignoro-mientras-obtenia-multimillonarias-ganancias.shtml",
+    "fecha": "2026-12-21",
+    "oficial": false
+   },
+   {
+    "nombre": "El Mostrador, SMA desmiente a Anglo American",
+    "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/",
+    "fecha": "2026-12-22",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Fue culpa de las lluvias o del fenómeno de El Niño?",
+  "tema": "responsabilidades",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "09-nino-o-negligencia",
+  "respuesta": "La primera descarga, el 25 de noviembre, partió con una falla eléctrica en las bombas de una planta de la mina, según informaron la empresa y la Superintendencia del Medio Ambiente (SMA). La empresa lo atribuye a un deshielo récord. Este año sí hubo eventos de clima extremo sin precedentes en los registros, pero las descargas siguientes no se explican por esa falla: ocurrieron cuando la empresa ya estaba advertida y no logró anticiparse.\n\nSegún una investigación de BioBioChile, la empresa tenía alertas internas de riesgo «extremo» que no atendió. La SMA le formuló cargos y afirma que le entregó información incorrecta sobre cuándo terminaron las descargas. Eso es lo que hoy investigan la SMA y la Fiscalía.\n\n**Qué puedes hacer:** cuando hables del tema, distingue lo que dice la empresa de lo que constatan las autoridades."
+ },
+ {
+  "variantes": [
+   "¿qué proyectos de ley hay?",
+   "¿cuáles son las soluciones?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Radio Agricultura, FA propone triplicar multas por infracciones ambientales gravísimas",
+    "url": "https://www.radioagricultura.cl/noticias/politica/de-8-700-millones-a-26-100-millones-fa-propone-triplicar-multas-por-infracciones-ambientales-gravisimas_20261221/",
+    "fecha": "2026-12-21",
+    "oficial": false
+   },
+   {
+    "nombre": "G5 Noticias, proyecto para compensar a agricultores",
+    "url": "https://g5noticias.cl/2026/12/21/tras-derrame-de-los-bronces-diputado-ignacio-achurra-presenta-proyecto-que-exige-que-empresas-que-contaminen-aguas-de-riego-compensen-a-agricultores-oportunamente/",
+    "fecha": "2026-12-21",
+    "oficial": false
+   }
+  ],
+  "pregunta": "¿Qué se está proponiendo para que no vuelva a pasar?",
+  "tema": "vias-de-solucion",
+  "estado": "sin-verificar",
+  "verificado": "2026-12-23",
+  "id": "10-como-evitar-que-se-repita",
+  "respuesta": "En el Congreso hay dos propuestas de la bancada del Frente Amplio:\n\n- **Multas más altas:** triplicar la multa máxima por infracciones ambientales gravísimas, de unos 8.700 a unos 26.100 millones de pesos.\n- **Indemnización rápida:** que la empresa que contamine el agua de riego indemnice a los agricultores sin que tengan que probar culpa ni esperar un juicio.\n\nLa oposición también pidió crear una comisión investigadora en la Cámara.\n\n**Qué puedes hacer:** sigue la tramitación en camara.cl. Aquí sumaremos el número de boletín de cada proyecto cuando lo confirmemos."
+ },
+ {
+  "variantes": [
+   "¿dónde veo las cifras del día?",
+   "¿a quién llamo?"
+  ],
+  "fuentes": [
+   {
+    "nombre": "Gobierno de Chile, Reporte Mapocho",
+    "url": "https://www.gob.cl/reportemapocho/",
+    "fecha": "2026-12-23",
+    "oficial": true
+   }
+  ],
+  "pregunta": "¿Dónde me informo con datos oficiales?",
+  "tema": "contexto",
+  "estado": "verificado",
+  "verificado": "2026-12-23",
+  "id": "11-donde-informarme",
+  "respuesta": "- **Reporte diario del Gobierno:** gob.cl/reportemapocho\n- **Mediciones del río (DGA):** sniaqa.mop.gob.cl/informes-laboratorio-ambiental\n- **Calidad del agua potable (Minsal):** minsal.cl/informedecalidaddelaguapotable\n- **Salud Responde:** 600 360 7777\n- **Agricultores (Seremi de Agricultura):** +56 9 5011 5254"
+ }
+]
