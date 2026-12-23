@@ -9,6 +9,7 @@ variantes:
 tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23
+postura: El clima no es excusa: para eso existen los planes de contingencia. La empresa tiene que responder.
 fuentes:
   - nombre: Reporte Minero, SMA formula cargos a Los Bronces
     url: https://www.reporteminero.cl/noticia/noticias/2026/12/sma-formula-cargos-los-bronces-arriesga-13-8-millones

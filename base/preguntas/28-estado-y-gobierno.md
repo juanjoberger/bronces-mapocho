@@ -7,7 +7,7 @@ variantes:
 tema: que-se-esta-haciendo
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Las instituciones funcionan: el Estado tiene capacidad para fiscalizar, sancionar y enfrentar esta crisis. Nos oponemos a un Gobierno que deja hacer y reacciona tarde, y que además impulsa una reforma que podría dejar casos como este sin multa. Le exigimos que use a tiempo las herramientas que el Estado ya tiene.
+postura: Las instituciones funcionan: el Estado tiene leyes y servicios para fiscalizar, sancionar y recuperar el río. Lo que falta es un Gobierno dispuesto a usarlos. Esta también es una crisis de gobierno: un Presidente ausente y ministros que se escudan en culpar a la empresa.
 fuentes:
   - nombre: Constitución Política de la República
     url: https://www.bcn.cl/leychile/navegar?idNorma=242302

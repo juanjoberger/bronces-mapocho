@@ -8,6 +8,7 @@ variantes:
 tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23
+postura: La empresa entregó información parcial. El Gobierno no puede quedarse esperando lo que ella diga: tiene que decidir cómo proteger a la población.
 fuentes:
   - nombre: Chilevisión, Anglo American habría tardado más de 10 horas en notificar
     url: https://www.chilevision.cl/noticias/nacional/anglo-american-habria-tardado-mas-de-10-horas-en-notificar-a-aguas-andinas-sobre-el-primer-derrame-de-los-bronces/

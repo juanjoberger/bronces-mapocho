@@ -8,7 +8,7 @@ variantes:
 tema: vias-de-solucion
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Pedimos decretar estado de catástrofe para que el Estado tome ahora el control de la emergencia, con un plan que tenga responsables, recursos y plazos. Lo urgente es detener las descargas y dar certezas a las familias.
+postura: Pedimos decretar estado de catástrofe para que el Estado tome ahora el control de la emergencia, con responsables, recursos y plazos. La discusión de fondo sobre la gran minería la vamos a dar, pero hoy lo urgente es detener las descargas, dar certezas y que Anglo American responda.
 fuentes:
   - nombre: Está Pasando, ministra Chomali responde sobre el estado de catástrofe
     url: https://estapasando.cl/politica/ministra-chomali-descarta-declarar-estado-de-catastrofe-por-crisis-en-el-mapocho/

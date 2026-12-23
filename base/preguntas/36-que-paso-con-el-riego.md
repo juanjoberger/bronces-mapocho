@@ -9,7 +9,7 @@ estado: sin-verificar
 verificado: 2026-12-23
 organismo: minsal
 consulta: Solicito información sobre el riego con agua del río Mapocho y sus canales entre el 25 de noviembre y el 19 de diciembre de 2026: qué canales siguieron abiertos, qué cultivos se regaron, qué análisis de agua, suelo y hortalizas se hicieron, con fecha y lugar, y qué recomiendan a quienes compran o cultivan. Si le corresponde a otro organismo, pido que deriven esta solicitud.
-postura: El Gobierno se ha contradicho en este tema. Pedimos que explique qué pasó con el riego entre el 25 de noviembre y el 19 de diciembre, y que publique los análisis.
+postura: Es el tema en que el Gobierno más se ha contradicho. Repetir que el agua potable es segura no responde qué pasó con lo que se cultivó. Pedimos que explique qué ocurrió con el riego entre el 25 de noviembre y el 19 de diciembre, y que publique los análisis.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

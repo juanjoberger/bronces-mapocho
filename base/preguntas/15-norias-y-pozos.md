@@ -10,6 +10,7 @@ estado: sin-verificar
 verificado: 2026-12-23
 organismo: minsal
 consulta: Uso agua de [noria, pozo o vertiente] en [comuna y sector], a unos [distancia] del río o canal. Solicito que me informen si debo dejar de usarla, quién puede analizarla y cómo pido el análisis, y dónde puedo recibir agua potable mientras tanto.
+postura: Las familias con pozo o noria necesitan indicaciones claras. El Gobierno debe entregarlas, con análisis y fechas.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

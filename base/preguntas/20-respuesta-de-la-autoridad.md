@@ -7,7 +7,7 @@ variantes:
 tema: que-se-esta-haciendo
 estado: sin-verificar
 verificado: 2026-12-23
-postura: El Gobierno reaccionó tarde y no ha comunicado con claridad: la alerta sanitaria llegó más de tres semanas después del primer derrame. Falta que el Presidente conduzca la emergencia. Las instituciones del Estado funcionan y tienen capacidad para enfrentar esta crisis. A los servicios les pedimos que informen qué hicieron y cuándo.
+postura: El Gobierno no ha estado a la altura. Llegó tarde, el Presidente ha estado ausente y sus ministros se han contradicho. El comité de emergencias (Cogrid) también se convocó tarde. Las instituciones del Estado funcionan: falta un Gobierno que conduzca la emergencia.
 fuentes:
   - nombre: CNN Chile, Gobierno anuncia clausura provisional de Los Bronces
     url: https://www.cnnchile.com/pais/sernageomin-clausura-los-bronces-incumplimiento-medidas-anglo-american/

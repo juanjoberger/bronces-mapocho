@@ -8,7 +8,7 @@ variantes:
 tema: vias-de-solucion
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Nos oponemos al cambio que impulsa el Gobierno. La empresa tiene que reparar el daño y también recibir una sanción.
+postura: Pedimos rechazar el cambio que impulsa el Gobierno. Un programa de cumplimiento sirve para corregir una falta, no para que quede sin sanción quien ya dañó un río. Hay que reparar y también sancionar.
 fuentes:
   - nombre: El Desconcierto, Reforma a la SMA podría permitir que casos como el de Anglo American eviten multas
     url: https://eldesconcierto.cl/medio-ambiente/reforma-la-sma-kast-podria-permitir-que-casos-como-el-anglo-american-eviten-multas-dano-ambiental-n5464939

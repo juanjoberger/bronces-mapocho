@@ -11,6 +11,7 @@ variantes:
 tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23
+postura: Sostenemos que Anglo American cometió delitos y entregó información parcial. Tiene que reparar todo el daño, recibir una sanción con todo el rigor de la ley y dar garantías de que no se repetirá. Las multas no bastan.
 fuentes:
   - nombre: Emol, SMA formula cargos a Anglo American: las sanciones que arriesga
     url: https://www.emol.com/noticias/Economia/2026/12/17/1220282/sma-cargos-anglo-american-sanciones.html

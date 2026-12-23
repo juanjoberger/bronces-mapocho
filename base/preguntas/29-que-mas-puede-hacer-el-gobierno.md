@@ -8,7 +8,7 @@ variantes:
 tema: vias-de-solucion
 estado: sin-verificar
 verificado: 2026-12-23
-postura: El Estado tiene herramientas para enfrentar esta crisis y el Gobierno debe usarlas, no esperar. Proponemos que se revise el permiso de 2007 considerando el cambio climático, que se rechace o corrija el cambio que permitiría cerrar casos con daño ambiental sin multa, y que se reevalúen los riesgos de otras faenas. También pedimos exigir a la empresa un plan verificable para detener las descargas e informar en qué condiciones podría volver a funcionar.
+postura: Pedimos estado de catástrofe y un plan con responsables, recursos y plazos. También que el Gobierno retire el cambio que permitiría cerrar casos con daño ambiental sin multa, que se revise el permiso de 2007 considerando el cambio climático y que se fortalezca a la SMA para actuar a tiempo.
 fuentes:
   - nombre: CNN Chile, Gobierno anuncia clausura provisional de Los Bronces
     url: https://www.cnnchile.com/pais/sernageomin-clausura-los-bronces-incumplimiento-medidas-anglo-american/

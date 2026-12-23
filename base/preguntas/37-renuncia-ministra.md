@@ -7,7 +7,7 @@ variantes:
 tema: que-se-esta-haciendo
 estado: sin-verificar
 verificado: 2026-12-23
-postura: El problema no es solo una ministra. Aunque cambien los ministros, lo que falta es que el Presidente conduzca la emergencia.
+postura: El problema es de todo el Gobierno. Los dichos del ministro de Agricultura también muestran que no dimensiona la crisis. Aunque cambien los ministros, falta que el Presidente conduzca la emergencia.
 fuentes:
   - nombre: La Tercera, Cámara aprueba solicitar la renuncia de la ministra Toledo
     url: https://www.latercera.com/politica/noticia/con-cuatro-votos-oficialistas-camara-aprueba-solicitar-a-kast-que-le-pida-la-renuncia-a-ministra-toledo-por-crisis-ambiental-de-los-bronces/

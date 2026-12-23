@@ -10,6 +10,7 @@ variantes:
 tema: contexto
 estado: sin-verificar
 verificado: 2026-12-23
+postura: Quien contamina debe responder: reparar todo el daño, cumplir las sanciones y garantizar que no vuelva a pasar. Pero proteger a la población es tarea del Gobierno, y el Presidente Kast no ha estado a la altura.
 fuentes:
   - nombre: Gobierno de Chile, Reporte Mapocho
     url: https://www.gob.cl/reportemapocho/

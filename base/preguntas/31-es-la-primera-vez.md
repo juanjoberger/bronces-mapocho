@@ -7,7 +7,7 @@ variantes:
 tema: responsabilidades
 estado: sin-verificar
 verificado: 2026-12-23
-postura: Las multas no bastan si contaminar sale más barato que cumplir. La empresa debe reparar todo el daño, recibir una sanción y dar garantías de que no se repetirá.
+postura: Anglo American es reincidente. Una multa que equivale a pocos días de ganancias no es una sanción, es un gasto más. La empresa debe reparar todo el daño y dar garantías de que no se repetirá.
 fuentes:
   - nombre: Emol, SMA formula cargos a Anglo American: las sanciones que arriesga
     url: https://www.emol.com/noticias/Economia/2026/12/17/1220282/sma-cargos-anglo-american-sanciones.html
